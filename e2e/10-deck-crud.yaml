@@ -1,0 +1,43 @@
+# Decks CRUD: create, rename, delete.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+- assertVisible:
+    id: 'decks-empty'
+
+# Create
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: 'E2E Deck'
+- hideKeyboard
+- tapOn:
+    id: 'deck-color-3'
+- tapOn:
+    id: 'deck-save'
+- assertVisible: 'E2E Deck'
+
+# Rename
+- tapOn: 'E2E Deck'
+- tapOn:
+    id: 'deck-name-input'
+- eraseText: 40
+- inputText: 'E2E Deck Renamed'
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- assertVisible: 'E2E Deck Renamed'
+
+# Delete (system dialog buttons have no testID: matched by English text)
+- tapOn: 'E2E Deck Renamed'
+- scrollUntilVisible:
+    element:
+      id: 'deck-delete'
+- tapOn:
+    id: 'deck-delete'
+- tapOn: 'Delete'
+- assertVisible:
+    id: 'decks-empty'

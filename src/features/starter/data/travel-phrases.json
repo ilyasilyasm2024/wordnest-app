@@ -1,0 +1,252 @@
+{
+  "id": "travel-phrases",
+  "version": 1,
+  "sourceLang": "en",
+  "translations": ["ar", "fr"],
+  "title": {
+    "en": "Travel phrases in English",
+    "fr": "Phrases de voyage en anglais",
+    "ar": "عبارات السفر بالإنجليزية"
+  },
+  "description": {
+    "en": "Greetings, directions, hotel, restaurant and emergencies.",
+    "fr": "Salutations, directions, hôtel, restaurant et urgences.",
+    "ar": "التحيات والاتجاهات والفندق والمطعم والطوارئ."
+  },
+  "cards": [
+    {
+      "term": "Hello",
+      "ar": "مرحبًا",
+      "fr": "Bonjour",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "Goodbye",
+      "ar": "وداعًا",
+      "fr": "Au revoir",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "Good evening",
+      "ar": "مساء الخير",
+      "fr": "Bonsoir",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "Good night",
+      "ar": "تصبح على خير",
+      "fr": "Bonne nuit",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "How are you?",
+      "ar": "كيف حالك؟",
+      "fr": "Comment allez-vous ?",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "I'm fine thank you",
+      "ar": "أنا بخير شكرًا",
+      "fr": "Je vais bien merci",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "My name is…",
+      "ar": "اسمي…",
+      "fr": "Je m'appelle…",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "Nice to meet you",
+      "ar": "تشرفت بمعرفتك",
+      "fr": "Enchanté",
+      "tags": ["greetings"]
+    },
+    {
+      "term": "Please",
+      "ar": "من فضلك",
+      "fr": "S'il vous plaît",
+      "tags": ["basics"]
+    },
+    {
+      "term": "Thank you",
+      "ar": "شكرًا",
+      "fr": "Merci",
+      "tags": ["basics"]
+    },
+    {
+      "term": "You're welcome",
+      "ar": "عفوًا",
+      "fr": "De rien",
+      "tags": ["basics"]
+    },
+    {
+      "term": "Excuse me",
+      "ar": "عذرًا",
+      "fr": "Excusez-moi",
+      "tags": ["basics"]
+    },
+    {
+      "term": "Sorry",
+      "ar": "آسف",
+      "fr": "Pardon",
+      "tags": ["basics"]
+    },
+    {
+      "term": "Do you speak English?",
+      "ar": "هل تتكلم الإنجليزية؟",
+      "fr": "Parlez-vous anglais ?",
+      "tags": ["basics"]
+    },
+    {
+      "term": "I don't understand",
+      "ar": "لا أفهم",
+      "fr": "Je ne comprends pas",
+      "tags": ["basics"]
+    },
+    {
+      "term": "Can you repeat that?",
+      "ar": "هل يمكنك أن تعيد ذلك؟",
+      "fr": "Pouvez-vous répéter ?",
+      "tags": ["basics"]
+    },
+    {
+      "term": "Where is the bathroom?",
+      "ar": "أين الحمام؟",
+      "fr": "Où sont les toilettes ?",
+      "tags": ["directions"]
+    },
+    {
+      "term": "Where is the station?",
+      "ar": "أين المحطة؟",
+      "fr": "Où est la gare ?",
+      "tags": ["directions"]
+    },
+    {
+      "term": "I am lost",
+      "ar": "أنا تائه",
+      "fr": "Je suis perdu",
+      "tags": ["directions"]
+    },
+    {
+      "term": "Turn left",
+      "ar": "انعطف يسارًا",
+      "fr": "Tournez à gauche",
+      "tags": ["directions"]
+    },
+    {
+      "term": "Turn right",
+      "ar": "انعطف يمينًا",
+      "fr": "Tournez à droite",
+      "tags": ["directions"]
+    },
+    {
+      "term": "Go straight ahead",
+      "ar": "امشِ إلى الأمام مباشرة",
+      "fr": "Allez tout droit",
+      "tags": ["directions"]
+    },
+    {
+      "term": "Is it far?",
+      "ar": "هل هو بعيد؟",
+      "fr": "C'est loin ?",
+      "tags": ["directions"]
+    },
+    {
+      "term": "It's near here",
+      "ar": "إنه قريب من هنا",
+      "fr": "C'est près d'ici",
+      "tags": ["directions"]
+    },
+    {
+      "term": "A ticket to the airport",
+      "ar": "تذكرة إلى المطار",
+      "fr": "Un billet pour l'aéroport",
+      "tags": ["transport"]
+    },
+    {
+      "term": "What time is it?",
+      "ar": "كم الساعة؟",
+      "fr": "Quelle heure est-il ?",
+      "tags": ["transport"]
+    },
+    {
+      "term": "I have a reservation",
+      "ar": "لدي حجز",
+      "fr": "J'ai une réservation",
+      "tags": ["hotel"]
+    },
+    {
+      "term": "Is breakfast included?",
+      "ar": "هل الفطور مشمول؟",
+      "fr": "Le petit-déjeuner est-il compris ?",
+      "tags": ["hotel"]
+    },
+    {
+      "term": "Where can I buy a SIM card?",
+      "ar": "أين يمكنني شراء شريحة هاتف؟",
+      "fr": "Où puis-je acheter une carte SIM ?",
+      "tags": ["shopping"]
+    },
+    {
+      "term": "How much is it?",
+      "ar": "كم الثمن؟",
+      "fr": "C'est combien ?",
+      "tags": ["shopping"]
+    },
+    {
+      "term": "Do you accept cards?",
+      "ar": "هل تقبلون البطاقات؟",
+      "fr": "Vous acceptez la carte ?",
+      "tags": ["shopping"]
+    },
+    {
+      "term": "A table for two",
+      "ar": "طاولة لشخصين",
+      "fr": "Une table pour deux",
+      "tags": ["restaurant"]
+    },
+    {
+      "term": "I would like a coffee",
+      "ar": "أريد قهوة",
+      "fr": "Je voudrais un café",
+      "tags": ["restaurant"]
+    },
+    {
+      "term": "Water please",
+      "ar": "ماء من فضلك",
+      "fr": "De l'eau s'il vous plaît",
+      "tags": ["restaurant"]
+    },
+    {
+      "term": "I am vegetarian",
+      "ar": "أنا نباتي",
+      "fr": "Je suis végétarien",
+      "tags": ["restaurant"]
+    },
+    {
+      "term": "The bill please",
+      "ar": "الحساب من فضلك",
+      "fr": "L'addition s'il vous plaît",
+      "tags": ["restaurant"]
+    },
+    {
+      "term": "Can you help me?",
+      "ar": "هل يمكنك مساعدتي؟",
+      "fr": "Pouvez-vous m'aider ?",
+      "tags": ["emergency"]
+    },
+    {
+      "term": "Call a doctor",
+      "ar": "اتصل بطبيب",
+      "fr": "Appelez un médecin",
+      "tags": ["emergency"]
+    },
+    {
+      "term": "Help!",
+      "ar": "النجدة!",
+      "fr": "Au secours !",
+      "tags": ["emergency"]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+# Cards CRUD inside a deck: add (incl. "save & add another"), edit, delete.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+
+# A deck to work in
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: 'Cards Deck'
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- tapOn: 'Cards Deck'
+- assertVisible:
+    id: 'cards-empty'
+
+# Add two cards quickly
+- tapOn:
+    id: 'cards-empty-action'
+- tapOn:
+    id: 'card-term-input'
+- inputText: 'apple'
+- tapOn:
+    id: 'card-translation-input'
+- inputText: 'pomme'
+- hideKeyboard
+- tapOn:
+    id: 'card-save-continue'
+- assertVisible:
+    id: 'card-added-message'
+- tapOn:
+    id: 'card-term-input'
+- inputText: 'pear'
+- tapOn:
+    id: 'card-translation-input'
+- inputText: 'poire'
+- hideKeyboard
+- tapOn:
+    id: 'card-save'
+- assertVisible: 'apple'
+- assertVisible: 'pear'
+
+# Edit
+- tapOn: 'pear'
+- tapOn:
+    id: 'card-translation-input'
+- eraseText: 20
+- inputText: 'la poire'
+- hideKeyboard
+- tapOn:
+    id: 'card-save'
+- assertVisible: 'la poire'
+
+# Delete (system dialog matched by English text)
+- tapOn: 'apple'
+- scrollUntilVisible:
+    element:
+      id: 'card-delete'
+- tapOn:
+    id: 'card-delete'
+- tapOn: 'Delete'
+- assertNotVisible: 'apple'
+- assertVisible: 'pear'

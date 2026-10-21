@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <mask id="cut">
+      <g transform="rotate(6 512 540)">
+        <rect x="252" y="220" width="520" height="640" rx="72" fill="white"/>
+        
+    <polyline points="352,380 432,640 512,470 592,640 672,380" fill="none" stroke="black"
+      stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 372 735 Q 512 805 652 735" fill="none" stroke="black" stroke-width="30"
+      stroke-linecap="round"/>
+      </g>
+    </mask>
+  </defs><g transform="translate(512 512) scale(0.62) translate(-512 -512)">
+  <g transform="rotate(-10 512 512) translate(-70 -40)">
+    <rect x="252" y="220" width="520" height="640" rx="72" fill="#FFFFFF" fill-opacity="0.35"/>
+  </g>
+  <g transform="rotate(6 512 540)">
+    <rect x="252" y="220" width="520" height="640" rx="72" fill="#FFFFFF"/>
+    
+    <polyline points="352,380 432,640 512,470 592,640 672,380" fill="none" stroke="url(#ink)"
+      stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 372 735 Q 512 805 652 735" fill="none" stroke="#FBBF24" stroke-width="30"
+      stroke-linecap="round"/>
+  </g></g></svg>

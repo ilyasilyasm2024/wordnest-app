@@ -1,0 +1,318 @@
+{
+  "id": "everyday-verbs",
+  "version": 1,
+  "sourceLang": "en",
+  "translations": ["ar", "fr"],
+  "title": {
+    "en": "50 everyday English verbs",
+    "fr": "50 verbes anglais du quotidien",
+    "ar": "50 فعلًا إنجليزيًا يوميًا"
+  },
+  "description": {
+    "en": "The verbs you need to talk about your day.",
+    "fr": "Les verbes indispensables pour parler de votre journée.",
+    "ar": "الأفعال التي تحتاجها للحديث عن يومك."
+  },
+  "cards": [
+    {
+      "term": "be",
+      "ar": "يكون",
+      "fr": "être",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "have",
+      "ar": "يملك",
+      "fr": "avoir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "do",
+      "ar": "يفعل",
+      "fr": "faire",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "go",
+      "ar": "يذهب",
+      "fr": "aller",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "come",
+      "ar": "يأتي",
+      "fr": "venir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "see",
+      "ar": "يرى",
+      "fr": "voir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "look",
+      "ar": "ينظر",
+      "fr": "regarder",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "hear",
+      "ar": "يسمع",
+      "fr": "entendre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "listen",
+      "ar": "يستمع",
+      "fr": "écouter",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "say",
+      "ar": "يقول",
+      "fr": "dire",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "speak",
+      "ar": "يتكلم",
+      "fr": "parler",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "tell",
+      "ar": "يخبر",
+      "fr": "raconter",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "ask",
+      "ar": "يسأل",
+      "fr": "demander",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "answer",
+      "ar": "يجيب",
+      "fr": "répondre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "know",
+      "ar": "يعرف",
+      "fr": "savoir, connaître",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "think",
+      "ar": "يفكر",
+      "fr": "penser",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "understand",
+      "ar": "يفهم",
+      "fr": "comprendre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "learn",
+      "ar": "يتعلم",
+      "fr": "apprendre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "teach",
+      "ar": "يعلّم",
+      "fr": "enseigner",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "read",
+      "ar": "يقرأ",
+      "fr": "lire",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "write",
+      "ar": "يكتب",
+      "fr": "écrire",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "eat",
+      "ar": "يأكل",
+      "fr": "manger",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "drink",
+      "ar": "يشرب",
+      "fr": "boire",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "sleep",
+      "ar": "ينام",
+      "fr": "dormir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "wake up",
+      "ar": "يستيقظ",
+      "fr": "se réveiller",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "work",
+      "ar": "يعمل",
+      "fr": "travailler",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "play",
+      "ar": "يلعب",
+      "fr": "jouer",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "walk",
+      "ar": "يمشي",
+      "fr": "marcher",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "run",
+      "ar": "يركض",
+      "fr": "courir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "sit",
+      "ar": "يجلس",
+      "fr": "s'asseoir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "stand",
+      "ar": "يقف",
+      "fr": "se tenir debout",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "open",
+      "ar": "يفتح",
+      "fr": "ouvrir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "close",
+      "ar": "يغلق",
+      "fr": "fermer",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "give",
+      "ar": "يعطي",
+      "fr": "donner",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "take",
+      "ar": "يأخذ",
+      "fr": "prendre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "buy",
+      "ar": "يشتري",
+      "fr": "acheter",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "sell",
+      "ar": "يبيع",
+      "fr": "vendre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "pay",
+      "ar": "يدفع",
+      "fr": "payer",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "want",
+      "ar": "يريد",
+      "fr": "vouloir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "need",
+      "ar": "يحتاج",
+      "fr": "avoir besoin de",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "like",
+      "ar": "يحب",
+      "fr": "aimer",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "help",
+      "ar": "يساعد",
+      "fr": "aider",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "find",
+      "ar": "يجد",
+      "fr": "trouver",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "lose",
+      "ar": "يفقد",
+      "fr": "perdre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "wait",
+      "ar": "ينتظر",
+      "fr": "attendre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "start",
+      "ar": "يبدأ",
+      "fr": "commencer",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "finish",
+      "ar": "ينهي",
+      "fr": "finir",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "live",
+      "ar": "يعيش",
+      "fr": "vivre",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "travel",
+      "ar": "يسافر",
+      "fr": "voyager",
+      "tags": ["verbs"]
+    },
+    {
+      "term": "call",
+      "ar": "يتصل",
+      "fr": "appeler",
+      "tags": ["verbs"]
+    }
+  ]
+}

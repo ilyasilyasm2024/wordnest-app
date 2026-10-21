@@ -1,0 +1,46 @@
+# Onboarding: a fresh install opens the introduction; finishing it with the starter deck
+# lands on a deck ready to study. It never opens again after a restart.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- openLink: exp://127.0.0.1:8081
+- runFlow:
+    when:
+      visible: 'Continue'
+    commands:
+      - tapOn: 'Continue'
+- extendedWaitUntil:
+    visible:
+      id: 'onboarding-page-0'
+    timeout: 60000
+- tapOn:
+    id: 'onboarding-next'
+- assertVisible:
+    id: 'onboarding-page-1'
+- tapOn:
+    id: 'onboarding-next'
+- tapOn:
+    id: 'onboarding-target-fr'
+- tapOn:
+    id: 'onboarding-goal-plus'
+- tapOn:
+    id: 'onboarding-next'
+- assertVisible:
+    id: 'onboarding-starter-yes'
+- tapOn:
+    id: 'onboarding-finish'
+- assertVisible:
+    id: 'screen-deck'
+- assertVisible:
+    id: 'study-deck'
+
+# Restart: straight to the Decks tab.
+- stopApp
+- openLink: exp://127.0.0.1:8081
+- extendedWaitUntil:
+    visible:
+      id: 'screen-decks'
+    timeout: 60000
+- assertNotVisible:
+    id: 'screen-onboarding'

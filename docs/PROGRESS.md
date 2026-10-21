@@ -1,0 +1,459 @@
+# Progress Log
+
+Newest entries at the top. One entry per step (or per significant decision / bug fix).
+
+Template:
+```
+## YYYY-MM-DD — Step X.Y: <title> — ✅/🟨
+- Done: …
+- Tests added: …
+- Decisions / deviations from plan: …
+- Known issues / follow-ups: …
+```
+
+## 2026-10-20 — Arabic explainer video + video tools in the repo — ✅
+- Done: `docs/store/screenshots/wordnest-explainer-ar.mp4` (61 s): Arabic interface (right-to-left) with English → Arabic decks, espeak-ng Arabic narration (user's choice: the only Arabic neural voice found, Piper "kareem", has no clear license), mirrored layout (phone left, Nesty right), Arabic titles/subtitles.
+- The scratchpad that held the video tools was wiped, so they now live in `scripts/video/` (nesty.py, synth.py, build.py, configs for EN/FR/DE/AR, README). New: right-to-left mode; Arabic text is shaped by Pillow's raqm (reshape + bidi only as a fallback).
+- Gotchas: in Expo Go the Arabic layout turns right-to-left only after a JS reload and a screen change; mirrored taps (Good on the left, close on the right, tabs reversed).
+
+## 2026-10-20 — Landing page in German — ✅
+- Done: `docs/site/de/` (German texts, German explainer video SvLorV7KkRQ, German poster); the language switcher and hreflang links now list EN · FR · DE · AR. The FAQ says the app itself is in English, French and Arabic.
+
+## 2026-10-19 — Landing page (static, EN/FR/AR) — ✅
+- Done: `docs/site/` — static landing page for GitHub Pages (hero with Nesty, how it works, features, screenshots, explainer video, PDF sharing, FAQ, Google Play button with a website referrer). English at the root, `fr/`, `ar/` (RTL), light/dark, mobile-first. Pages are generated from one template by `npm run site` (`scripts/build-site.js`); see `docs/site/README.md` to publish.
+- Videos: YouTube (EN M71k04ohaAQ, FR CK3e4udOOCQ, DE SvLorV7KkRQ) behind a click-to-play poster; links to the other languages under it. Site size 10 MB → 0.7 MB.
+- Decision: plain static HTML instead of a React project (no logic, better SEO and speed, free hosting next to the privacy policy). The privacy policy URL is unchanged.
+
+## 2026-10-19 — Onboarding: no dead end after the starter deck, Skip on every page — ✅
+- Fix: finishing the intro with the starter deck replaced the whole stack with the deck screen, so it had no back button (and Android back closed the app): new users could only study. Now Decks stays underneath and the deck is pushed on top.
+- Skip is shown on every intro page, the last one too (skipping there adds no deck).
+- Tests added: onboarding.test.tsx (back from the starter deck reaches Decks; Skip on the last page). Both fail on the old code.
+
+## 2026-10-17 — Release 1.2.0 build — ✅
+- Done: version 1.2.0 in app.json. `eas env:list` showed no variables (the 1.1.0 build still had a working cloud config, per the user), so the public Supabase URL + publishable key were added to the production and preview environments (same values). Production build started on EAS.
+
+## 2026-10-17 — Store screenshots + multiple-choice layout fix — ✅
+- Done: 8 phone screenshots (1080×1920), a 1024×500 feature graphic and a 42 s tour video in `docs/store/screenshots/`, made on the emulator with demo decks (English → French, Deutsch → العربية; word pictures are Noto emoji, Apache 2.0). The demo-data screen used for it was temporary and is not in the app.
+- Fix found while shooting: in Multiple choice, the answer details (picture + example) overlapped the last options when they didn't fit (the options list had `flex: 1` and shrank). The mode is now one scrollable column that scrolls to "Continue" once answered.
+- Tests added: choice.test.tsx (options, feedback, example and Continue in one scroll column).
+
+## 2026-10-17 — Leitner minutes / hours only in test builds — ✅
+- Done: the minutes / hours choice for Leitner boxes is shown only in development (`__DEV__`) or in a build with `EXPO_PUBLIC_LEITNER_TEST_UNITS=true` (`src/features/study/leitnerUnits.ts`). Store builds always use days, and a unit saved earlier in a test build is read as days (`effectiveLeitnerUnit`) in Settings and in study.
+- Tests added: leitner.test.ts (`effectiveLeitnerUnit`); memorizationRelease.test.tsx (no unit chips; saved hours studied as days). Existing hours tests still run (Jest is a dev build).
+- Behaviour change: release users no longer see the unit chooser.
+
+## 2026-10-17 — Word pictures in the PDF export — ✅
+- Done: each card with a picture shows it as a small framed thumbnail (72px, white frame) in the exported PDF. Pictures are resized to 360px JPEG and embedded as data URIs (`src/features/share/pdfImages.ts`), so the PDF works offline. `getExportCardsWithImages` feeds the PDF; the JSON/CSV export is unchanged.
+- Tests added: pdf.test.ts (picture only for safe `data:image` URIs, `javascript:` rejected); share.test.tsx ("the PDF shows the pictures of the words").
+- Decisions: a picture that fails to resize is skipped (the card still prints). Pictures are processed one by one to keep memory low.
+
+---
+
+## 2026-10-17 — Card pictures in a consistent frame (user request)
+- New `CardImage`: every card picture sits in the same white frame (theme token `colors.imageFrame`), with the app border and radius, fixed height (`sizes.imageFrame` 180 / `imageFrameCompact` 120) and the picture centred with `contain` (no cropping or stretching). Used for the answer extras in study (regular and compact), the card editor preview and the picture-search preview.
+- Tests added (986 total): frame style and contain, compact size.
+
+## 2026-10-17 — Picture search inside the app (user: the browser → download → gallery flow was clumsy)
+- "Search on Google Images" now opens a full-screen picker **inside the app** (`ImageSearchModal`, `react-native-webview` — in Expo Go; `expo-web-browser` removed): the word is pre-filled (editable, Search reloads), Google Images loads in a WebView, an injected script turns a tap on a picture into a message with its address (instead of Google's viewer); a panel shows the picture with **Use this picture** / Choose another. Using it downloads the image (https) or decodes it (data: URI thumbnails), shrinks it like other card pictures and stores it in the app (`saveCardImageFromUrl`). No download / gallery step, no API or key.
+- Note: relies on Google's mobile page markup (best effort); if a picture can't be saved the panel says so.
+- Intended test change: the browser-flow test was replaced. Tests added (984 total): URL, opens with the word, tap → Use → picture on the saved card, data-URI thumbnails + Choose another, new search reloads.
+
+## 2026-10-17 — Search a picture on Google Images (user request)
+- Card editor → Picture: **Search on Google Images** (disabled until the word is typed) opens Google Images for the word in the in-app browser (`expo-web-browser`, public registry). The user saves a picture there (long press → Download); when the browser closes the app asks "Found a picture?" → **Choose from gallery** (existing picker: resize + save in app files). No API, key or cost; a hint explains the steps. `googleImagesUrl`.
+- Tests added (982 total): URL building, button disabled without a word, opens the right URL, then offers the gallery picker.
+
+## 2026-10-17 — Update prompt (user request)
+- Supabase table `app_config` (`20261017100000_app_config.sql`: one row per platform with `latest_version` / `min_version`, readable by everyone, editable only in the dashboard). On start and when coming back to the foreground (at most hourly) the app reads it: below `min_version` → **Update required** (modal can't be closed, only "Update on Google Play"); below `latest_version` → **Update available** with Later (remembered per version in `updateDismissedVersion`). Offline / no cloud / bad data → nothing shown (never blocks). `features/update/` (pure `version.ts`, `check.ts`, `hooks.ts`, `UpdatePrompt`). Release doc explains when to bump each value.
+- Tests added (979 total): version compare/validation/status/Later rules, policy fetch (ok, offline, missing, invalid), prompt (none, optional → store link + Later, required → no Later).
+
+## 2026-10-17 — Mark a word as mastered while studying (user request)
+- Study screen (also in practice / friendly review; not in Match): **⋮** next to the counts → "Mark as mastered" → confirmation ("moves to box 7, comes back in 2mo") → every direction of the word goes to box 7 (`repetitions` 7, Leitner box-7 interval; with SM-2 at least 60 days) and the word leaves the session. Not logged as a review. `markMastered`, `useStudySession().masterCurrent`.
+- Tests added (970 total): confirm moves both directions and removes the word, cancel changes nothing, works in practice.
+
+## 2026-10-17 — Deck long-press: Practice all words (user request)
+- The deck actions sheet adds **Practice all N words**: a friendly practice of every word of the deck (up to 200; schedule unchanged, nothing logged, no time labels), with a note that practice doesn't change review times. `useStudySession(..., { all })`, `/study?practice=1&all=1`.
+- Test added (967 total).
+
+## 2026-10-17 — Review tab: difficulty badges → friendly review (user request)
+- Review tab (both when there is something to study and when all is done): **Difficult words** card with the three badges (Medium · Difficult · Very difficult) and how many words have each; a badge with 0 words is disabled. Tapping one starts a **friendly review** of exactly those words (practice: schedule unchanged, nothing logged; header "Friendly review · Difficult"). `useDifficultyCounts`, `getPracticeItems(..., cardIds)`, `useStudySession(..., { level })`, `/study?level=1|2|3`.
+- Practice and friendly review hide the "1m / 4d" labels on the answer buttons (answers don't reschedule): `hideIntervals` on modes / `RatingButtons`.
+- Tests added (966 total): badge counts & disabled state, friendly review shows only that badge's words, no interval labels, and leaves schedule/logs untouched.
+
+## 2026-10-17 — Leitner logic review
+- Reviewed the whole flow (new word → box 1; due & right → next box; due & wrong → previous box, min 1; any answer before the due time → no change; box 7 → stays memorized; one pass per round + optional retry of forgotten words; switching SM-2 ↔ Leitner keeps progress via `repetitions`/interval; each study direction has its own box).
+- Fixed one inconsistency: difficulty-badge caps (meant for SM-2) were shortening Leitner box intervals, making words climb faster than the user's settings. In Leitner the box interval now decides; badges still show. Test added (964 total).
+
+## 2026-10-17 — Study rounds: progress bar, no repeats in Leitner, review forgotten words (user request)
+- Study screen: a **progress bar** under the header fills as the round goes (answers / (answers + left)).
+- Leitner: each word is shown **once per round** (no in-session requeue). The summary says the round is done and offers **Review the N forgotten words again** (words whose last answer was "again"), which starts another round with them (`retryForgotten`, `forgottenCount`, `round`).
+- Leitner rule extended: an answer **before the word is due** never changes it — right or wrong — so a word just sent back a box isn't sent back again in the retry round, until that box's review time.
+- Intended test changes: "early wrong demotes" → "early wrong doesn't demote again"; the in-session repeat test became the round/retry flow. 963 tests.
+
+## 2026-10-17 — Leitner: no box climbing before the review time (user report)
+- Problem: with short intervals, a word requeued in the same session could be answered again before it was due and jump boxes immediately.
+- Rule now: a right answer **before the word is due** keeps it in its box with the same review time (still recorded as an answer); right on time or late → next box; wrong at any time → previous box.
+- Tests added (963 total): early right keeps box & due, early wrong demotes, due/late right climbs, study session with minute boxes doesn't climb on the in-session repeat.
+
+## 2026-10-17 — Leitner box intervals in minutes / hours / days (user request)
+- Settings → Memorization method → Leitner: **Box intervals in** Minutes / Hours / Days (`memorization.leitnerUnit`, default days; older settings = days). Labels and summary follow the unit; a note says minutes/hours are for trying the method. The scheduler gets fractional days (`leitnerIntervalsInDays`).
+- Intended test change: the stored memorization setting now includes `leitnerUnit`. Tests added (959 total): unit conversion, old settings/unknown unit, Settings hours flow, study with hours (1h interval).
+
+## 2026-10-16 — Deck overview UX: due badges, next review, long-press actions, review by deck (user request)
+- Decks tab: each deck shows a **red badge** with the number of words to review now; when nothing is due, "Next review in 3h" (`getNextDueByDeck`, `useNextDueByDeck`). Hint "long-press a deck for quick actions".
+- **Long press on a deck** → bottom sheet: method picker (study mode for that deck), **Review N words** (only due), **Learn N new words** (only new), Open deck. `StudyScope.only = 'due' | 'new'`, `/study?only=`.
+- Review tab: **Decks to review** list (most reviews first) with red due badge and new count; tapping studies that deck. The screen scrolls when there is something to study.
+- Tests added (955 total): next-due query, only due / only new queues, deck badges & next review, long-press review / learn, review-by-deck list order + counts + tap.
+
+## 2026-10-16 — Leitner boxes + Practice anyway (user request)
+- **Memorization method** (Settings): Smart (SM-2, unchanged) or **Leitner boxes**: 7 boxes, each with a user-set interval in days (default 1·2·4·7·14·30·60, strictly increasing, steppers bounded by neighbours, reset). Right (Hard/Good/Easy) → next box, wrong (Again) → previous box (min 1), a word past box 7 stays memorized there. `scheduler/leitner.ts` (pure): the box lives in `repetitions` (0 = new), so switching methods keeps progress (no migration). In Leitner, the flashcard shows only Again / Good with the box intervals; difficulty caps still apply. Setting `memorization`.
+- **Practice anyway**: when nothing is due (deck screen, Review tab, empty study screen), practise the words that come back soonest (20, then new ones). Answers don't change the schedule and aren't logged; a missed word comes back once; header shows "Practice · schedule unchanged". `getPracticeItems`, `useStudySession(..., { practice })`, `/study?practice=1`.
+- Tests added (950 total): Leitner rules (boxes, right/wrong, top box, custom days, preview, validation), setting defaults/validation, Settings Leitner flow, Leitner study (2 buttons, box move), practice keeps schedule & logs untouched, practice from the empty study screen.
+
+## 2026-10-16 — Report AI answers (Google Play AI-generated content policy)
+- 🚩 Report on every AI result (suggestion, each example, each word of an AI deck preview): Offensive or harmful / Wrong or misleading → the item is removed and the report is inserted into the new Supabase table `ai_reports` (`20261016120000_ai_reports.sql`: insert-only for anon + authenticated via RLS, readable only in the dashboard; user_id set null if the account is deleted). Without cloud/offline the report falls back to an email to support. Privacy policy updated.
+- Tests added (938 total): report client (insert, failures, length limits, mailto), UI (suggestion reported → removed + sent + thanks; AI deck word reported → removed). Static schema test allows `ai_reports` (no cascade: reports outlive accounts as anonymous).
+
+## 2026-10-16 — AI key: Off keeps it, Edit / Remove (user request)
+- Off no longer deletes the key: `aiOwnKey.enabled = false` (key stays in secure storage; older settings without `enabled` count as on); choosing Google Gemini again turns AI back on without typing the key. A saved key shows masked ("AIza••••1234", `maskKey`) with **Edit key** (type a new one → Save & test → replaced only if it works; Cancel) and **Remove key** (confirm → deleted from the phone). Changing the model with a saved key saves it right away; "Test" re-checks the saved key.
+- Intended test change: "Off removes the key" became "Off keeps the key; On works without typing it". Tests added (932 total): edit replaces key, remove deletes after confirm, masked key, settings with `enabled`.
+
+## 2026-10-16 — Bug fix: "AI help is not available right now" when signed in
+- Cause (checked on the user's project with the test user): signed in without a Gemini key, the app fell back to account AI and called the Edge Function `ai-assist`, which isn't deployed (404 "Requested function was not found").
+- Fix: account AI is opt-in (`EXPO_PUBLIC_AI_SERVER=true`, `serverAiEnabled()`); by default AI = the user's own Gemini key, and without one the user gets "AI is off → Open Settings". Docs and `.env.example` updated. Server-AI tests enable the flag; new test: signed in without key → "AI is off", no function call.
+
+## 2026-10-16 — "AI is off" prompt (user request)
+- AI entry points are always visible now (✨ Suggest translation / examples, ✨ Add words with AI on a deck, Create a deck with AI on Starter decks, Fill with AI on a new deck). When AI isn't set up, tapping shows "AI is off — turn it on in Settings → AI assistant" with **Open Settings**, which opens Settings with the AI section expanded (`?open=ai`). `useAiGate().ensureAi()`. The new-deck card shows "Turn on AI in Settings" instead of the topic field; the AI deck screen's empty state has an Open Settings button.
+- Intended test changes: the two "hidden when off" tests now check the prompt and the Settings jump; Settings tests' expo-router mock gained `useLocalSearchParams`.
+
+## 2026-10-16 — Share links removed (user request)
+- Removed from the app: "Create share link" on the Share deck screen, "Got a share link?" on Import, the `/shared/[id]` route, `features/share/link.ts` (+ its tests and strings). Sharing stays by file: WordNest (.wordnest.json), PDF, CSV. The `shared_decks` SQL migration file is kept (may already be applied; unused). Privacy policy updated (no share links).
+- Intended test removals: the share-link client tests and the three share-link UI tests. 929 tests.
+
+## 2026-10-16 — "Sync failed" after login: cause found + reason shown in the app
+- Checked the user's Supabase project with the test user: pulls OK, pushing words failed with "Could not find the 'is_favorite' column of 'cards'" — the favorites SQL (`20261016100000_card_favorite.sql`) hadn't been run. Fix on the server: run it (+ `notify pgrst, 'reload schema'`).
+- App: the sync status now keeps the failure message and Settings shows it under "Sync failed" (also logged). Test: offline sync shows "Network request failed".
+
+## 2026-10-16 — Contact & feedback (user request)
+- Settings → **About & feedback**: "Send feedback or report a problem" opens an email to ilyas.qb.dev@gmail.com with a subject and a footer (app version · system · language); without an email app, an alert shows the address. "Rate WordNest on Google Play" (market:// on Android, web link otherwise). The address is shown in the section. `feedbackMailto`, store URLs moved to `lib/links.ts`.
+- Tests added (937 total): mailto builder, store URLs, feedback email, no-mail fallback, rate link.
+
+## 2026-10-16 — Settings: collapsible sections (user request)
+- New `CollapsibleCard` (header with icon, title, short summary and chevron; `accessibilityState.expanded`; body rendered only when open). Every Settings section uses it and starts closed: Appearance (theme · language), Account & sync (email / not signed in), AI assistant (provider / Off), Study (goal · new words), Daily reminder (time / Off), Word notifications (On · every … / Off), Tags & introduction, Pronunciation (speed), Difficult words, About (version), Developer.
+- Tests: `openSection()` helper (`src/test-utils/settings.ts`) added before Settings interactions in 12 screen-test files (intended change: sections are closed by default); E2E flows 01/40/50 tap the section first. New tests (932 total): CollapsibleCard open/close/summary/defaultOpen, Settings starts closed with summaries.
+
+## 2026-10-16 — Word notifications every few minutes (user request)
+- Intervals are now in minutes: 2, 5, 7, 10, 15, 20, 30, 45 min, 1, 2, 3, 4, 6 h (`everyMinutes`; settings saved with the old `everyHours` are converted). Slots run from start hour to end hour inclusive. Pending notifications are capped (iOS 40, Android 200); when a day needs more, Settings says how many hours are planned and to open the app now and then (the plan refills on every open). `wordsPerDay` helper.
+- Intended test changes: `everyHours` → `everyMinutes` in tests. Tests added (929 total): 5-minute slots, per-day count and Android cap, migration of old settings, UI labels + refill warning.
+
+## 2026-10-16 — Bug fix: notifications couldn't be turned on in Expo Go (Android)
+- Cause (user's logs): `setNotificationChannelAsync` throws in Expo Go on Android ("NotificationsChannelsProvider" is null) — a limitation of Expo Go, not of store builds.
+- Fix: creating our "Study reminders" channel is best-effort; when it fails, notifications are scheduled on the phone's default channel instead of aborting. Intended test change: the "failure shown" test now simulates a permission error; a new test covers the Expo Go channel failure.
+- Tests: 926 total.
+
+## 2026-10-16 — Word notifications: visible errors + "Send a test now" (user report: "On does nothing")
+- Turning on notifications (word notifications and daily reminder) swallowed errors; now a failure shows "Notifications couldn't be turned on" with the reason (and logs it). New **Send a test now** button shows a word notification ~5 s later, so users don't wait for the next hour slot. No minimum number of words.
+- Tests added (925 total): test notification content + confirmation, failure alert.
+
+## 2026-10-16 — Favorites + word notifications (user request)
+- **Favorites**: migration `0005_card_favorite` (`cards.is_favorite`, upgrade test), ☆/★ button on each word in a deck (`useCardActions().toggleFavorite`, `setFavorite`), synced (mapper + Supabase `20261016100000_card_favorite.sql` — **must be run in the SQL editor, otherwise uploads of words fail**).
+- **Word notifications** (Settings): On/Off (asks permission), words from ⭐ Favorites and/or chosen decks, every 1/2/3/4/6 h, active hours (from/until), summary "N notifications a day between … from N words". `reminders/wordPlan.ts` (pure): slots inside the window after now (3 days, ≤ 40 — phones cap pending notifications), shuffled rounds without repeats, seeded by the local day so re-planning doesn't reshuffle; content "💡 word" / "translation — example". `getWordPool`. Scheduled together with the daily reminder by `syncReminders` (sorted, one replace), rescheduled on changes/foreground as before. `seededRandom` added to `lib/random`.
+- Tests added (923 total): slots/cap/window, no-repeat rounds, seed stability, content, settings validation, word pool (decks, favorites, union, deleted), sync (with/without daily reminder, sorted), favorite syncs between phones, migration 0004 → latest, UI (star toggle, settings flow & summary).
+
+## 2026-10-16 — PDF redesign: flashcard style (user request)
+- New look: gradient hero (indigo → violet) with decorative bubbles, framed logo, deck name, pills for "language pair · N words" and the export date; words as **flashcards in a 2-column grid** (accent bar cycling the deck colors, number badge, word + transcription, colored translation, example in a quote box, tags), cards never split across pages; dashed "Made with WordNest — free on Google Play" footer. A per-page frame was tried and dropped (Chromium print draws fixed frames badly). Checked with headless Chrome.
+- Intended test change: PDF tests now count cards instead of table rows and check the per-card example block / accent colors.
+
+## 2026-10-16 — Bug fix: PDF export in Expo Go ("Missing READ permission", "Not allowed to read file")
+- Cause (from the user's Metro logs): in Expo Go, expo-print saves the PDF outside the app's scoped folders, so it can be neither copied nor shared.
+- Fix: `printToFileAsync({ html, base64: true })`, then the PDF is written from base64 into our own cache as "Deck.pdf" and shared from there (works in Expo Go and store builds). Intended test change: the rename-fallback test is replaced by "PDF written into the app cache from base64".
+- Tests: 906 total.
+
+## 2026-10-16 — Bug fix: "Share as PDF" did nothing (user report)
+- Errors were swallowed, so a failure looked like nothing happening. Now: if renaming the printed file fails, the PDF is shared under its original name; any other failure shows "Couldn't create the PDF" with the reason (and logs it).
+- Tests added (906 total): failure alert with reason; rename failure still shares.
+
+## 2026-10-16 — Share a deck as PDF (user request)
+- Share deck → **Share as PDF**: `expo-print` renders `features/share/pdf.ts` (pure HTML builder): indigo header with the app logo, "WordNest · tagline", deck name, language pair & word count, optional description; a table with one word per row (#, word + transcription + tags, translation, example + its translation — example column only if any), header row repeated on each page, rows never split; footer "Made with WordNest — … free on Google Play" with logo, export date. Text is escaped and each cell picks its own direction (Arabic punctuation correct), left-aligned. Colors come from `palette.ts`.
+- Logo embedded as base64 (`src/features/share/pdfLogo.ts`, generated by `scripts/generate-pdf-logo.js`, now part of `npm run brand`) so the PDF works offline. Checked visually with headless Chrome (3-page sample).
+- Tests added (904 total): logo/name/subtitle/rows/footer, example column rule, escaping + direction, UI (PDF shared as Deck.pdf, words in order).
+
+## 2026-10-16 — Bug fix: "Could not read this file" for a .wordnest.json (user report)
+- Likely cause: files picked from other apps can arrive as `content://` URIs that the new `File` API can't open (not reproducible in tests without a device).
+- Fix: `readPickedText` tries `File.text()`, then the legacy `readAsStringAsync` (handles content://), then `fetch`; strips a byte-order mark. If all fail, the Import screen shows the real reason under "Could not read this file." and logs it (Metro terminal) for diagnosis.
+- Tests added (900 total): content:// + BOM file imports through the fallback; unreadable file shows the reason.
+
+## 2026-10-15 — Bug fix: .wordnest.json files hard to import (user report)
+- Symptom: the Import screen only talked about CSV and the system picker could grey out `.wordnest.json` files (Android often gives shared files a generic type).
+- Fix: the picker shows all files (`*/*`) and the app checks the extension (`.csv`, `.tsv`, `.txt`, `.json`) and the content (WordNest package first, then CSV); other files get "Choose a .wordnest.json or .csv file". Texts: "Import", "Choose a file (WordNest or CSV)", help mentions both formats (EN/FR/AR).
+- Tests added (898 total): picker asks for all types; unsupported file refused with a clear message.
+
+## 2026-10-15 — New deck: "Fill with AI" (user request)
+- New deck form shows an optional **✨ Fill with AI** topic field when AI is available (own Gemini key or account). With a topic, the button becomes "Create & add words with AI": the deck is created, then the AI generator opens on that deck with the topic filled in (review → Add). Without a topic it works as before. `DeckForm` takes optional `children` above the submit button; `/ai-deck` accepts `?topic=`.
+- Tests added (896 total): hidden without AI; create → generator prefilled & targeting the new deck → words added to it.
+
+## 2026-10-15 — AI decks never repeat known words (user request)
+- Problem: generating the same topic twice gave the same words.
+- Done: `generateDeckFromTopic` takes `exclude` (≤ 300 known words, cleaned/deduped); the prompt tells the model to avoid them, and the result drops them anyway (comparison ignores case, accents and punctuation — `normalizeTerm`). An answer whose words are all known returns an empty list ("No new words this time") instead of an error. `features/ai/repository.getKnownTerms` (words of the chosen deck, or of every deck in that language). AI deck screen: **Save to** (New deck / any existing deck, which sets the languages), "N words you already have won't be suggested again", **Generate more words** (also avoids the words already in the preview), "Add N words to “Deck”". Deck screen: **✨ Add words with AI** (opens the generator for that deck).
+- Tests added (894 total): exclude validation/cap, prompt, filtering with case/accents, empty-after-filter, normalizeTerm, known terms by deck/language, UI (add to existing deck: known words sent, repeat filtered, "more" avoids preview words, saved into the deck; all-known → "No new words").
+
+## 2026-10-15 — AI assistant: Google Gemini only, free models (user request)
+- Settings → AI assistant now offers only **Google Gemini** (free tier, no card). The model list keeps only free-tier text models (Flash / Flash-Lite; Pro, image, TTS, live, embedding removed) with **`gemini-3.1-flash-lite` recommended** and listed first; it is preselected when available. A note says daily limits apply and that Google may use free-tier requests. Old saved providers (Groq, etc.) fall back to Off. The Edge Function keeps supporting other providers server-side.
+- Intended test changes: own-key tests now use Gemini instead of Groq/Claude.
+- Tests: free-model filter + ordering, Gemini config, UI (only free models listed, recommended marked and preselected, pick another, save).
+
+## 2026-10-15 — Bug fix: own API key with Grok / OpenAI (user report)
+- Symptoms: Grok said the default model doesn't exist; a brand-new OpenAI key said "limit reached".
+- Causes: hard-coded default model names go stale; OpenAI/xAI return 429/403 with `insufficient_quota` / "no credits" for accounts without billing, which we showed as a daily limit.
+- Fix: Settings → AI assistant now **loads the models the key can use** from the provider (`/models`, chat models only) and shows them as a list to pick from; one is preselected automatically (preferred, else a small/fast one). New error `noCredit` ("add credit or pick a free provider"), and the provider's own message is shown under ours; a provider rate limit no longer says "today's AI limit".
+- Tests added (886 total): model listing (OpenAI-compatible + Claude, filtering, errors with code/message), model picking, `noCredit` / `invalidModel` mapping, UI (pick a model from the list, no-credit explained with the provider message).
+
+## 2026-10-15 — Step 5.3 follow-up: AI with your own API key (user request)
+- Edge Function: providers are configurable (`providers.ts`): Claude (default) or any OpenAI-compatible API (Grok, Gemini, Groq, OpenRouter…) via `AI_PROVIDER` / `AI_API_KEY` / `AI_BASE_URL` / `AI_MODEL` secrets.
+- App: Settings → **AI assistant**: pick Google Gemini, Groq, OpenRouter, xAI Grok, OpenAI or Claude, paste a key, optional model, "Save & test" (a real test call; only a working key is saved). The key is kept in `expo-secure-store` (never in the DB, never synced); provider/model in settings (`aiOwnKey`). With a key, the ✨ buttons and "Create a deck with AI" work **without an account**, calling the provider directly from the phone (`createDirectAi`, shared prompts/parsing). "Off" deletes the key. New errors: `invalidKey`, `invalidModel`. Privacy policy: new section.
+- Note: default model names are suggestions and editable (providers rename models).
+- Tests added: provider config + calls (Claude / OpenAI-compatible / errors), own-key providers and settings validation, direct client (ok, 401/403/404/429/500, network, unreadable), UI (save & test → key only in secure storage → ✨ works without account; refused key not saved; Off deletes the key).
+
+## 2026-10-15 — Step 5.4: Share a deck — ✅ (file sharing works now; links once the project exists)
+- Done: `features/share/deckPackage.ts` (pure): `.wordnest.json` format `{ format: 'wordnest-deck', version: 1, exportedAt, deck, cards }` (words + tags; no progress/history/images), `parseDeckPackage` (refuses non-WordNest files, damaged packages and **newer versions**), file name, share id extraction. `repository.ts` (build from a deck / import as a fresh copy). `link.ts` (signed-in upload → `wordnest://shared/<id>`; download by id without an account). SQL `20261015140000_shared_decks.sql` (owner insert/delete, read only via `get_shared_deck`). UI: deck header ✈ → **Share deck** screen (WordNest file / CSV / share link + system share), Import screen recognises `.wordnest.json` files (preview → "Import as a new deck") and accepts a pasted share link, route `/shared/[id]`.
+- Privacy policy (md + html) rewritten for accounts, sync, AI assist, sharing, reminders and account deletion — must be re-uploaded to GitHub Pages and the Play "Data safety" form updated before shipping a cloud-enabled build.
+- Tests added (859 total): package round-trip, version field + newer/zero/string versions, not-WordNest, damaged, cleanup of words/tags/direction, file names & links; repository (friend gets a fresh copy with tags and both directions); links (create, needs sign-in, upload failure, download, missing/newer/network); UI (send file without account, friend imports the file, newer file refused, create link, paste link → preview → import, no-cloud message).
+
+## 2026-10-15 — Step 5.3: AI assist — ✅ (code + tests; works once the function is deployed with a key)
+- Done: Edge Function `supabase/functions/ai-assist/`: `logic.ts` (pure, shared with the app: request validation, prompts that treat user text as data and ask for JSON only, tolerant JSON extraction, strict result validation with dedupe/limits), `handler.ts` (auth → validate → quota → model → parse, deps injected), `index.ts` (Deno wiring: user JWT via supabase-js, `ai_take_quota` RPC, Anthropic Messages API, model `claude-haiku-5-5` overridable with `AI_MODEL`). SQL `20261015130000_ai_usage.sql` (daily counter, RLS on with no policies, security-definer `ai_take_quota`). App: `features/ai/client.ts` (functions.invoke, error mapping, re-validation), `useAi` (signed-in only), **✨ Suggest translation / Suggest examples** in the card editor (fills the form; the user saves), **Create a deck with AI** screen (`/ai-deck`, from Starter decks): topic, word count 5–30, languages → editable preview (fix / remove) → Save. Deno entry excluded from tsc/ESLint; logic/handler added to the purity rule (with streak, stats, reminder plan and sync merge, which were missing).
+- Tests added (840 total): logic (3 actions, 10 refused inputs, prompts, fenced/broken JSON, each result shape incl. drop/dedupe/count), handler (ok, signed out, invalid input before quota, daily limit, model/quota failure, bad output), client (invoke + validation, invalid input, malformed answer, HTTP/network errors), UI (hidden signed out, suggest → Use → save, error message, AI deck signed-out state, generate → edit → remove → save deck).
+
+## 2026-10-15 — Step 5.2: Two-way sync — ✅ (code + tests; two-phone check once the project exists)
+- Done: local migration `0003` (tables `sync_outbox`, `sync_state`) + custom `0004` (18 SQLite triggers recording every insert/update/delete of the 6 synced tables, muted while applying server rows; existing rows queued). `features/sync/`: `merge.ts` (pure: `decide`, `canonicalTagId`, `backoffMs`), `remote.ts` (`SyncRemote` interface + Supabase implementation), `local.ts` (outbox, cursors, per-table mapping local ↔ server, tombstones), `engine.ts` (`syncOnce`: account switch → re-queue everything; pull pages by `rev`; apply in FK order; merge same-name tags; push in chunks; clear only unchanged outbox entries), `status.ts`, `hooks.ts` (`useSyncRunner` in the root layout: sign-in, foreground, 15 s after changes, Sync now, backoff), `SyncStatusRow` in the Account card. `e2e/50-sync.yaml` (manual-assisted).
+- Decisions: last-write-wins uses the **change time recorded by the trigger** (not `updated_at`, which some code paths don't move and tests inject); equal time → server wins. Card progress is matched by card + direction (row ids differ per phone). Images and settings are not synced.
+- Intended test change: `migrations.test.ts` "create every table" now lists `sync_outbox` and `sync_state`.
+- Tests added (801 total): merge rules (new, local newer, remote newer, equal, delete vs edit both ways, unknown delete, tag id, backoff), migration 0003 → latest queues existing rows, engine with two phones + fake server (deck with words/progress/tags/history, first sign-in merge with no loss, offline queue then upload, conflicting edits, newer server edit, delete propagates, tag link removal, review-log union, same tag merged, idempotent, no echo upload, account switch), app (words from another phone appear + sync time, Sync now uploads, **works fully offline then retries**, signed out sends nothing).
+
+## 2026-10-15 — Step 5.1: Supabase + optional sign-in — ✅ (code + tests; live check once the project exists)
+- Phase 4 validated by the user on device ("sf dakchi nadi").
+- Done: `@supabase/supabase-js` (public registry). `src/lib/cloudConfig.ts` reads `EXPO_PUBLIC_SUPABASE_URL` / `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (`.env.example`; `.env` git-ignored); no config → offline-only, account UI hidden. `features/account/client.ts` (session in expo-sqlite localStorage, auto-refresh tied to AppState), `auth.ts` (email **code** sign-in: `signInWithOtp` + `verifyOtp`, local sign-out, delete account via `delete_my_account` RPC, error mapping), hooks `useAuth` / `useSession`. Settings → **Account & sync** card (email → code → signed in; sign out; delete with confirm).
+- Supabase: `supabase/migrations/20261015120000_sync_tables.sql` — per-user mirror tables (decks, cards, card_progress keyed by card+direction, review_logs, tags without unique name, card_tags), `rev` change counter + last-write-wins trigger, RLS own-rows policy on every table, `delete_my_account()` (security definer, authenticated only). `scripts/check-rls.mjs` live check with two test users; setup steps in `docs/CLOUD.md`.
+- Deviations: session stored with expo-sqlite localStorage (Expo's Supabase guide) instead of `expo-secure-store` (2 KB value limit is too small for Supabase sessions); email code instead of magic link (no deep link needed, works in Expo Go); env via `EXPO_PUBLIC_*` without `app.config.ts`.
+- Test infra: `@/features/account/client` mocked to `null` in `jest.mocks.js` (cloud off by default); `src/test-utils/fakeSupabase.ts` fake client.
+- Tests added (774 total): cloud config, auth error mapping, auth service (send code, invalid email, rate limit / network, verify, wrong code, sign-out clears session, delete account ok/failure), Settings account UI (hidden without config, full sign-in, errors, sign out + delete), static Supabase SQL checks (RLS on every table, owner FK cascade, delete function permissions, no secrets).
+
+## 2026-10-15 — Bug fix: app failed to load in Expo Go (Android) after Step 4.4 — ✅
+- Symptom (user, Expo Go Android): `Cannot find native module 'ExpoTopicSubscriptionModule'` from `import * as Notifications from 'expo-notifications'`, then every route "missing the required default export".
+- Cause: the expo-notifications entry point also loads push-only modules (FCM topic subscription) whose native side isn't in Expo Go on Android. Jest mocks the package, so tests didn't see it.
+- Fix: `src/features/reminders/expoNotifications.ts` deep-imports only the local-notification modules (schedule, cancel, permissions, handler, channel). Checked the exported Android bundle no longer contains the topic/push modules.
+- Tests added (747 total): guard that no source file imports the `expo-notifications` entry point, and that every deep import exists and doesn't touch topic/push-token code.
+
+## 2026-10-15 — Step 4.5: Onboarding — ✅ (device check at end of phase)
+- Done: `/onboarding` (4 pages with dots, Skip, Back/Next): welcome + UI language, how spaced repetition works, setup (translation language Arabic/French + daily goal), "Start with 100 essential words?" (Add / Not now) → **Start learning** opens the new deck (or the Decks tab without one). `features/onboarding/repository.ts`: `shouldOpenOnboarding` (not done and no live decks — people updating with decks never see it), `completeOnboarding` (goal + starter deck + flag, one transaction), `skipOnboarding`. The Decks tab redirects to the intro while needed. Settings → "Show the introduction again" (replay: no deck added by default, finishing goes back to Settings).
+- E2E: `subflows/open-app.yaml` now skips the intro when it shows (every flow uses it); new `e2e/41-onboarding.yaml`.
+- Test infra: `jest.mocks.js` replaces `@/features/onboarding/launch` with `false` so existing screen tests on a fresh DB still start on Decks; onboarding tests `jest.unmock` it (documented in 03-TESTING-STRATEGY).
+- Tests added (745 total): flag logic (fresh, done/skipped, existing decks, deleted decks), completion (goal, flag, 100-word French deck named in the UI language, no deck), screen (full flow → deck ready with goal 25, back + no deck, skip never again after restart, replay from Settings).
+
+## 2026-10-15 — Step 4.4: Reminder notifications — ✅ (device check at end of phase)
+- Done: `expo-notifications` (`npx expo install`, public registry; config plugin with brand color). Settings → **Daily reminder** (On/Off, hour, minute by 15). Permission is asked only when the user turns the reminder on; refused → explanation, stays off. `src/features/reminders/plan.ts` (pure): one-off reminders for the next 7 days at the chosen local time, today's skipped once the goal is met, "N words are waiting" (reviews pile up day after day), streak in today's title, otherwise an invitation to learn new words. `notifications.ts` wraps the native API (handler, Android channel "Study reminders", DATE triggers). `useReminderSync` (root layout) rebuilds the plan 1.5 s after study/settings/language changes and when the app returns to the foreground; an identical plan isn't rescheduled.
+- Decision: one-off DATE notifications instead of one DAILY repeating trigger, because a repeating notification can't change its text per day or skip a day when the goal is met. Works in Expo Go (local notifications are still supported there).
+- Fixed a flaky assertion in the 4.3 stats repository test (it sorted random UUIDs).
+- Known: `expo-doctor` reports newer patch versions of expo / expo-router / expo-linking (upstream releases, not changed in this step).
+- Tests added (733 total): plan (today / tomorrow / goal met / piling up / streak only today / same local time across month end and clock changes), content texts, sync (off → cancel, schedule with text + channel, skip today after goal, no permission, identical plan), settings (defaults & invalid times), screen (permission only on turning on, refused → alert & off, time steppers).
+
+## 2026-10-15 — Step 4.3: Statistics screen — ✅ (device check at end of phase)
+- Done: `src/features/stats/stats.ts` (pure): `cardStatus` / `statusTotals` (per word, across directions), `accuracy` / `accuracyByDeck`, `reviewsPerDay` (30 days), `heatmap` (13 weeks × 7 days, levels 0–4 by quarter of the busiest day), `forecast` (14 days, overdue → today). `repository.getStatsData(db, deckId?)` + `listStatsDecks`. Stats tab: deck filter chips (All + decks with words), daily goal card (All only), words by status (stacked bar + legend), activity bars + heatmap, accuracy (last 30 days + per deck), coming reviews bars, hardest words (most lapses, top 10). Empty state for a new user. Charts are plain Views (no SVG dependency).
+- Theme: new tokens `colors.heat[0..4]` (light/dark) and `sizes.chartHeight` / `sizes.heatCell`; palette `indigo200`, `indigo800`. `addDays` added to `features/streak`.
+- Decisions: **mastered** = every studied direction in review with an interval ≥ 21 days; "learning" = anything started but not mastered. Answers of deleted words stay in activity/accuracy (it's the user's history); totals, forecast and hardest words use live words in directions the deck studies.
+- Tests added (716 total): status rules, totals per word, accuracy & per deck, last days, golden per-day activity, golden heatmap levels, forecast (overdue, today, window, time zone), repository (all vs deck, deleted words & switched-off directions, empty), screen (empty state, values for all decks, deck filter).
+
+## 2026-10-15 — Step 4.2: Daily goal & streak — ✅ (device check at end of phase)
+- Done: `src/features/streak/streak.ts` (pure): local day keys with an injectable time-zone offset, calendar `previousDay` (DST-safe), answers per day, `computeDailyProgress` (today / goal / remaining / current & longest streak). `repository.getDailyProgress` (all review logs + `dailyGoal` setting), hooks `useDailyProgress`, `useGoalCelebration`. **DailyGoalCard** ("12 / 20 today", progress bar, 🔥 streak, best) at the top of the Decks list and on the session summary. Snackbar "🎉 Daily goal reached! 🔥 N-day streak" the moment the goal is reached during a session (only if it wasn't already met). E2E `e2e/40-streak-goal.yaml`.
+- Decision: a day counts for the streak when **the daily goal was reached** that day (current goal; one answer = one review log, so Match pairs count each). Today not done yet keeps yesterday's streak. Days follow the device's current time zone (after travelling, days are recomputed as the user lives them now).
+- Gotcha: Jest runs in the machine time zone, not UTC (`process.env.TZ` in jest.setup is applied too late) → time-zone tests inject offsets instead of changing TZ.
+- Tests added (692 total): 22 streak unit tests (day keys, month/leap/year boundaries, consecutive, gap, below-goal day, today-not-done, longest across months, DST spring/fall in Paris, travelling to Tokyo), repository, UI (Decks tab widget, celebration at the 5th answer + streak 2 + summary card, no celebration when already met).
+
+## 2026-10-15 — Step 4.1: Settings screen — ✅ (device check at end of phase)
+- Done: new settings `language` (System / English / Français / العربية), `dailyGoal` (answers per day, 5–500 by 5, default 20, used by 4.2) and `newCardsPerDay` (0–200 by 5, default 20). Settings screen: language chips under Appearance (switches immediately; Arabic ↔ Latin shows "Restart needed" because the RTL layout only changes after a restart), new **Study** card with both steppers. `switchLanguage` / `languageFor` in `src/i18n`; `PersistedLanguage` in the root layout applies the stored language before the first screen. `Stepper` got a `step` prop. Theme, TTS and About already existed (0.3 / 2.5 / 6.3).
+- Decision: "new words per day" is one app-wide value: changing it updates every deck (`setNewCardsPerDayForAllDecks`) and new decks start with it (no per-deck editor yet).
+- Phase 3 validated by the user ("ok doz l phase 4").
+- Tests added (670 total): settings defaults / round-trip / 9 invalid stored values, new-deck default + all-decks update limiting today's new cards, `languageFor`, Stepper step & bounds, screen (goal +10, new words −5 updates decks, French immediately + persists after restart, Arabic asks for restart + forceRTL, no prompt between LTR languages).
+
+## 2026-10-15 — Step 3.6: Bulk actions — ✅ (device check at end of phase)
+- Done: long-press a word in a deck → selection mode (checkboxes, tap toggles, Select all / Cancel, Add button hidden). `BulkActionBar`: **Move** to another deck (keeps progress, history, tags; adds missing progress rows when the target studies both directions), **Tag** (adds one tag to all, keeps existing ones), **Reset progress** (confirm; cards become new, review history kept), **Delete** (soft delete) with an **Undo** snackbar. New `Snackbar` component (auto-hide 5 s, timer not restarted by re-renders). `src/features/bulk/{repository,hooks}.ts`.
+- Tests added (648 total): bulk repository (move keeps progress + creates target rows, empty selection, delete/restore, reset keeps logs, add tag once/case-insensitive), Snackbar (auto-hide, action, stable timer), UI (selection toggle/select all/cancel, move, tag, reset confirm, delete + Undo + auto-hide, no other deck message).
+
+## 2026-10-15 — Step 3.5: Starter decks — ✅ (device check at end of phase)
+- Done: three original decks (English terms, Arabic + French translations, tags): **100 essential words**, **50 everyday verbs**, **39 travel phrases** — `src/features/starter/data/*.json`. `decks.ts` (registry, `starterItems`, `localized`, `uniqueDeckName`), `repository.ts` (`addStarterDeck` through the CSV import pipeline, named in the UI language; adding again creates "Name (2)"; `addedStarterIds`). Screen `/starter` (translation language chips, description, word count, preview, Add / "Already in your decks · Add a copy"), opened from the empty Decks tab and from the Decks list footer; adding opens the new deck.
+- Deviation: data lives in `src/features/starter/data/` instead of `assets/starter-decks/` (Jest maps `@/` to `src/` only; same reason as the About icon).
+- Tests added (634 total): content validation for every deck (3 languages for titles/descriptions, valid languages, ≥ 30 cards, no blank fields, tags, no duplicate terms, Arabic script), helpers, repository (UI-language name, translations, tags, numbered copy, added detection), UI (add from empty Decks → deck opens with 100 cards in French, added state + copy, list footer entry).
+
+## 2026-10-15 — Step 3.4: CSV import / export — ✅ (device check at end of phase)
+- Done: `papaparse`, `expo-document-picker`, `expo-sharing`. Pure `import-export/csv.ts`: `parseCsv` (BOM, `,` `;` tab `|`, quotes/newlines, blank lines), `guessMapping` (EN/FR/AR header names, else columns 1–2), `buildImport` (per-row errors with line numbers, tags split on `,;|`), `exportCsv` (header + quoting + UTF-8 BOM for Excel/Arabic), `exportFileName`. Repository: `importCards` / `importIntoNewDeck` (one transaction, all or nothing), duplicate handling skip/keep (deck + within-file), `countDuplicates`, `getExportCards`. `files.ts`: pick file → text, write CSV to cache → share sheet. Import screen `/import` (`?deckId` or new deck with name + languages): header yes/no, column mapping per field, preview (10 rows), ready/errors/duplicates counts, import, summary. Buttons: deck header (import, export), Decks tab (import into new deck). Jest mocks for document picker / sharing; in-memory fs supports write/text.
+- Tests added (609 total): parser (delimiters, quoting, BOM, Arabic, blank/empty), mapping (EN/FR/AR, fallback), build (errors, tags), export (BOM/header/quotes, **round-trip**, file names), repository (tags, skip/keep, **atomic rollback** via a failing step, new deck rollback, export order), UI (import into deck with header detection/preview/errors/duplicates/tags, remap + keep duplicates, empty/canceled file, import into new deck, export content & share, nothing to export). E2E `30-import-export.yaml` (screens only).
+
+## 2026-10-15 — Step 3.3: Search, filter, sort — ✅ (device check at end of phase)
+- Done: `lib/text.foldForSearch` (case, accents, Arabic tashkeel/tatweel). Pure `features/search/query.ts` (`matchesQuery` over term/translation/transcription/example/example translation/notes, `overallStatus` new / learning / mastered across enabled directions, `filterCards` with status, tag, text and sorts newest / A–Z / due / hardest; rowid tiebreak). `loadSearchableCards` (live cards + enabled-direction progress + tag ids + deck name/lang; filtering in JS because SQLite can't fold accents/tashkeel). Hooks `useFilteredCards`, `useDebouncedValue` (250 ms). Deck screen rebuilt around one FlatList (header, study, `CardFilterBar` in `ListHeaderComponent`; "No words match"). Global search screen `/search` (🔍 on the Decks tab), results show the deck name and open the card editor.
+- Deviation: kept React Native's virtualized `FlatList` instead of adding FlashList — the 5,000-card query + filter runs well under budget in tests.
+- Tests added (≈580 total): fold, query (fields, accents, Arabic, status boundaries incl. 20/21 days and mixed directions, sorts, combined filters, no mutation), repository (enabled directions only, deleted excluded, tags, **5,000 cards < 1.5 s**), UI (debounced search, count, no results, clear, mastered filter, A–Z, global search across decks incl. Arabic, open card, no results).
+
+## 2026-10-15 — Step 3.2: Tags — ✅ (device check at end of phase)
+- Done: `features/tags/repository.ts` (clean names, case-insensitive uniqueness via `getOrCreateTag`, rename with duplicate/empty checks, color, delete keeps cards, `setCardTags` in a transaction, per-card / per-deck tag queries, live counts), hooks, `TagInput` (removable pills, Enter or comma adds, autocomplete suggestions reusing existing spelling). Card create/update take tag names (one transaction); "Save & add another" keeps the tags. Card rows show `#tags`. Deck screen: "Study only" chips (All + deck tags) filter the count and pass `tagId` to `/study`; `StudyScope.tagId` filters due and new cards (`exists (select … card_tags …)`). Manage tags screen (`/tags`, from Settings): rename, color, delete with confirm, empty state. EN/FR/AR strings (Arabic plurals).
+- Gotcha: drizzle `exists(sql\`select…\`)` emitted `exists select…` (no parentheses) → wrote the condition as raw SQL.
+- Tests added (≈555 total): repository (names, uniqueness, replace/dedupe, counts, per deck, rename rules, delete keeps cards, study queue by tag), UI (Enter/comma, kept tags, suggestions, row tags, edit loads tags, study only a tag, hidden filter without tags, manage screen rename/duplicate/delete, empty state).
+
+## 2026-10-15 — Step 3.1: Rich card fields + picture — ✅ (device check at end of phase)
+- Done: migration **0002** `cards.example_translation` (+ upgrade test 0001 → latest). Card input: transcription (≤ 200), example translation (≤ 1000), picture. `features/cards/images.ts` (`pickCardImage` camera/gallery with permission handling, resize ≤ 1024 px, JPEG 0.7, copy into documents; `deleteCardImage`; `cleanupOrphanImages`) + pure `imageFiles.ts`; `listReferencedImages` (soft-deleted cards included, for undo); `useImageCleanup` on startup; old picture deleted when replaced/removed. UI: `PicturePicker` (preview, Take photo, Gallery, Remove, camera-denied alert), `CardExtras` (picture, transcription, example + translation) on the flashcard back and in choice / write / listen feedback. expo-image-picker plugin with permission texts and **no microphone** (RECORD_AUDIO removed); privacy policy updated (camera & photos section) — **HTML must be re-uploaded to GitHub Pages**. Jest mocks for picker, manipulator and an in-memory file system (`jest.mocks.js`).
+- Intended changes: flashcard example testID `card-back-example` → `card-extras-example` (study test updated); `normalizeCardInput` returns the new fields (validation test updated).
+- Tests added (537 total): migration, validation, repository (new fields, referenced images), image helpers + service (cancel, camera denied, gallery without permission, resize only when wide, storage path, delete, orphan cleanup), UI (save all fields + picture, cancel, camera denied, remove deletes the file, extras on flashcard back and write feedback), app.json guard (no microphone).
+
+## 2026-10-15 — Phase 2 validated, Phase 3 starts
+- User validated all of Phase 2 on device and installed WordNest from Google Play internal testing. Phase 3 is done like Phase 2: each step closed with `verify` green + commit, device check of the whole phase at the end (per-step checklist).
+- Baseline: first `verify` after a restart had 2 timeouts (cold Babel/React Compiler cache, tests > 5 s); green twice on rerun. Jest `testTimeout` raised to 15 s.
+
+## 2026-10-14 — First successful production build ✅
+- EAS build `921bb88f` (version 1.0.0, versionCode 6) finished after the lockfile fix: install 22 s, Gradle release build, signed AAB. Downloaded to the user's `~/Downloads/WordNest-1.0.0-vc6.aab` for upload to Play Console → Internal testing.
+
+## 2026-10-14 — Store screenshots
+- From the user's 15 phone screenshots (720×1600, 9:20 — not accepted by Play, which needs 9:16), picked 8 (flashcard, multiple choice, write, listening, match, summary, mode picker, new deck); raw copies in `assets/store/screenshots/raw/`. `scripts/generate-store-screenshots.js` (`npm run store:screenshots`) frames each on a 1080×1920 brand-gradient canvas with a caption. Test checks count 2–8, 9:16, 320–3840 px, < 8 MB.
+
+## 2026-10-14 — First EAS builds failed (install phase)
+- Two `production` builds failed in "Install dependencies": `npm ci --include=dev` → `npm error Exit handler never called!` (npm bug). `npm ci` works locally (Node 22.20 / npm 10.9.3; EAS: Node 22.23.1). Only dev tools have install scripts (esbuild ×3 via drizzle-kit, unrs-resolver via ESLint); no app dependency has one.
+- 1st/2nd attempts (didn't fix it): skip install scripts; disable the EAS npm cache; pin Node 22.20.0. Added an `eas-build-on-error` hook printing npm's debug log.
+- **Root cause (found via that log): 614 `package-lock.json` entries resolved from a private registry** (`monitor.navimarsystems.com`, from the machine's global `~/.npmrc`); EAS timed out downloading them. Fix: rewrote them to `registry.npmjs.org` (verified with a clean `npm ci --userconfig /dev/null` + empty cache: 1133 packages), reverted the unneeded `eas.json` workarounds (kept Node pin + hook), and added a lockfile test that rejects any non-npmjs `resolved` URL.
+
+## 2026-10-14 — Package name changed
+- Play Console said `com.wordnest.app` is already used by another app. New package chosen by the user: **`com.ilyasqb.wordnest`** (Android package + iOS bundle id). No build had been uploaded yet, so nothing else changes.
+
+## 2026-10-14 — Release setup (user request, part of Step 6.4 done early)
+- Done: Android package **`com.wordnest.app`** (chosen by the user — then rejected by Play Console as already taken; replaced by **`com.ilyasqb.wordnest`**, see below) and iOS bundle id; `eas.json` with `preview` (APK, internal) and `production` (AAB, auto-increment `versionCode`, remote app version) build profiles and a `submit` profile (internal track, draft); `docs/RELEASE.md` (step-by-step EAS + Play Console); `docs/privacy-policy.md` (offline app, no data collected). expo-doctor 21/21; test guards package + profiles.
+- Pending (needs the user): Expo account + `eas login` / `eas init`, first `preview` build to test, then `production` AAB upload; host the privacy policy. User already has a Google Play Developer account.
+- Privacy policy published by the user on GitHub Pages: https://ilyasilyasm2024.github.io/wordnest-privacy/ (verified reachable); linked in Settings → About (`src/lib/links.ts`), test added.
+- Store kit added: `docs/store/` — privacy policy (contact **ilyas.qb.dev@gmail.com**, chosen by the user) as Markdown + standalone HTML page, `listing-en.md` (title 26/30, short 79/80, full description of shipped features only, release notes), `PLAY-CONSOLE.md` (privacy page on Google Sites, screenshots list, every App content answer, internal testing tonight, closed-test rule before production). Brand script now also renders `assets/store/play-icon-512.png` and `feature-graphic.png` (1024×500, Noto Sans).
+
+## 2026-10-14 — Branding: WordNest (user request, part of Step 6.3 done early)
+- Name chosen with the user: **WordNest** (English, meaningful for everyone). Logo designed with the user's pick: two stacked flashcards + "W" + a small amber "nest" arc, indigo → violet gradient.
+- Done: `scripts/generate-brand.js` (`npm run brand`, renders SVG with `@resvg/resvg-js` dev dependency) → `icon.png`, Android adaptive foreground/background/monochrome, `splash-icon.png`, `favicon.png` (+ SVG sources in `assets/brand/`). `app.json`: name/slug/scheme `wordnest`, iOS icon PNG (old `assets/expo.icon` removed), splash on brand indigo (dark: deep indigo), adaptive background color. Settings → About card (logo, name, tagline, version). DB file name kept as `kalimat.db` (renaming would lose data).
+- Tests added (511 total): branding guard (name, every image in app.json exists, PNG sizes, SVG sources), About card. Icon layers checked visually and by alpha (monochrome cut-out).
+- Pending: user device check (Expo Go shows the splash and name from app.json; the home-screen icon only changes in a real build — Phase 6.4).
+
+## 2026-10-14 — Step 2.6: Match pairs — ✅ (Phase 2 code complete; device check pending)
+- Done: pure `modes/match.ts` (`createMatchBoard`, `matchReducer` select/toggle/match/mismatch counting both cards, duplicate-answer safe, `isBoardComplete`, `matchRatings`: 0 mistakes → good/easy by speed, 1 → hard, 2+ → again, fillers unrated). Session `answerItem` (answer any queued item; `answerCurrent` now delegates to it). Study hook refactored (`record`, `upcoming(n)`, `answerBatch`). `MatchMode` (two columns, selected/wrong/matched tile states, progress "x / y pairs", "Well done!" + Continue → next board). Board of up to 6 queue items (progress id as identity, works with both directions), filled to 4 with unscored pool pairs. Match enabled (min 4 cards).
+- Tests added (506 total): match board/reducer/ratings, `answerItem`; UI (6-pair board, solve → 6 match logs → next boards → summary, wrong pair → both Hard, small board filled with unscored pairs, min 4 cards). E2E 20 extended with match.
+
+## 2026-10-14 — Step 2.5: Text-to-speech + Listening — ✅ (device check at end of phase)
+- Done: `expo-speech` (bundled in Expo Go). `lib/speechLanguage.ts` (deck language → BCP 47, voice matching, rates slow/normal/fast, slow replay 0.5). `features/tts/speak.ts` (`speak` stops current speech, `hasVoiceFor` tolerant of devices listing no voices). `SpeakButton` (explains "No voice available" with the language name). Speaker buttons on flashcards (prompt + answer, in their languages), card editor (term), card rows. Settings → Pronunciation: speed chips + auto-play on/off (`ttsRate`, `ttsAutoPlay`); auto-play reads the prompt when a flashcard appears. Write UI extracted into `TypeAnswer` (shared); **ListenMode** (plays the term on arrival, Replay, Slow = hint, type what you heard). Listen enabled. Jest mock for expo-speech.
+- Tests added (492 total): language mapping, speak/voices (errors, blank, fallbacks), TTS settings, UI (prompt/answer languages, speed from Settings, auto-play on/off, no-voice alert, editor & row buttons), Listening (auto-play + replay + correct → easy, slow → hard, wrong shows word). Write tests unchanged and green after the refactor. E2E 20 extended with listening.
+
+## 2026-10-14 — Step 2.4: Reverse direction — ✅ (device check at end of phase)
+- Done: migration **0001** `decks.study_direction` (forward / reverse / both, default forward). Deck form: direction chips ("English → French", "French → English", "Both ways") + hint. `directionsFor`, `createCard` creates rows for enabled directions, `ensureProgressRows` (idempotent backfill) called by `updateDeck`. Study queries only consider enabled directions (`liveCardAndDeck` filter); disabled directions keep rows/history. `cardSides` (recognition vs production) used by flashcards, multiple choice (options in the answer side) and write ("Type the translation" in reverse). `ModeProps` now carry `direction`, `sourceLang`, `targetLang`; study hook exposes the card's deck. Choice logic made side-agnostic (`{ id, text }`).
+- Tests added (475 total): **upgrade test 0000 → latest keeps decks/cards/progress** (new helpers `createTestDbAtMigration`, `migrateToLatest`), sides, directions repo (defaults, rows per direction, idempotent backfill, switch-off keeps history, independent scheduling, update keeps direction), UI (form chips → 8 cards to study, reverse flashcard/choice/write, both directions logged separately). Navigation test now derives the schema version from the journal.
+
+## 2026-10-14 — Step 2.3: Write the word — ✅ (device check at end of phase)
+- Done: pure `modes/checkAnswer.ts` — `normalizeAnswer` (case, spaces, punctuation → space, apostrophes dropped, Arabic tashkeel/tatweel ignored), `checkAnswer` (alternatives split by , / ;, verdict correct / almost [accents only, or 1 typo in 5+ letters] / wrong), `levenshtein`, `diffAgainst` (letters right/missed), `nextHint`. `WriteMode` (prompt = translation, type the term; Hint reveals the next letter; Check; feedback with spelling diff and "You wrote"; Continue → `toRating` with almost/usedHint). `AnswerDiff` component. Write enabled in the registry.
+- Tests added (460 total): normalization, verdicts (case/space/punctuation/apostrophe/tashkeel, alternatives, accents, typo boundaries, empty), helpers; UI (correct → easy, typo → hard + diff, wrong → again + locked input, hints → hard, alternatives + full session, picker enabled). E2E 20 extended with write.
+
+## 2026-10-14 — Workflow change (user request)
+- The user asked to implement the rest of Phase 2 (2.3–2.6) in one go and test every part at the end. Each step is still closed with `verify` green + a commit; device validation happens once for the whole phase with a per-step checklist.
+
+## 2026-10-14 — Step 2.2b: Difficult words (user request) — ✅
+- Why: user asked what happens to words they get wrong. SM-2 already lowers ease and re-queues, but nothing was visible. Design agreed with the user: 3 badge levels, configurable mistakes & days, exit after N correct in a row, summary of mistakes, multiple choice max Good.
+- Done: pure `difficulty.ts` (`difficultyLevel` from rating history, `capForDifficulty`, `isValidDifficultySettings`, defaults 2/4/7 mistakes · 7/3/1 days · exit streak 3); `RATING_CEILING` (choice → Good); session tracks mistakes per card + `summarize().missed`; repo `getCardRatings`, `getDifficultyLevels`, `getCardNextDue`; `answer()` applies the cap before saving; `difficulty` setting; `useSetting` hook; `Stepper` component; `DifficultyBadge`; theme tokens `difficulty[0..2]` (+ palette orange400/700) with contrast tests; summary "Words to work on" (term, mistakes, badge, next review); badges on deck card rows; Settings → "Difficult words" card (bounded steppers keep thresholds increasing, reset to defaults).
+- Intended behaviour change: multiple choice instant answers now rate Good (choice UI test and rating test updated).
+- Tests added (436 total): difficulty levels/streak/re-entry/custom, cap, validation, choice ceiling, session missed ordering, repo queries, difficulty setting, UI (summary missed list, perfect session, Very difficult capped to 1 day, deck badges, settings bounds/persist/reset, badges follow settings).
+- Validated: user got the app running again (Metro cache/connection issue, not code — the Android bundle built fine) and asked to continue.
+
+## 2026-10-14 — Step 2.2: Multiple choice — ✅
+- Done: `lib/random.ts` (`shuffle`, shared `Rng` type), `modes/choice.ts` (`pickDistractors`: never the answer or a normalized duplicate, unique, same length class first, deterministic; `buildChoiceOptions`), `ChoiceMode` (term + 4 options, green/red feedback, right answer shown, Continue → `toRating`), choice enabled in the registry (min 4 cards), modes get the scope `pool` (`listCardsInScope` / `useScopeCards`). Text colors `onSuccess` / `onDanger` (contrast-tested pairs).
+- Tests added (≈390 total): shuffle, distractors (exclusion, normalization, length preference, tiny pool, determinism), options (one correct, 4 distinct, varied position), UI (picker min-cards reason, pick & start, options, correct → easy & moves on, wrong → again + comes back, full session to summary). Updated the 2.1 picker test (choice no longer "Coming soon"). E2E `20-study-modes.yaml` started (choice).
+- Validated with 2.2b.
+
+## 2026-10-14 — Step 2.1: Mode picker + answer→rating — ✅
+- Done: `modes/rating.ts` (`toRating`, per-mode thresholds), `modes/registry.ts` (modes, availability, `resolveMode`), `modes/types.ts` (`ModeProps`), `FlashcardMode` (flashcard UI moved out of the study screen), `ModeView`. `ModePicker` (horizontal cards: icon, title, description or "Coming soon" / "Needs at least N cards") on the deck screen and the Review tab. `lastStudyModes` setting (per deck + `__all__`) with validation; `useLastStudyMode`. `/study?mode=` (validated, falls back to flashcards); review logs store the real mode. `countCards` / `useCardCount`. Pure modules added to the purity lint rule.
+- Tests added (370 total): toRating table + boundaries, registry (matches schema, availability reasons, fallback), lastStudyModes setting (round-trip, invalid entries), countCards, UI (picker states, chosen mode persisted + logged, fallback for unusable remembered/requested mode, picker on Review tab).
+- Validated by user on device.
+
+## 2026-10-14 — Step 1.6: Due counts on Decks & Review tab — ✅ (Phase 1 complete)
+- Done: `getStudyCountsByDeck` / `getTotalStudyCounts` (due reviews + new allowed today; `due + new` = queue size), hooks `useStudyCountsByDeck`, `useTotalStudyCounts`, `useStudyCount(scope, at)`; `lib/useFocusNow.ts` (time refreshed on screen focus) used by Decks, deck screen and Review tab. Deck rows show "N new" / "N due" / "Up to date". Review tab: today's total, new / to-review breakdown, **Study all** (`/study`, all decks with per-deck limits), "All done for today 🎉". Removed unused `review.empty*` strings.
+- Intended behaviour change: the Review tab empty text is now "All done for today 🎉" (navigation test updated).
+- Tests added (342 total): counts per deck incl. invariant `due + new = queue length`, introduced-today & deleted decks, totals; UI: deck badges (new → up to date after studying, daily limit), Review tab (all done, totals across decks, Study all → summary → all done), **refresh after 5 days via tab switch** (system time travel). E2E 12 extended with the Review tab check.
+- User feedback: "All done for today" didn't tell whether the app works. Added `getStudyOutlook` (total cards, next future due date, new cards over today's limit) + `useStudyOutlook`; Review tab now shows **"No cards yet" + Go to decks** for an empty app, and under "All done": **"Next review in 4d"** and **"N new cards waiting for tomorrow"**. `EmptyState` accepts children. Tests: outlook repo (empty, next due/waiting, deleted), Review UI (no cards → decks, all done details). 346 tests.
+- Validated by user on device.
+
+## 2026-10-14 — Step 1.5: Flashcard study screen — ✅
+- Done: `src/app/study.tsx` (header with close + remaining new/review, flip card, "Show answer", 4 rating buttons with interval labels, summary, "nothing to study" state). `features/study/hooks.ts` (`useStudySession`: queue built once on open, every answer → `schedule` (fuzz via Math.random) + `saveReview` + notify; `useStudyCount`). Components `FlipCard` (Animated 3D flip, back = translation + example), `RatingButtons` (theme `rating`/`onRating` colors, i18n units), `SessionSummary` (cards, accuracy, time). Deck screen: "Study" button + "N cards to study" (disabled when 0). `lib/format.ts` (`formatDuration`, `formatPercent`). Study strings in EN/FR/AR (Arabic plurals).
+- Deviation: route is `/study?deckId=…` instead of `deck/[deckId]/study`, so Step 1.6's "Study all due" reuses it without a deck.
+- Tests added (335 total): formatters; study screen via router (start from deck with count, front/back reveal, interval labels 1m/6m/10m/4d, "again" comes back, summary + saved logs/states, back to deck → nothing to study, resume after leaving, daily new limit, empty state). E2E `12-study-flashcard.yaml` written.
+- Validated by user on device. Note: the user first thought the summary never appeared — with Good/Hard/Again, learning-step cards come back within the 20-min learn-ahead window, so the session lasts until each new card got "Good" twice (or "Easy"). Working as designed; possible UX tweak to revisit later (e.g. explain re-queue, or let Good on the last step leave).
+
+## 2026-10-14 — Step 1.4: Study session engine — ✅
+- Done: pure `session/session.ts` (`buildQueue`, `createSession`, `currentItem`, `answerCurrent` with learn-ahead re-queue, `remainingCounts`, `summarize`), `lib/dates.ts` (`startOfLocalDay`), `study/repository.ts` (`getDueItems`, `getNewItems`, `countIntroducedToday`, `remainingNewToday`, `getStudyQueue` per-deck limits for "all decks", `getSchedulingState`, atomic `saveReview`). Jest runs with `TZ=UTC`. Session/dates added to the purity lint rule.
+- Tests added (313 total, study coverage 100% lines): queue order/limits/dupes, re-queue gap & boundary, learning steps through a session, no mutation, summary; due query (≤ now, no new, deleted, scope), new order & limit, introduced-today incl. midnight boundary, per-deck limits, saveReview update + log, rollback on failure, next-due behaviour.
+- Validation: pure logic + queries → validated by tests (per plan).
+
+## 2026-10-14 — Step 1.3: SM-2 scheduler — ✅
+- Done: `src/features/study/scheduler/` — `config.ts` (all parameters), `types.ts`, `sm2.ts` (`newSchedulingState`, `schedule`, `reviewIntervals` keeping hard < good < easy, seeded/optional fuzz, `previewIntervals`), `status.ts` (`cardStatus`: new / learning / mastered at 21 days), `format.ts` (`formatInterval` → value + unit for labels). ESLint purity rule for pure modules (verified with a probe: runtime `drizzle-orm` import rejected, `import type` allowed).
+- Tests added (287 total, scheduler coverage 100%): every rating from new / learning / review / relearning, ease floor & deltas, cap, monotonic growth, lapse counting, fuzz bounds/determinism/spread/off for short intervals, preview = schedule, no mutation, formatter boundaries, status boundaries, **golden 10-review history**.
+- Note: the golden table's last value was first written wrong by hand (7); recomputed: I=2, E=2.15 → easy = max(5, round(5.59)) = 6 — the code was right.
+- Validation: pure logic, nothing user-visible → validated by tests (per plan).
+
+## 2026-10-14 — Step 1.2: Cards CRUD — ✅
+- Done: `features/cards/` — pure `validation.ts` (term/translation required ≤ 200, example/notes ≤ 1000, normalize), `repository.ts` (list newest-first, get, **create card + forward progress row (new, due now) in one transaction**, update, soft delete, `findDuplicate` case/space-insensitive), `hooks.ts`, `CardForm` ("Save & add another" clears + refocuses + "“x” added" message; non-blocking duplicate warning; field labels show deck languages), `CardRow`. Screens: deck detail `deck/[deckId]` (title, languages · count, edit button, cards list, empty state, Add card), `card/new` (modal), `card/[cardId]` (edit + delete). `lib/text.ts`. TextField gained `warning` + `ref`. New theme token `text.warning` (amber on white was unreadable) with contrast tests.
+- Intended behaviour change: tapping a deck now opens the deck screen (Edit moved to its header) — the 1.1 rename test was updated accordingly. Deleting a deck returns to the decks list (`useGoHome`).
+- Tests added (227 total): text utils, card validation, cards repository (progress row, transaction rollback, order, soft delete & deck count, deleted deck, duplicates), same-millisecond ordering for decks & cards, card screens via router (open deck, labels, add, save & add another ×3, errors, duplicate warning, edit, delete, count on list, deck delete → list, card of other deck → not found). E2E `11-card-crud.yaml` written; flow guard understands derived IDs (`${testID}-action`).
+- Bugs found by tests & fixed: newest-first order was random within the same millisecond → `rowid` tiebreak; card editor opened without history fell back to the decks list → now falls back to its deck.
+- **Bug reported by user (Android, Expo Go): after adding a card, nothing on the deck screen responded to taps (cards, Add card) until leaving and re-entering the deck.** Not reproducible in Jest (2 regression tests for the exact flows pass) → native-only.
+  - 1st attempt (didn't fix it): forms presented as plain push on Android instead of native modal + keyboard dismissed before going back. Kept (harmless, consistent).
+  - Root cause: react-native-screens 4.19–4.26 Android bug (issue 4289): the keyboard resizing the window while the deck screen is covered triggers the "reset screen shadow state" feature, which breaks touch hit-testing on the covered screen until remount. Fix: `src/lib/screensWorkarounds.ts` sets `featureFlags.experiment.androidResetScreenShadowStateOnOrientationChangeEnabled = false`, imported first in the root layout (it's a JS→native prop, so it works in Expo Go). Tests check the flag and the import order. **Remove when rn-screens ships PR 4760.** ✅ Confirmed fixed on the user's Android device.
+- Validated by user on device.
+
+## 2026-10-14 — Step 1.1: Decks CRUD — ✅
+- Done: `features/decks/` — pure `validation.ts` (required, max 60 after trim, source ≠ target, normalize), `repository.ts` (list newest-first with live card count, get, create, update, soft delete deck + its cards in a transaction), `hooks.ts` (`useDecks`, `useDeck`, `useDeckActions`), `color.ts`, components `DeckForm`, `DeckRow`, `LanguagePicker` (12 languages), `ColorPicker`. Screens: Decks tab (list / empty state with "Create deck" / header "+"), `deck/new` (modal), `deck/[deckId]/edit` (save + delete with confirm). Infra: `notifyChanged` + `useDbQuery` live queries, `useGoBack`, `lib/languages.ts`, `jest.setup.ts` (expo-crypto UUID), `Screen.headerRight`. i18n: deck + language strings in EN/FR/AR with plurals (Arabic 6 forms); locale parity test is now plural-aware.
+- Tests added (178 total): validation (boundaries), repository (create/list order & counts/update/soft delete/cascade to cards/no zombie update), deck color fallback, `useDbQuery` invalidation, route-map completeness, `newId`, screen flows via the real router (empty state, create ×2, validation errors + live clearing, plural count, rename + color, delete confirm/cancel, deep-link save, not-found, persists after restart). E2E `10-deck-crud.yaml` written; flow guard supports numeric template IDs.
+- Bug found by tests & fixed: saving/deleting on a screen opened without history crashed on `router.back()` → `useGoBack()`.
+- Known gaps: tapping a deck opens Edit until 1.2 adds the detail screen.
+- **Bug reported by user on device: new deck didn't appear in the list.** Root cause: the React Compiler (enabled in the app bundle) dropped `version` from `useDbQuery`'s memo deps because the body only did `void version`; Jest didn't run the compiler, so tests passed. Fix: (1) `babel.config.js` runs `babel-plugin-react-compiler` in tests — reproduced 4 failing tests first; (2) `useDbQuery` passes `version` as a real argument to `runQuery` → green; verified the compiled Android bundle now checks `version`.
+- Validated by user on device after the fix.
+
+## 2026-10-14 — Step 0.5: E2E harness — ✅ (Phase 0 complete)
+- Done: Maestro flows for Expo Go (`appId: host.exp.exponent`, `openLink exp://127.0.0.1:8081` + `adb reverse`): `e2e/00-smoke.yaml`, `e2e/01-theme-persists.yaml`, shared `e2e/subflows/open-app.yaml` (dismisses Expo Go's first-run dev-menu intro). `e2e/README.md` with setup/run/writing rules. `npm run e2e` = `maestro test e2e/`.
+- Tests added (131 total): `scripts/__tests__/e2e-flows.test.js` — flow guard (appId, subflows exist, testIDs exist in src incl. template IDs) + self-check.
+- Decisions: no emulator / adb on this machine, so flows were **not executed**; per plan the step is closed as "documented, run manually" and the flow guard keeps them in sync with the code. Maestro not installed (needs a device to be useful).
+- Next: Phase 1, Step 1.1 (Decks CRUD).
+
+## 2026-10-14 — Step 0.4: Database + persisted theme — ✅
+- Done: `expo-sqlite` + Drizzle ORM 0.45 (drizzle-kit 0.31). `src/db/schema.ts` with the full v1 model (decks, cards, card_progress [unique card+direction], review_logs, tags, card_tags, settings; UUID text ids, ms timestamps, soft delete). First migration `0000_init`. `DatabaseGate` (open DB, `PRAGMA foreign_keys`/WAL, `useMigrations`, splash until ready, error fallback), `DbProvider`/`useDb`, `AppDatabase` type shared by app & tests, `getSchemaVersion`. `features/settings/repository.ts` (typed keys, defaults, validation). Theme preference now **loaded from and saved to the DB** (`AppThemeProvider.onPreferenceChange`). Dev line in Settings: "Database ready · schema v1". `lib/id.ts` (expo-crypto UUID), `lib/time.ts`. Babel `inline-import` for `.sql`, Metro: `sql` source ext + `wasm` asset + COOP/COEP headers (SQLite on web).
+- Tests added (123 total): migrations (tables, version, bundled in migrations.js, **schema drift guard per table** — verified with a probe column), schema round-trips/defaults/FK/unique/cascade, settings repo (default, round-trip, overwrite, invalid JSON/value/type), ThemeProvider `onPreferenceChange`, navigation: DB status + **theme survives an app "restart"**.
+- Verified: `npm run verify` ✅ (3 consecutive full runs with 0 act() warnings); `expo export` Android + web ✅.
+- Decisions / gotchas: tests use **better-sqlite3 in-memory with the same migration SQL** as the device. `test-renderer` pinned to 1.2.0 (1.3 pulls react-reconciler 0.34 which needs React 19.3). `unmount()` is async in RNTL 14. `src/db/migrations/migrations.d.ts` is hand-written (drizzle-kit only writes `migrations.js`).
+- Validated by user: app boots, DB status shown, Dark survives restart.
+
+## 2026-10-14 — Step 0.3: App shell, design system, i18n, UI kit — ✅
+- Done:
+  - **Design system** `src/theme/`: `palette.ts` (only raw colors), semantic `ThemeColors` type, `light`/`dark` themes + registry, tokens (spacing, radii, typography variants, icon sizes, durations), `AppThemeProvider` (`system`/`light`/`dark` preference, in-memory until 4.1), `useTheme`, `useThemePreference`, `makeStyles`, `contrastRatio`, `flattenColors`.
+  - **Guards**: ESLint `react-native/no-color-literals` + `no-inline-styles` on `src/`; `scripts/check-colors.js` (`npm run check:colors`) added to `verify`.
+  - **i18n**: own i18next instance (`createInstance`), sync init, EN/FR/AR locales, `resolveLanguage` from device locales, `applyLayoutDirection` (RTL takes effect after reload), `expo-localization` plugin with `supportsRTL: true`.
+  - **UI kit** `src/components/`: Text (variant/color), Icon (Ionicons), Button (4 variants, 3 sizes, loading/disabled), IconButton, TextField (label/error), Card, Chip, Divider, Spacer, EmptyState, Screen (safe area + title + scroll).
+  - **Navigation**: root Stack + bottom Tabs (`expo-router/js-tabs`): Decks / Review / Stats / Settings with empty states; React Navigation theme fed from our theme; dev-only **Theme preview** screen (Settings → Developer).
+  - Removed unused template deps: `@expo/ui`, `expo-glass-effect`, `expo-symbols`, `expo-device`, `expo-web-browser`.
+- Tests added (93 total now): theme completeness per theme, WCAG contrast ≥ 4.5 for 19 color pairs × 2 themes, ThemeProvider (system/override/switch/outside-provider), Text, Button, TextField, EmptyState, i18n key parity + no empty strings, `resolveLanguage`/`isRtlLanguage`, `check-colors` script (incl. "real project passes"), navigation (tabs switch, theme preview opens).
+- Verified: `npm run verify` ✅ (0 console errors in tests); lint probe confirms inline styles / color literals are rejected; `expo export` Android + web ✅.
+- Decisions / gotchas: **RNTL 14: `fireEvent` is async too → `await fireEvent.press(...)`**. `Tabs` must be imported from `expo-router/js-tabs` (root export deprecated in SDK 57). Test files are exempt from `check:colors`. Theme preference persistence deferred to Step 4.1 as planned.
+- Validated by user: tabs, dark mode, French, Theme preview, color change all work.
+- User feedback → added in-app **theme choice** (Settings → Appearance: System / Light / Dark) via `useThemePreference`, + 3 tests (96 total). Persistence across restarts moved into Step 0.4 (needs the settings table); the theme option was removed from Step 4.1's scope.
+
+## 2026-10-14 — Step 0.2: Tooling — ✅
+- Done: ESLint 9 flat config (`eslint-config-expo` + `eslint-config-prettier`), `lint` = `eslint . --max-warnings=0`. Prettier (`singleQuote`, `trailingComma: all`, width 100; `docs/` ignored). Jest 29 + `jest-expo` preset + RNTL 14. Scripts: `typecheck`, `lint`, `format`, `format:check`, `test`, `test:watch`, `test:coverage`, `verify`, `e2e` (placeholder until 0.5). `src/test-utils/` with `fixedNow`/`FIXED_NOW` and `seededRng` (mulberry32). git initialized.
+- Tests added: `src/lib/__tests__/sanity.test.ts`, `src/test-utils/__tests__/rng.test.ts`, `src/test-utils/__tests__/time.test.ts`, `src/app/__tests__/index.test.tsx` (7 tests). Lint verified to catch hooks/purity errors and unused vars with a throwaway probe file.
+- Decisions / gotchas: `verify` also runs `format:check`. **RNTL 14 `render` is async → always `await render(...)`**; built-in matchers load from any RNTL import. **TS 6 needs `"types": ["jest"]` in tsconfig.** `npx expo install` put jest/eslint packages under `dependencies`; moved to `devDependencies`.
+- Known issues: `npm audit` reports vulnerabilities in transitive dev/tooling deps from the Expo template; not addressed (no `audit fix --force`, it would break SDK pinning).
+
+## 2026-10-14 — Step 0.1: Expo + TypeScript project init — ✅
+- Done: Scaffolded with `create-expo-app` default template (Expo SDK 57, RN 0.86, React 19.2, TS 6, Expo Router, React Compiler + typed routes enabled). Moved into repo root, removed demo screens/components/assets and `reset-project` script. App renamed to Kalimat (name/slug/scheme). Placeholder home screen + Stack root layout. Added `typecheck` script.
+- Verified: `npm run typecheck` ✅, `npx expo-doctor` 21/21 ✅, `npx expo export --platform android` bundles ✅.
+- Decisions / deviations: routes live in `src/app/` (SDK 57 template convention) instead of root `app/`; architecture doc updated. Kept template's `AGENTS.md` (Expo-specific rules: use `npx expo install`, check versioned docs). Template's git repo was dropped; git is initialized in Step 0.2.
+- Known issues: none. Unused template deps (expo-glass-effect, expo-symbols, @expo/ui, expo-device, expo-web-browser) kept for now; revisit in 0.3.
+- Validated: user ran it on web, "Kalimat" shown, 0 errors / 0 warnings in console. Expo Go check on a phone still recommended.
+
+## 2026-10-13 — Plan update: global design system — ✅
+- Done: Added `05-DESIGN-SYSTEM.md` (palette → semantic tokens → themes, text variants, spacing). Step 0.3 now builds it, with lint rules, `check:colors` in verify, contrast tests and a dev Theme preview screen.
+- Why: user wants colors/text/background changeable from one place at any time.
+
+## 2026-10-13 — Planning — ✅
+- Done: Created `docs/` with goal, architecture, roadmap, testing strategy, workflow and per-phase plans.
+- Decisions: Expo + TS + Expo Router, expo-sqlite + Drizzle, Jest + RNTL + Maestro, Supabase for Phase 5. Working app name "Kalimat" (changeable).
+- Next: Step 0.1.

@@ -1,0 +1,42 @@
+{
+  "voice": "voices/fr_FR-siwis-medium.onnx",
+  "wav": "out/wav-fr",
+  "lines": [
+    [
+      "intro",
+      "Salut ! Moi, c'est Nesty. Bienvenue sur WordNest, la façon la plus sympa d'apprendre des mots qui restent."
+    ],
+    [
+      "home",
+      "Crée des paquets pour n'importe quelle paire de langues, par exemple de l'anglais vers le français."
+    ],
+    ["flash", "Révise avec des cartes illustrées, avec des exemples et la prononciation."],
+    ["choice", "Entraîne-toi de cinq façons : cartes, QCM, écriture, écoute et association."],
+    [
+      "review",
+      "WordNest te dit exactement quoi réviser aujourd'hui, paquet par paquet, et t'aide avec tes mots difficiles."
+    ],
+    ["stats", "Garde ta série quotidienne, et regarde tes progrès grandir."],
+    ["leitner", "Choisis la répétition intelligente, ou les boîtes de Leitner."],
+    ["outro", "Télécharge WordNest gratuitement sur Google Play, et commence dès aujourd'hui !"]
+  ],
+  "titles": {
+    "home": "Toutes les langues",
+    "flash": "Images et exemples",
+    "choice": "5 façons de s'entraîner",
+    "review": "Quoi réviser, et quand",
+    "stats": "Ta série quotidienne",
+    "leitner": "Répétition ou Leitner"
+  },
+  "segs": {
+    "home": [0.2, 6.0],
+    "flash": [6.0, 15.0],
+    "choice": [22.5, 28.0],
+    "review": [32.5, 39.0],
+    "stats": [39.0, 42.0],
+    "leitner": [43.0, 47.7]
+  },
+  "tagline": "Apprends des mots qui restent.",
+  "outroTagline": "Cartes · images · boîtes de Leitner · séries",
+  "pill": "Gratuit sur Google Play"
+}

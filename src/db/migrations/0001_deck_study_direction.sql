@@ -1,0 +1,1 @@
+ALTER TABLE `decks` ADD `study_direction` text DEFAULT 'forward' NOT NULL;

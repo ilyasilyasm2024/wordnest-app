@@ -1,0 +1,111 @@
+# Training modes: one short session per mode (extended as each mode lands in Phase 2).
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+
+# A deck with 4 cards (multiple choice needs at least 4)
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: 'Modes Deck'
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- tapOn: 'Modes Deck'
+- tapOn:
+    id: 'cards-empty-action'
+- repeat:
+    times: 4
+    commands:
+      - tapOn:
+          id: 'card-term-input'
+      - inputText: 'word'
+      - tapOn:
+          id: 'card-translation-input'
+      - inputText: 'mot'
+      - hideKeyboard
+      - tapOn:
+          id: 'card-save-continue'
+- back
+
+# Multiple choice: answer with the first option until the session ends
+- tapOn:
+    id: 'mode-option-choice'
+- tapOn:
+    id: 'study-deck'
+- assertVisible:
+    id: 'study-mode-choice'
+- repeat:
+    while:
+      notVisible:
+        id: 'study-summary'
+    commands:
+      - tapOn:
+          id: 'choice-option-0'
+      - tapOn:
+          id: 'choice-continue'
+- assertVisible:
+    id: 'study-summary'
+
+# Write (2.3): the cards are all "word" / "mot" — type "word" each time
+- tapOn:
+    id: 'study-done'
+- tapOn:
+    id: 'mode-option-write'
+- tapOn:
+    id: 'study-deck'
+- assertVisible:
+    id: 'study-mode-write'
+- repeat:
+    while:
+      notVisible:
+        id: 'study-summary'
+    commands:
+      - tapOn:
+          id: 'write-input'
+      - inputText: 'word'
+      - tapOn:
+          id: 'write-check'
+      - tapOn:
+          id: 'write-continue'
+- assertVisible:
+    id: 'study-summary'
+
+# Listening (2.5): the word is "word" — type it after hearing it
+- tapOn:
+    id: 'study-done'
+- tapOn:
+    id: 'mode-option-listen'
+- tapOn:
+    id: 'study-deck'
+- assertVisible:
+    id: 'study-mode-listen'
+- repeat:
+    while:
+      notVisible:
+        id: 'study-summary'
+    commands:
+      - tapOn:
+          id: 'listen-replay'
+      - tapOn:
+          id: 'listen-input'
+      - inputText: 'word'
+      - tapOn:
+          id: 'listen-check'
+      - tapOn:
+          id: 'listen-continue'
+- assertVisible:
+    id: 'study-summary'
+
+# Match (2.6): all cards are "word" / "mot", so any left tile matches any right tile
+- tapOn:
+    id: 'study-done'
+- tapOn:
+    id: 'mode-option-match'
+- tapOn:
+    id: 'study-deck'
+- assertVisible:
+    id: 'study-mode-match'

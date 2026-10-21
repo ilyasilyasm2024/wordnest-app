@@ -1,0 +1,43 @@
+{
+  "voice": "voices/en_US-ljspeech-high.onnx",
+  "wav": "out/wav-en",
+  "lengthScale": 1.05,
+  "lines": [
+    [
+      "intro",
+      "Hi! I'm Nesty. Welcome to WordNest, the friendly way to learn words that stay with you."
+    ],
+    ["home", "Create decks for any language pair, like English to French, or German to Arabic."],
+    ["flash", "Study with flashcards that show pictures, examples, and pronunciation."],
+    [
+      "choice",
+      "Practise in five ways: flashcards, multiple choice, writing, listening, and matching."
+    ],
+    [
+      "review",
+      "WordNest tells you exactly what to review today, deck by deck, and helps with your difficult words."
+    ],
+    ["stats", "Keep your daily streak going, and watch your progress grow."],
+    ["leitner", "Choose smart spacing, or classic Leitner boxes."],
+    ["outro", "Download WordNest for free on Google Play, and start learning today!"]
+  ],
+  "titles": {
+    "home": "Any language pair",
+    "flash": "Pictures & examples",
+    "choice": "5 ways to practise",
+    "review": "Know what to review",
+    "stats": "Daily streaks",
+    "leitner": "Smart spacing or Leitner"
+  },
+  "segs": {
+    "home": [0.2, 6.0],
+    "flash": [6.0, 14.8],
+    "choice": [21.3, 28.0],
+    "review": [32.3, 39.0],
+    "stats": [39.0, 42.4],
+    "leitner": [42.4, 47.3]
+  },
+  "tagline": "Learn words that stay with you.",
+  "outroTagline": "Flashcards · pictures · Leitner boxes · streaks",
+  "pill": "Free on Google Play"
+}

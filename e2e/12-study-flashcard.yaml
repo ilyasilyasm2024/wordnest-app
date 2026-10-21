@@ -1,0 +1,61 @@
+# Flashcard study: create a deck with 3 cards, study them all with "Easy", see the summary,
+# and the deck has nothing left to study.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: 'Study Deck'
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- tapOn: 'Study Deck'
+- tapOn:
+    id: 'cards-empty-action'
+- repeat:
+    times: 3
+    commands:
+      - tapOn:
+          id: 'card-term-input'
+      - inputText: 'word'
+      - tapOn:
+          id: 'card-translation-input'
+      - inputText: 'mot'
+      - hideKeyboard
+      - tapOn:
+          id: 'card-save-continue'
+- back
+
+- tapOn:
+    id: 'study-deck'
+- assertVisible:
+    id: 'screen-study'
+- repeat:
+    times: 3
+    commands:
+      - tapOn:
+          id: 'show-answer'
+      - assertVisible:
+          id: 'card-back-translation'
+      - tapOn:
+          id: 'rate-easy'
+- assertVisible:
+    id: 'study-summary'
+- tapOn:
+    id: 'study-done'
+- assertVisible:
+    id: 'screen-deck'
+- assertVisible:
+    id: 'study-count'
+
+# Step 1.6: nothing left anywhere → Review tab says all done
+- back
+- tapOn:
+    id: 'tab-review'
+- assertVisible:
+    id: 'review-all-done'

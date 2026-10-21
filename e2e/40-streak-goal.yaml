@@ -1,0 +1,74 @@
+# Daily goal & streak: set the goal to 5, study 5 cards, see the celebration, then the
+# Decks tab shows the goal reached and a 1-day streak.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+
+# Goal 20 → 5
+- tapOn:
+    id: 'tab-settings'
+- scrollUntilVisible:
+    element:
+      id: 'section-study'
+- tapOn:
+    id: 'section-study'
+- repeat:
+    times: 3
+    commands:
+      - tapOn:
+          id: 'daily-goal-minus'
+- assertVisible:
+    id: 'daily-goal-value'
+    text: '5'
+- tapOn:
+    id: 'tab-decks'
+
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: 'Goal Deck'
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- tapOn: 'Goal Deck'
+- tapOn:
+    id: 'cards-empty-action'
+- repeat:
+    times: 5
+    commands:
+      - tapOn:
+          id: 'card-term-input'
+      - inputText: 'word'
+      - tapOn:
+          id: 'card-translation-input'
+      - inputText: 'mot'
+      - hideKeyboard
+      - tapOn:
+          id: 'card-save-continue'
+- back
+
+- tapOn:
+    id: 'study-deck'
+- repeat:
+    times: 5
+    commands:
+      - tapOn:
+          id: 'show-answer'
+      - tapOn:
+          id: 'rate-easy'
+- assertVisible:
+    id: 'goal-reached'
+- assertVisible:
+    id: 'daily-goal-card'
+- tapOn:
+    id: 'study-done'
+- back
+- assertVisible:
+    id: 'daily-goal-progress'
+    text: '5 / 5 today'
+- assertVisible:
+    id: 'streak-current'
+    text: '1 day'

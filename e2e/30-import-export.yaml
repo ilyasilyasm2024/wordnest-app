@@ -1,0 +1,33 @@
+# Import/export screens open from the app. The system file picker and share sheet can't be
+# driven reliably by Maestro: picking a file and sharing are checked by hand (see phase-3 checklist).
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+
+# Import into a new deck from the Decks tab
+- tapOn:
+    id: 'import-csv-new'
+- assertVisible:
+    id: 'import-choose'
+- back
+
+# Import / export buttons on a deck
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: 'CSV Deck'
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- tapOn: 'CSV Deck'
+- assertVisible:
+    id: 'import-csv'
+- assertVisible:
+    id: 'export-csv'
+- tapOn:
+    id: 'import-csv'
+- assertVisible:
+    id: 'import-choose'

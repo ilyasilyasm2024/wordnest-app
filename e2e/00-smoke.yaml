@@ -1,0 +1,26 @@
+# Smoke test: the app launches and every tab is reachable.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+- assertVisible:
+    id: 'screen-decks'
+- tapOn:
+    id: 'tab-review'
+- assertVisible:
+    id: 'screen-review'
+- tapOn:
+    id: 'tab-stats'
+- assertVisible:
+    id: 'screen-stats'
+- tapOn:
+    id: 'tab-settings'
+- assertVisible:
+    id: 'screen-settings'
+- assertVisible:
+    id: 'db-status'
+- tapOn:
+    id: 'tab-decks'
+- assertVisible:
+    id: 'screen-decks'

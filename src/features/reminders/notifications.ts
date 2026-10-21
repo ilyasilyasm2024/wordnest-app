@@ -1,0 +1,103 @@
+import Constants, { ExecutionEnvironment } from 'expo-constants';
+
+import * as Notifications from './expoNotifications';
+
+const CHANNEL_ID = 'reminders';
+
+let configured = false;
+
+/** Shows notifications that arrive while the app is open; creates the Android channel. */
+export async function configureNotifications(channelName: string): Promise<void> {
+  if (!configured) {
+    configured = true;
+    Notifications.setNotificationHandler({
+      handleNotification: async () => ({
+        shouldShowBanner: true,
+        shouldShowList: true,
+        shouldPlaySound: false,
+        shouldSetBadge: false,
+      }),
+    });
+  }
+  // Must exist before asking for permission on Android 13+. No-op on iOS. Expo Go on Android
+  // can't create channels ("NotificationsChannelsProvider" missing): fall back to the default one.
+  // Expo Go on Android can't create channels: use the default one without trying (no warning).
+  // Elsewhere it's tried once per app run.
+  if (Constants.executionEnvironment === ExecutionEnvironment.StoreClient)
+    channelUnavailable = true;
+  if (channelUnavailable) return;
+  try {
+    await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
+      name: channelName,
+      importance: Notifications.AndroidImportance.DEFAULT,
+    });
+    channelReady = true;
+  } catch (error) {
+    channelReady = false;
+    channelUnavailable = true;
+    console.warn(
+      'Notifications: no custom channel (normal in Expo Go), using the default one',
+      error,
+    );
+  }
+}
+
+let channelReady = false;
+let channelUnavailable = false;
+
+/** For tests: forget whether the channel could be created. */
+export function resetNotificationChannel() {
+  channelReady = false;
+  channelUnavailable = false;
+}
+
+/** The channel to post on: ours when it could be created, else the phone's default. */
+const channel = () => (channelReady ? { channelId: CHANNEL_ID } : {});
+
+/** Asks for permission if needed; true when notifications are allowed. */
+export async function ensureNotificationPermission(): Promise<boolean> {
+  const current = await Notifications.getPermissionsAsync();
+  if (current.granted) return true;
+  if (!current.canAskAgain) return false;
+  return (await Notifications.requestPermissionsAsync()).granted;
+}
+
+export async function hasNotificationPermission(): Promise<boolean> {
+  return (await Notifications.getPermissionsAsync()).granted;
+}
+
+/** Replaces every scheduled reminder with these. */
+export async function replaceScheduledReminders(
+  reminders: readonly { at: Date; title: string; body: string }[],
+): Promise<void> {
+  await Notifications.cancelAllScheduledNotificationsAsync();
+  for (const reminder of reminders) {
+    await Notifications.scheduleNotificationAsync({
+      content: { title: reminder.title, body: reminder.body },
+      trigger: {
+        type: Notifications.SchedulableTriggerInputTypes.DATE,
+        date: reminder.at,
+        ...channel(),
+      },
+    });
+  }
+}
+
+export async function cancelScheduledReminders(): Promise<void> {
+  await Notifications.cancelAllScheduledNotificationsAsync();
+}
+
+/** Shows a notification in a few seconds (Settings → "Send a test now"). Not cancelled by syncs. */
+export async function sendTestNotification(content: {
+  title: string;
+  body: string;
+}): Promise<void> {
+  await Notifications.scheduleNotificationAsync({
+    content,
+    trigger: {
+      type: Notifications.SchedulableTriggerInputTypes.DATE,
+      date: new Date(Date.now() + 5000),
+      ...channel(),
+    },
+  });
+}

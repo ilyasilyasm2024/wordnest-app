@@ -1,0 +1,59 @@
+# Sync (manual-assisted — needs a build with Supabase config and a real inbox).
+# Phone A:  maestro test -e EMAIL=you@example.com -e CODE=123456 -e DECK="Synced deck" e2e/50-sync.yaml
+#   1. Run once without CODE to send the email, read the code, then run again with -e CODE=…
+#      (or sign in by hand and start the flow at "Create a deck").
+# Phone B:  sign in with the same email (Settings → Account & sync) → the deck appears after "Sync now".
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+- tapOn:
+    id: 'tab-settings'
+- scrollUntilVisible:
+    element:
+      id: 'section-account'
+- tapOn:
+    id: 'section-account'
+- scrollUntilVisible:
+    element:
+      id: 'account-email-input'
+- tapOn:
+    id: 'account-email-input'
+- inputText: ${EMAIL}
+- hideKeyboard
+- tapOn:
+    id: 'account-send-code'
+- assertVisible:
+    id: 'account-code-input'
+- tapOn:
+    id: 'account-code-input'
+- inputText: ${CODE}
+- hideKeyboard
+- tapOn:
+    id: 'account-verify'
+- extendedWaitUntil:
+    visible:
+      id: 'sync-status'
+    timeout: 30000
+
+# Create a deck, then upload it.
+- tapOn:
+    id: 'tab-decks'
+- tapOn:
+    id: 'add-deck'
+- tapOn:
+    id: 'deck-name-input'
+- inputText: ${DECK}
+- hideKeyboard
+- tapOn:
+    id: 'deck-save'
+- tapOn:
+    id: 'tab-settings'
+- tapOn:
+    id: 'sync-now'
+- extendedWaitUntil:
+    visible:
+      id: 'sync-status'
+      text: 'Synced at.*'
+    timeout: 30000

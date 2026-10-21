@@ -1,0 +1,28 @@
+# The theme chosen in Settings survives an app restart.
+appId: host.exp.exponent
+---
+- launchApp:
+    clearState: true
+- runFlow: subflows/open-app.yaml
+- tapOn:
+    id: 'tab-settings'
+- tapOn:
+    id: 'section-appearance'
+- tapOn:
+    id: 'theme-option-dark'
+- assertVisible:
+    id: 'theme-option-dark'
+    selected: true
+- stopApp
+- launchApp
+- runFlow: subflows/open-app.yaml
+- tapOn:
+    id: 'tab-settings'
+- tapOn:
+    id: 'section-appearance'
+- assertVisible:
+    id: 'theme-option-dark'
+    selected: true
+# Leave the device in the default state for the next flows.
+- tapOn:
+    id: 'theme-option-system'

@@ -1,0 +1,39 @@
+{
+  "voice": "voices/de_DE-thorsten-high.onnx",
+  "wav": "out/wav-de",
+  "lines": [
+    [
+      "intro",
+      "Hallo! Ich bin Nesty. Willkommen bei WordNest, der freundlichen Art, Wörter zu lernen, die bleiben."
+    ],
+    ["home", "Erstelle Stapel für jedes Sprachpaar, zum Beispiel von Englisch nach Deutsch."],
+    ["flash", "Lerne mit Karteikarten, mit Bildern, Beispielen und Aussprache."],
+    ["choice", "Übe auf fünf Arten: Karteikarten, Multiple Choice, Schreiben, Hören und Zuordnen."],
+    [
+      "review",
+      "WordNest zeigt dir genau, was du heute wiederholen solltest, Stapel für Stapel, und hilft dir bei schwierigen Wörtern."
+    ],
+    ["stats", "Halte deine tägliche Serie, und sieh, wie dein Fortschritt wächst."],
+    ["leitner", "Wähle intelligente Wiederholung, oder die klassische Lernkartei nach Leitner."],
+    ["outro", "Lade WordNest kostenlos bei Google Play herunter, und fang noch heute an!"]
+  ],
+  "titles": {
+    "home": "Jedes Sprachpaar",
+    "flash": "Bilder & Beispiele",
+    "choice": "5 Arten zu üben",
+    "review": "Wissen, was dran ist",
+    "stats": "Tägliche Serien",
+    "leitner": "Wiederholung oder Leitner"
+  },
+  "segs": {
+    "home": [0.2, 6.0],
+    "flash": [6.0, 15.0],
+    "choice": [22.5, 28.0],
+    "review": [32.5, 39.0],
+    "stats": [39.0, 42.0],
+    "leitner": [43.0, 47.8]
+  },
+  "tagline": "Lerne Wörter, die bleiben.",
+  "outroTagline": "Karteikarten · Bilder · Leitner-Kartei · Serien",
+  "pill": "Kostenlos bei Google Play"
+}
