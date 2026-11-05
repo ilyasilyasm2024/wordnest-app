@@ -44,3 +44,7 @@ example
 
 # Supabase config (see .env.example)
 .env
+
+# Word pictures exported by WordNest Studio (input of scripts/build-starter-decks.js; the app
+# bundles the shrunk copies in assets/starter/)
+assets/gallery/

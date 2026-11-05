@@ -69,6 +69,22 @@ Download the `.aab` from the build page.
 - [ ] App tested on a phone with the `preview` APK.
 - [ ] Privacy policy still accurate (update it when sync/AI from Phase 5 ship — they send data to a server).
 
+## Release 1.3.0 — Expo SDK 58, A1 starter decks with pictures, new words per session
+
+- Expo SDK 58 (React Native 0.88): the current Expo Go only opens SDK 58 projects.
+- Starter decks: the official English A1 words, 20 topics, 902 words, 744 pictures (bundled).
+  - Learn English, French, German or Arabic, with translations in one of the three others.
+  - French and German nouns come with their articles.
+- "New words per session" (default 7) replaces "New words per day": the next session brings the next words, on the same day too.
+- My decks: a filter by language pair.
+- ⚠️ SDK 58 turns on R8 minification for release builds by default. Install the internal-testing build and try every screen before rolling out. If something breaks only in the store build, turn minification off with `expo-build-properties` (`android.enableMinifyInReleaseBuilds: false`).
+- After it is live on Google Play: Supabase → `app_config` → android `latest_version` = `1.3.0`.
+
+Release notes (Play Console):
+- EN: "Ready-made starter decks with pictures: the official English A1 words in 20 topics. Learn English, French, German or Arabic. Choose how many new words each session brings (7 by default). Filter your decks by language."
+- FR: "Des paquets prêts à l’emploi avec images : les mots officiels d’anglais du niveau A1, en 20 thèmes. Apprenez l’anglais, le français, l’allemand ou l’arabe. Choisissez combien de nouveaux mots arrivent à chaque séance (7 par défaut). Filtrez vos paquets par langue."
+- AR: "مجموعات جاهزة مع صور: كلمات الإنجليزية الرسمية للمستوى A1 في 20 موضوعًا. تعلّم الإنجليزية أو الفرنسية أو الألمانية أو العربية. اختر عدد الكلمات الجديدة في كل جلسة (7 افتراضيًا). صفِّ مجموعاتك حسب اللغة."
+
 ## Release 1.2.0 — word pictures in PDF, Leitner in days, choice-mode fix
 
 - EAS env (production + preview, project scope): `EXPO_PUBLIC_SUPABASE_URL`, `EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY`

@@ -11,6 +11,11 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Release 1.3.0 build — ✅ (build started; on-device check in internal testing)
+- `app.json` version is 1.3.0 (versionCode increments remotely). The release notes and an R8 warning are in docs/RELEASE.md.
+- `assets/gallery/` (the studio's 26 MB of PNGs) is now git-ignored, so EAS does not upload it.
+- Branch `upgrade/sdk-58` merged into `main` (fast-forward).
+
 ## 2026-11-05 — Starter decks: articles and matching number — 🟨 (waiting for on-device test)
 - Done:
   - French and German nouns show their gender: `la pomme`, `l’orange (f)`, `der Apfel`, `die Leute (Pl.)`. That is 449 nouns, fixed in the studio dictionary.
