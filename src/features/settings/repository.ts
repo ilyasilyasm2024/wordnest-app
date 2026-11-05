@@ -61,7 +61,7 @@ const definitions = {
     default: 20 as number,
     parse: wholeIn(DAILY_GOAL_RANGE),
   },
-  /** New words introduced per day in each deck (copied to every deck, used for new decks). */
+  /** New words introduced per study session in each deck (copied to every deck, used for new decks). */
   newCardsPerDay: {
     default: 20 as number,
     parse: wholeIn(NEW_CARDS_RANGE),

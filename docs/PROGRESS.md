@@ -11,6 +11,23 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — New words per session instead of per day — 🟨 (waiting for on-device test)
+- Why: the user finished the first 20 words of a deck and could not go on until tomorrow. They want to learn new words at any time. The setting should control how many come in each session.
+- Done:
+  - `remainingNewToday` (limit minus the words introduced today) is replaced by `newCardsPerSession`, which is the deck's limit. Every session takes the next N new words, oldest first. Deck counts and the Review tab show the next batch right away.
+  - Settings label: "New words per session" (EN/FR/AR) and its hint and summary. testID `new-cards-per-session`.
+  - The Review tab's "waiting" line only shows when the limit is 0: "N new words waiting: set new words per session in Settings".
+- No migration: the DB column `new_cards_per_day`, the Supabase field and the setting key `newCardsPerDay` keep their names, so synced data and saved settings carry over. Only their meaning changed.
+- Intended behaviour change in the tests:
+  - The `remainingNewToday` test now checks that `newCardsPerSession` does not subtract today's words.
+  - "study counts subtracts…" now expects no subtraction.
+  - The Review "waiting for tomorrow" test became two tests: the next word right after a session, and the waiting line at limit 0.
+  - The Settings summary text changed.
+- Tests added:
+  - repository: the next session brings the next new cards on the same day.
+  - study.test: a second session on the same day continues with the next word.
+- Checks: typecheck, lint, check:colors, prettier and 996/996 tests are green.
+
 ## 2026-11-05 — Upgrade to Expo SDK 58 — 🟨 (waiting for on-device test)
 - Why: the current Expo Go only runs SDK 58 projects ("Project is incompatible with this version of Expo Go").
 - Done: `expo@^58.0.23` + `npx expo install --fix`.

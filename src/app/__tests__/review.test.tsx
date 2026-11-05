@@ -1,7 +1,8 @@
 import { fireEvent, renderRouter, screen } from 'expo-router/testing-library';
 
-import type { AppDatabase } from '@/db';
+import { notifyChanged, type AppDatabase } from '@/db';
 import { createCard } from '@/features/cards/repository';
+import { setNewCardsPerDayForAllDecks } from '@/features/decks/repository';
 import { createTestDb, makeDeck } from '@/test-utils';
 import { appRoutes } from '@/test-utils/appRoutes';
 
@@ -74,18 +75,30 @@ describe('Review tab', () => {
     expect(await screen.findByTestId('screen-decks')).toBeOnTheScreen();
   });
 
-  it('explains "All done": when the next review is, and new cards waiting for tomorrow', async () => {
+  it('after a session, offers the next new words right away (no daily cap)', async () => {
     deckWith('Limited', ['a', 'b', 'c'], 1);
     await renderRouter(appRoutes, { initialUrl: '/review' });
     expect(await screen.findByTestId('review-total')).toHaveTextContent('1');
     await fireEvent.press(screen.getByTestId('study-all'));
-    await studyAllWith('easy'); // a → in 4 days; b, c exceed today's limit of 1
+    await studyAllWith('easy'); // a → in 4 days; the session had 1 new word
     await fireEvent.press(screen.getByTestId('study-done'));
+
+    expect(await screen.findByTestId('review-total')).toHaveTextContent('1'); // b, the next one
+  });
+
+  it('explains "All done": when the next review is, and new words waiting when the limit is 0', async () => {
+    deckWith('Limited', ['a', 'b', 'c'], 1);
+    await renderRouter(appRoutes, { initialUrl: '/review' });
+    await fireEvent.press(await screen.findByTestId('study-all'));
+    await studyAllWith('easy'); // a → in 4 days
+    await fireEvent.press(screen.getByTestId('study-done'));
+    setNewCardsPerDayForAllDecks(mockDb, 0, new Date());
+    notifyChanged('decks');
 
     expect(await screen.findByTestId('review-all-done')).toBeOnTheScreen();
     expect(screen.getByTestId('review-next-due')).toHaveTextContent('Next review in 4d');
     expect(screen.getByTestId('review-new-waiting')).toHaveTextContent(
-      '2 new cards waiting for tomorrow',
+      '2 new words waiting: set new words per session in Settings',
     );
   });
 

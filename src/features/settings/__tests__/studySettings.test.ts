@@ -1,7 +1,7 @@
 import { settings } from '@/db/schema';
 import { createCard } from '@/features/cards/repository';
 import { createDeck, getDeck, setNewCardsPerDayForAllDecks } from '@/features/decks/repository';
-import { remainingNewToday } from '@/features/study/repository';
+import { newCardsPerSession } from '@/features/study/repository';
 import { createTestDb, fixedNow } from '@/test-utils';
 
 import {
@@ -58,7 +58,7 @@ describe('new words per day', () => {
     expect(createDeck(db, deckInput, now).newCardsPerDay).toBe(5);
   });
 
-  it('applies to every existing deck and limits what is studied today', () => {
+  it('applies to every existing deck and limits each study session', () => {
     const db = createTestDb();
     const a = createDeck(db, deckInput, now);
     const b = createDeck(db, { ...deckInput, name: 'E' }, now);
@@ -68,7 +68,7 @@ describe('new words per day', () => {
 
     expect(getDeck(db, a.id)?.newCardsPerDay).toBe(10);
     expect(getDeck(db, b.id)?.newCardsPerDay).toBe(10);
-    expect(remainingNewToday(db, a.id, now)).toBe(10);
+    expect(newCardsPerSession(db, a.id)).toBe(10);
   });
 });
 

@@ -96,7 +96,7 @@ export function deleteDeck(db: AppDatabase, id: string, now: Date): void {
   });
 }
 
-/** Sets the daily new-words limit of every deck (the Settings value applies to all decks). */
+/** Sets the new words per session of every deck (the Settings value applies to all decks). */
 export function setNewCardsPerDayForAllDecks(db: AppDatabase, limit: number, now: Date): void {
   db.update(decks).set({ newCardsPerDay: limit, updatedAt: now }).run();
 }

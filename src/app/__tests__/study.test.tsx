@@ -147,7 +147,7 @@ describe('Study (flashcards)', () => {
     expect(screen.getByTestId('card-front-term')).toHaveTextContent('b');
   });
 
-  it('respects the daily new-card limit', async () => {
+  it('respects the new words per session, and the next session brings the next ones', async () => {
     const deck = deckWith(
       [
         ['a', '1'],
@@ -163,6 +163,11 @@ describe('Study (flashcards)', () => {
     expect(await screen.findByTestId('study-summary')).toBeOnTheScreen();
     const unstudied = mockDb.select().from(cardProgress).where(eq(cardProgress.state, 'new')).all();
     expect(unstudied).toHaveLength(1);
+
+    await fireEvent.press(screen.getByTestId('study-done'));
+    await renderRouter(appRoutes, { initialUrl: `/study?deckId=${deck.id}` }); // same day
+    expect(await screen.findByTestId('remaining-new')).toHaveTextContent('1 new');
+    expect(screen.getByTestId('card-front-term')).toHaveTextContent('c');
   });
 
   it('shows a friendly message when there is nothing to study', async () => {

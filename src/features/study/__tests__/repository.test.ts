@@ -19,7 +19,7 @@ import {
   getStudyOutlook,
   getStudyQueue,
   getTotalStudyCounts,
-  remainingNewToday,
+  newCardsPerSession,
   saveReview,
   type ReviewToSave,
 } from '../repository';
@@ -105,7 +105,7 @@ describe('getDueItems', () => {
   });
 });
 
-describe('new cards and the daily limit', () => {
+describe('new cards and the per-session limit', () => {
   it('returns new cards oldest first, up to the limit', () => {
     const { db, deck, add } = setup();
     const first = add('first', 0);
@@ -136,13 +136,13 @@ describe('new cards and the daily limit', () => {
     expect(countIntroducedToday(db, deck.id, new Date('2026-01-16T00:00:00.000Z'))).toBe(0);
   });
 
-  it('remainingNewToday subtracts what was introduced today, never below zero', () => {
+  it('newCardsPerSession is the deck limit, whatever was introduced today', () => {
     const { db, deck, add } = setup();
-    expect(remainingNewToday(db, deck.id, now)).toBe(2);
+    expect(newCardsPerSession(db, deck.id)).toBe(2);
     for (const term of ['a', 'b', 'c'])
       makeReviewLog(db, { cardId: add(term).id, reviewedAt: now });
-    expect(remainingNewToday(db, deck.id, now)).toBe(0);
-    expect(remainingNewToday(db, 'missing', now)).toBe(0);
+    expect(newCardsPerSession(db, deck.id)).toBe(2);
+    expect(newCardsPerSession(db, 'missing')).toBe(0);
   });
 });
 
@@ -159,6 +159,16 @@ describe('getStudyQueue', () => {
       n1.id,
       n2.id,
     ]);
+  });
+
+  it('the next session brings the next new cards, even on the same day', () => {
+    const { db, deck, add, progressOf } = setup(); // limit 2
+    const [a, b, c, d] = ['a', 'b', 'c', 'd'].map((term, i) => add(term, i * MIN));
+    expect(getStudyQueue(db, { deckId: deck.id }, now).map((i) => i.cardId)).toEqual([a.id, b.id]);
+    for (const card of [a, b])
+      saveReview(db, reviewFor(db, progressOf(card.id).id, card.id, 'easy'));
+    expect(getStudyQueue(db, { deckId: deck.id }, now).map((i) => i.cardId)).toEqual([c.id, d.id]);
+    expect(getStudyCountsByDeck(db, now)[deck.id]).toEqual({ due: 0, new: 2 });
   });
 
   it("applies each deck's own limit when studying all decks", () => {
@@ -242,11 +252,11 @@ describe('study counts', () => {
     expect(getStudyQueue(db, {}, now)).toHaveLength(4);
   });
 
-  it('subtracts new cards already introduced today and ignores deleted decks', () => {
+  it('does not subtract new cards introduced today (per-session limit) and ignores deleted decks', () => {
     const { db, deck, add } = setup(); // limit 2
     makeReviewLog(db, { cardId: add('seen-today').id, reviewedAt: now });
     for (const term of ['a', 'b']) add(term);
-    expect(getStudyCountsByDeck(db, now)[deck.id].new).toBe(1);
+    expect(getStudyCountsByDeck(db, now)[deck.id].new).toBe(2);
     deleteDeck(db, deck.id, now);
     expect(getStudyCountsByDeck(db, now)[deck.id]).toBeUndefined();
     expect(getTotalStudyCounts(db, now)).toEqual({ due: 0, new: 0 });

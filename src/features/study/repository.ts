@@ -152,15 +152,17 @@ export function countIntroducedToday(db: AppDatabase, deckId: string, now: Date)
   return row?.count ?? 0;
 }
 
-/** How many new cards the deck may still introduce today. */
-export function remainingNewToday(db: AppDatabase, deckId: string, now: Date): number {
+/**
+ * How many new cards one study session of the deck introduces. There is no daily cap: the next
+ * session brings the next batch. (Stored in the `new_cards_per_day` column, kept for sync.)
+ */
+export function newCardsPerSession(db: AppDatabase, deckId: string): number {
   const deck = db
     .select({ limit: decks.newCardsPerDay })
     .from(decks)
     .where(eq(decks.id, deckId))
     .get();
-  if (!deck) return 0;
-  return Math.max(0, deck.limit - countIntroducedToday(db, deckId, now));
+  return deck ? Math.max(0, deck.limit) : 0;
 }
 
 /** The study queue for a scope: due reviews, then each deck's allowed new cards. */
@@ -177,7 +179,7 @@ export function getStudyQueue(db: AppDatabase, scope: StudyScope, now: Date): Qu
   const fresh =
     scope.only === 'due'
       ? []
-      : deckIds.flatMap((id) => getNewItems(db, id, remainingNewToday(db, id, now), scope.tagId));
+      : deckIds.flatMap((id) => getNewItems(db, id, newCardsPerSession(db, id), scope.tagId));
   const due = scope.only === 'new' ? [] : getDueItems(db, scope, now);
   return buildQueue(due, fresh, fresh.length);
 }
@@ -185,8 +187,8 @@ export function getStudyQueue(db: AppDatabase, scope: StudyScope, now: Date): Qu
 export type StudyCounts = { due: number; new: number };
 
 /**
- * Per live deck: due reviews and new cards available today (limited by the deck's daily
- * new-card allowance). `due + new` equals the size of that deck's study queue.
+ * Per live deck: due reviews and the new cards of the next session (limited by the deck's
+ * new words per session). `due + new` equals the size of that deck's study queue.
  */
 export function getStudyCountsByDeck(db: AppDatabase, now: Date): Record<string, StudyCounts> {
   const liveDecks = db.select({ id: decks.id }).from(decks).where(isNull(decks.deletedAt)).all();
@@ -216,7 +218,7 @@ export function getStudyCountsByDeck(db: AppDatabase, now: Date): Record<string,
       id,
       {
         due: due.get(id) ?? 0,
-        new: Math.min(fresh.get(id) ?? 0, remainingNewToday(db, id, now)),
+        new: Math.min(fresh.get(id) ?? 0, newCardsPerSession(db, id)),
       },
     ]),
   );
@@ -235,7 +237,7 @@ export type StudyOutlook = {
   totalCards: number;
   /** Next moment a studied card becomes due (after `now`), if any. */
   nextDueAt: Date | null;
-  /** New cards that exist but exceed today's allowance (they wait for tomorrow). */
+  /** New cards beyond what the next session introduces (all of them when the limit is 0). */
   newWaiting: number;
 };
 

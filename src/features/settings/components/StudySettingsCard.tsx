@@ -8,7 +8,7 @@ import { now } from '@/lib/time';
 import { useSetting } from '../hooks';
 import { DAILY_GOAL_RANGE, NEW_CARDS_RANGE } from '../repository';
 
-/** Daily goal and how many new words each deck introduces per day. */
+/** Daily goal and how many new words each study session introduces. */
 export function StudySettingsCard() {
   const { t } = useTranslation();
   const db = useDb();
@@ -42,11 +42,11 @@ export function StudySettingsCard() {
       </Text>
       <Divider />
       <Stepper
-        label={t('settings.newCardsPerDay')}
+        label={t('settings.newCardsPerSession')}
         value={newCards.value}
         {...NEW_CARDS_RANGE}
         onChange={setNewCards}
-        testID="new-cards-per-day"
+        testID="new-cards-per-session"
       />
       <Text variant="caption" color="secondary">
         {t('settings.newCardsHint')}
