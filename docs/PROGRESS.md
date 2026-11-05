@@ -11,6 +11,17 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Starter decks: articles and matching number — 🟨 (waiting for on-device test)
+- Done:
+  - French and German nouns show their gender: `la pomme`, `l’orange (f)`, `der Apfel`, `die Leute (Pl.)`. That is 449 nouns, fixed in the studio dictionary.
+  - Collective Arabic words that translated a singular are now singular (طماطمة, بصلة…).
+  - English plural-only words carry a note ("always plural in English").
+  - The build script now takes the dictionary `notes` column as the card note.
+  - The starter data was rebuilt with `--skip-images`.
+- The E2E testID guard now skips the generated `src/features/starter/images.ts`. Its picture ids (e.g. "purple") looked like testID values and broke the guard's self-check.
+- Tests: the expectations were updated to the article forms ("der Film", "la seconde"). This is an intended data change.
+- Checks: typecheck, lint, prettier and 1106/1106 tests are green.
+
 ## 2026-11-05 — Starter decks: choose the language to learn — 🟨 (waiting for on-device test)
 - Done:
   - The Starter screen and the intro have **I learn** (English, French, German, Arabic) and **Translations in**, which lists the three other languages. Example: learn Arabic with German translations. Every word exists in all four languages.

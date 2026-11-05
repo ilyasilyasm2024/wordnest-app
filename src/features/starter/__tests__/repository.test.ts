@@ -39,7 +39,7 @@ describe('addStarterDeck', () => {
     const db = createTestDb();
     const { deck, imported } = addStarterDeck(db, freetime, 'de', 'en', 'en', fixedNow());
     expect(imported).toBe(freetime.cards.length);
-    const films = listCards(db, deck.id).filter((card) => card.term === 'Film');
+    const films = listCards(db, deck.id).filter((card) => card.term === 'der Film');
     expect(films.map((card) => card.notes).sort()).toEqual(['film', 'movie']);
   });
 

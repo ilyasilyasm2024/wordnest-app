@@ -59,7 +59,7 @@ describe('attachStarterImages', () => {
     const withPicture = freetime.cards.filter((card) => card.image).length;
 
     await expect(attachStarterImages(db, deck.id, freetime, 'de', 'fr')).resolves.toBe(withPicture);
-    const films = listCards(db, deck.id).filter((card) => card.term === 'Film');
+    const films = listCards(db, deck.id).filter((card) => card.term === 'der Film');
     expect(films).toHaveLength(2);
     expect(films.every((card) => card.imageUri)).toBe(true);
   });

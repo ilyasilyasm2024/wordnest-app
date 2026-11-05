@@ -102,7 +102,8 @@ const decks = topics.map((topic) => {
         de: w.de,
         fr: w.fr,
         tags: [topic.id],
-        ...(label ? { notes: label } : {}),
+        // The homonym label, else the dictionary note (e.g. "always plural in English").
+        ...(label || w.notes ? { notes: label || w.notes } : {}),
         ...(hasImage ? { image: id } : {}),
       };
     });

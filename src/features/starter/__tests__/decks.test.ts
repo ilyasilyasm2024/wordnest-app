@@ -74,7 +74,7 @@ describe('A1 starter decks', () => {
     const items = starterItems(time, 'en', 'fr');
     expect(items.find((item) => item.input.term === 'second')?.input).toEqual({
       term: 'second',
-      translation: 'seconde',
+      translation: 'la seconde',
       notes: 'time',
     });
   });
@@ -120,11 +120,13 @@ describe('starter helpers', () => {
   });
 
   it('notes the English word when two words become one in the language learnt', () => {
-    const freetime = deckById('en-a1-freetime'); // film and movie are both "Film" in German
-    const films = starterItems(freetime, 'de', 'en').filter((item) => item.input.term === 'Film');
+    const freetime = deckById('en-a1-freetime'); // film and movie are both "der Film" in German
+    const films = starterItems(freetime, 'de', 'en').filter(
+      (item) => item.input.term === 'der Film',
+    );
     expect(films.map((item) => item.input)).toEqual([
-      { term: 'Film', translation: 'film', notes: 'film' },
-      { term: 'Film', translation: 'movie', notes: 'movie' },
+      { term: 'der Film', translation: 'film', notes: 'film' },
+      { term: 'der Film', translation: 'movie', notes: 'movie' },
     ]);
   });
 

@@ -14,10 +14,16 @@ function listFiles(dir, predicate) {
 
 const flows = listFiles(E2E_DIR, (file) => file.endsWith('.yaml'));
 
+// Generated word lists (picture ids such as "purple"), not UI: they would look like testID values.
+const GENERATED = [path.join(ROOT, 'src', 'features', 'starter', 'images.ts')];
+
 // App source (no tests), where every testID used by a flow must be declared.
 const appSource = listFiles(
   path.join(ROOT, 'src'),
-  (file) => /\.(ts|tsx)$/.test(file) && !file.split(path.sep).includes('__tests__'),
+  (file) =>
+    /\.(ts|tsx)$/.test(file) &&
+    !file.split(path.sep).includes('__tests__') &&
+    !GENERATED.includes(file),
 )
   .map((file) => fs.readFileSync(file, 'utf8'))
   .join('\n');

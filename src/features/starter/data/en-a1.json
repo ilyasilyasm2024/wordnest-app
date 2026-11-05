@@ -132,8 +132,8 @@
       {
         "term": "name",
         "ar": "اسم",
-        "de": "Name",
-        "fr": "nom",
+        "de": "der Name",
+        "fr": "le nom",
         "tags": ["greetings"],
         "image": "name"
       },
@@ -192,294 +192,295 @@
       {
         "term": "family",
         "ar": "عائلة",
-        "de": "Familie",
-        "fr": "famille",
+        "de": "die Familie",
+        "fr": "la famille",
         "tags": ["people"],
         "image": "family"
       },
       {
         "term": "mother",
         "ar": "أم",
-        "de": "Mutter",
-        "fr": "mère",
+        "de": "die Mutter",
+        "fr": "la mère",
         "tags": ["people"],
         "image": "mother"
       },
       {
         "term": "father",
         "ar": "أب",
-        "de": "Vater",
-        "fr": "père",
+        "de": "der Vater",
+        "fr": "le père",
         "tags": ["people"],
         "image": "father"
       },
       {
         "term": "mum",
         "ar": "ماما",
-        "de": "Mama",
-        "fr": "maman",
+        "de": "die Mama",
+        "fr": "la maman",
         "tags": ["people"],
         "image": "mum"
       },
       {
         "term": "dad",
         "ar": "بابا",
-        "de": "Papa",
-        "fr": "papa",
+        "de": "der Papa",
+        "fr": "le papa",
         "tags": ["people"],
         "image": "dad"
       },
       {
         "term": "parent",
         "ar": "والد",
-        "de": "Elternteil",
-        "fr": "parent",
+        "de": "der Elternteil",
+        "fr": "le parent",
         "tags": ["people"]
       },
       {
         "term": "brother",
         "ar": "أخ",
-        "de": "Bruder",
-        "fr": "frère",
+        "de": "der Bruder",
+        "fr": "le frère",
         "tags": ["people"]
       },
       {
         "term": "sister",
         "ar": "أخت",
-        "de": "Schwester",
-        "fr": "sœur",
+        "de": "die Schwester",
+        "fr": "la sœur",
         "tags": ["people"]
       },
       {
         "term": "son",
         "ar": "ابن",
-        "de": "Sohn",
-        "fr": "fils",
+        "de": "der Sohn",
+        "fr": "le fils",
         "tags": ["people"]
       },
       {
         "term": "daughter",
         "ar": "ابنة",
-        "de": "Tochter",
-        "fr": "fille",
+        "de": "die Tochter",
+        "fr": "la fille",
         "tags": ["people"]
       },
       {
         "term": "baby",
         "ar": "طفل رضيع",
-        "de": "Baby",
-        "fr": "bébé",
+        "de": "das Baby",
+        "fr": "le bébé",
         "tags": ["people"],
         "image": "baby"
       },
       {
         "term": "child",
         "ar": "طفل",
-        "de": "Kind",
-        "fr": "enfant",
+        "de": "das Kind",
+        "fr": "l’enfant (m)",
         "tags": ["people"],
         "image": "child"
       },
       {
         "term": "boy",
         "ar": "ولد",
-        "de": "Junge",
-        "fr": "garçon",
+        "de": "der Junge",
+        "fr": "le garçon",
         "tags": ["people"],
         "image": "boy"
       },
       {
         "term": "girl",
         "ar": "بنت",
-        "de": "Mädchen",
-        "fr": "fille",
+        "de": "das Mädchen",
+        "fr": "la fille",
         "tags": ["people"],
         "image": "girl"
       },
       {
         "term": "man",
         "ar": "رجل",
-        "de": "Mann",
-        "fr": "homme",
+        "de": "der Mann",
+        "fr": "l’homme (m)",
         "tags": ["people"],
         "image": "man"
       },
       {
         "term": "woman",
         "ar": "امرأة",
-        "de": "Frau",
-        "fr": "femme",
+        "de": "die Frau",
+        "fr": "la femme",
         "tags": ["people"],
         "image": "woman"
       },
       {
         "term": "people",
         "ar": "ناس",
-        "de": "Leute",
-        "fr": "gens",
+        "de": "die Leute (Pl.)",
+        "fr": "les gens",
         "tags": ["people"],
+        "notes": "plural of person: people are",
         "image": "people"
       },
       {
         "term": "person",
         "ar": "شخص",
-        "de": "Person",
-        "fr": "personne",
+        "de": "die Person",
+        "fr": "la personne",
         "tags": ["people"],
         "image": "person"
       },
       {
         "term": "husband",
         "ar": "زوج",
-        "de": "Ehemann",
-        "fr": "mari",
+        "de": "der Ehemann",
+        "fr": "le mari",
         "tags": ["people"],
         "image": "husband"
       },
       {
         "term": "wife",
         "ar": "زوجة",
-        "de": "Ehefrau",
-        "fr": "femme",
+        "de": "die Ehefrau",
+        "fr": "la femme",
         "tags": ["people"],
         "image": "wife"
       },
       {
         "term": "grandmother",
         "ar": "جدة",
-        "de": "Großmutter",
-        "fr": "grand-mère",
+        "de": "die Großmutter",
+        "fr": "la grand-mère",
         "tags": ["people"],
         "image": "grandmother"
       },
       {
         "term": "grandfather",
         "ar": "جد",
-        "de": "Großvater",
-        "fr": "grand-père",
+        "de": "der Großvater",
+        "fr": "le grand-père",
         "tags": ["people"],
         "image": "grandfather"
       },
       {
         "term": "grandparent",
         "ar": "جد أو جدة",
-        "de": "Großelternteil",
-        "fr": "grand-parent",
+        "de": "der Großelternteil",
+        "fr": "le grand-parent",
         "tags": ["people"],
         "image": "grandparent"
       },
       {
         "term": "aunt",
         "ar": "عمة",
-        "de": "Tante",
-        "fr": "tante",
+        "de": "die Tante",
+        "fr": "la tante",
         "tags": ["people"]
       },
       {
         "term": "uncle",
         "ar": "عم",
-        "de": "Onkel",
-        "fr": "oncle",
+        "de": "der Onkel",
+        "fr": "l’oncle (m)",
         "tags": ["people"]
       },
       {
         "term": "cousin",
         "ar": "ابن العم",
-        "de": "Cousin",
-        "fr": "cousin",
+        "de": "der Cousin",
+        "fr": "le cousin",
         "tags": ["people"]
       },
       {
         "term": "friend",
         "ar": "صديق",
-        "de": "Freund",
-        "fr": "ami",
+        "de": "der Freund",
+        "fr": "l’ami (m)",
         "tags": ["people"],
         "image": "friend"
       },
       {
         "term": "boyfriend",
         "ar": "حبيب",
-        "de": "fester Freund",
-        "fr": "petit ami",
+        "de": "der feste Freund",
+        "fr": "le petit ami",
         "tags": ["people"],
         "image": "boyfriend"
       },
       {
         "term": "girlfriend",
         "ar": "حبيبة",
-        "de": "feste Freundin",
-        "fr": "petite amie",
+        "de": "die feste Freundin",
+        "fr": "la petite amie",
         "tags": ["people"],
         "image": "girlfriend"
       },
       {
         "term": "partner",
         "ar": "شريك",
-        "de": "Partner",
-        "fr": "partenaire",
+        "de": "der Partner",
+        "fr": "le partenaire",
         "tags": ["people"],
         "image": "partner"
       },
       {
         "term": "neighbour",
         "ar": "جار",
-        "de": "Nachbar",
-        "fr": "voisin",
+        "de": "der Nachbar",
+        "fr": "le voisin",
         "tags": ["people"],
         "image": "neighbour"
       },
       {
         "term": "teenager",
         "ar": "مراهق",
-        "de": "Teenager",
-        "fr": "adolescent",
+        "de": "der Teenager",
+        "fr": "l’adolescent (m)",
         "tags": ["people"]
       },
       {
         "term": "adult",
         "ar": "بالغ",
-        "de": "Erwachsener",
-        "fr": "adulte",
+        "de": "der Erwachsene",
+        "fr": "l’adulte (m)",
         "tags": ["people"]
       },
       {
         "term": "group",
         "ar": "مجموعة",
-        "de": "Gruppe",
-        "fr": "groupe",
+        "de": "die Gruppe",
+        "fr": "le groupe",
         "tags": ["people"],
         "image": "group"
       },
       {
         "term": "member",
         "ar": "عضو",
-        "de": "Mitglied",
-        "fr": "membre",
+        "de": "das Mitglied",
+        "fr": "le membre",
         "tags": ["people"],
         "image": "member"
       },
       {
         "term": "age",
         "ar": "عمر",
-        "de": "Alter",
-        "fr": "âge",
+        "de": "das Alter",
+        "fr": "l’âge (m)",
         "tags": ["people"],
         "image": "age"
       },
       {
         "term": "birthday",
         "ar": "عيد ميلاد",
-        "de": "Geburtstag",
-        "fr": "anniversaire",
+        "de": "der Geburtstag",
+        "fr": "l’anniversaire (m)",
         "tags": ["people"],
         "image": "birthday"
       },
       {
         "term": "life",
         "ar": "حياة",
-        "de": "Leben",
-        "fr": "vie",
+        "de": "das Leben",
+        "fr": "la vie",
         "tags": ["people"],
         "image": "life"
       },
@@ -809,55 +810,55 @@
       {
         "term": "number",
         "ar": "رقم",
-        "de": "Zahl",
-        "fr": "nombre",
+        "de": "die Zahl",
+        "fr": "le nombre",
         "tags": ["numbers"],
         "image": "number"
       },
       {
         "term": "half",
         "ar": "نصف",
-        "de": "Hälfte",
-        "fr": "moitié",
+        "de": "die Hälfte",
+        "fr": "la moitié",
         "tags": ["numbers"],
         "image": "half"
       },
       {
         "term": "quarter",
         "ar": "ربع",
-        "de": "Viertel",
-        "fr": "quart",
+        "de": "das Viertel",
+        "fr": "le quart",
         "tags": ["numbers"]
       },
       {
         "term": "part",
         "ar": "جزء",
-        "de": "Teil",
-        "fr": "partie",
+        "de": "der Teil",
+        "fr": "la partie",
         "tags": ["numbers"],
         "image": "part"
       },
       {
         "term": "piece",
         "ar": "قطعة",
-        "de": "Stück",
-        "fr": "morceau",
+        "de": "das Stück",
+        "fr": "le morceau",
         "tags": ["numbers"],
         "image": "piece"
       },
       {
         "term": "pair",
         "ar": "زوج",
-        "de": "Paar",
-        "fr": "paire",
+        "de": "das Paar",
+        "fr": "la paire",
         "tags": ["numbers"],
         "image": "pair"
       },
       {
         "term": "metre",
         "ar": "متر",
-        "de": "Meter",
-        "fr": "mètre",
+        "de": "der Meter",
+        "fr": "le mètre",
         "tags": ["numbers"],
         "image": "metre"
       }
@@ -876,16 +877,16 @@
       {
         "term": "time",
         "ar": "وقت",
-        "de": "Zeit",
-        "fr": "temps",
+        "de": "die Zeit",
+        "fr": "le temps",
         "tags": ["time"],
         "image": "time"
       },
       {
         "term": "clock",
         "ar": "ساعة حائط",
-        "de": "Uhr",
-        "fr": "horloge",
+        "de": "die Uhr",
+        "fr": "l’horloge (f)",
         "tags": ["time"],
         "image": "clock"
       },
@@ -900,24 +901,24 @@
       {
         "term": "hour",
         "ar": "ساعة",
-        "de": "Stunde",
-        "fr": "heure",
+        "de": "die Stunde",
+        "fr": "l’heure (f)",
         "tags": ["time"],
         "image": "hour"
       },
       {
         "term": "minute",
         "ar": "دقيقة",
-        "de": "Minute",
-        "fr": "minute",
+        "de": "die Minute",
+        "fr": "la minute",
         "tags": ["time"],
         "image": "minute"
       },
       {
         "term": "second",
         "ar": "ثانية",
-        "de": "Sekunde",
-        "fr": "seconde",
+        "de": "die Sekunde",
+        "fr": "la seconde",
         "tags": ["time"],
         "notes": "time",
         "image": "second-time"
@@ -925,96 +926,96 @@
       {
         "term": "moment",
         "ar": "لحظة",
-        "de": "Moment",
-        "fr": "moment",
+        "de": "der Moment",
+        "fr": "le moment",
         "tags": ["time"],
         "image": "moment"
       },
       {
         "term": "day",
         "ar": "يوم",
-        "de": "Tag",
-        "fr": "jour",
+        "de": "der Tag",
+        "fr": "le jour",
         "tags": ["time"],
         "image": "day"
       },
       {
         "term": "week",
         "ar": "أسبوع",
-        "de": "Woche",
-        "fr": "semaine",
+        "de": "die Woche",
+        "fr": "la semaine",
         "tags": ["time"],
         "image": "week"
       },
       {
         "term": "weekend",
         "ar": "عطلة نهاية الأسبوع",
-        "de": "Wochenende",
-        "fr": "week-end",
+        "de": "das Wochenende",
+        "fr": "le week-end",
         "tags": ["time"],
         "image": "weekend"
       },
       {
         "term": "month",
         "ar": "شهر",
-        "de": "Monat",
-        "fr": "mois",
+        "de": "der Monat",
+        "fr": "le mois",
         "tags": ["time"],
         "image": "month"
       },
       {
         "term": "year",
         "ar": "سنة",
-        "de": "Jahr",
-        "fr": "année",
+        "de": "das Jahr",
+        "fr": "l’année (f)",
         "tags": ["time"],
         "image": "year"
       },
       {
         "term": "century",
         "ar": "قرن",
-        "de": "Jahrhundert",
-        "fr": "siècle",
+        "de": "das Jahrhundert",
+        "fr": "le siècle",
         "tags": ["time"],
         "image": "century"
       },
       {
         "term": "morning",
         "ar": "صباح",
-        "de": "Morgen",
-        "fr": "matin",
+        "de": "der Morgen",
+        "fr": "le matin",
         "tags": ["time"],
         "image": "morning"
       },
       {
         "term": "afternoon",
         "ar": "بعد الظهر",
-        "de": "Nachmittag",
-        "fr": "après-midi",
+        "de": "der Nachmittag",
+        "fr": "l’après-midi (m)",
         "tags": ["time"],
         "image": "afternoon"
       },
       {
         "term": "evening",
         "ar": "مساء",
-        "de": "Abend",
-        "fr": "soir",
+        "de": "der Abend",
+        "fr": "le soir",
         "tags": ["time"],
         "image": "evening"
       },
       {
         "term": "night",
         "ar": "ليل",
-        "de": "Nacht",
-        "fr": "nuit",
+        "de": "die Nacht",
+        "fr": "la nuit",
         "tags": ["time"],
         "image": "night"
       },
       {
         "term": "midnight",
         "ar": "منتصف الليل",
-        "de": "Mitternacht",
-        "fr": "minuit",
+        "de": "die Mitternacht",
+        "fr": "minuit (m)",
         "tags": ["time"],
         "image": "midnight"
       },
@@ -1164,244 +1165,244 @@
       {
         "term": "Monday",
         "ar": "الاثنين",
-        "de": "Montag",
-        "fr": "lundi",
+        "de": "der Montag",
+        "fr": "lundi (m)",
         "tags": ["time"],
         "image": "monday"
       },
       {
         "term": "Tuesday",
         "ar": "الثلاثاء",
-        "de": "Dienstag",
-        "fr": "mardi",
+        "de": "der Dienstag",
+        "fr": "mardi (m)",
         "tags": ["time"],
         "image": "tuesday"
       },
       {
         "term": "Wednesday",
         "ar": "الأربعاء",
-        "de": "Mittwoch",
-        "fr": "mercredi",
+        "de": "der Mittwoch",
+        "fr": "mercredi (m)",
         "tags": ["time"],
         "image": "wednesday"
       },
       {
         "term": "Thursday",
         "ar": "الخميس",
-        "de": "Donnerstag",
-        "fr": "jeudi",
+        "de": "der Donnerstag",
+        "fr": "jeudi (m)",
         "tags": ["time"],
         "image": "thursday"
       },
       {
         "term": "Friday",
         "ar": "الجمعة",
-        "de": "Freitag",
-        "fr": "vendredi",
+        "de": "der Freitag",
+        "fr": "vendredi (m)",
         "tags": ["time"],
         "image": "friday"
       },
       {
         "term": "Saturday",
         "ar": "السبت",
-        "de": "Samstag",
-        "fr": "samedi",
+        "de": "der Samstag",
+        "fr": "samedi (m)",
         "tags": ["time"],
         "image": "saturday"
       },
       {
         "term": "Sunday",
         "ar": "الأحد",
-        "de": "Sonntag",
-        "fr": "dimanche",
+        "de": "der Sonntag",
+        "fr": "dimanche (m)",
         "tags": ["time"],
         "image": "sunday"
       },
       {
         "term": "January",
         "ar": "يناير",
-        "de": "Januar",
-        "fr": "janvier",
+        "de": "der Januar",
+        "fr": "janvier (m)",
         "tags": ["time"],
         "image": "january"
       },
       {
         "term": "February",
         "ar": "فبراير",
-        "de": "Februar",
-        "fr": "février",
+        "de": "der Februar",
+        "fr": "février (m)",
         "tags": ["time"],
         "image": "february"
       },
       {
         "term": "March",
         "ar": "مارس",
-        "de": "März",
-        "fr": "mars",
+        "de": "der März",
+        "fr": "mars (m)",
         "tags": ["time"],
         "image": "march"
       },
       {
         "term": "April",
         "ar": "أبريل",
-        "de": "April",
-        "fr": "avril",
+        "de": "der April",
+        "fr": "avril (m)",
         "tags": ["time"],
         "image": "april"
       },
       {
         "term": "May",
         "ar": "مايو",
-        "de": "Mai",
-        "fr": "mai",
+        "de": "der Mai",
+        "fr": "mai (m)",
         "tags": ["time"],
         "image": "may"
       },
       {
         "term": "June",
         "ar": "يونيو",
-        "de": "Juni",
-        "fr": "juin",
+        "de": "der Juni",
+        "fr": "juin (m)",
         "tags": ["time"],
         "image": "june"
       },
       {
         "term": "July",
         "ar": "يوليو",
-        "de": "Juli",
-        "fr": "juillet",
+        "de": "der Juli",
+        "fr": "juillet (m)",
         "tags": ["time"],
         "image": "july"
       },
       {
         "term": "August",
         "ar": "أغسطس",
-        "de": "August",
-        "fr": "août",
+        "de": "der August",
+        "fr": "août (m)",
         "tags": ["time"],
         "image": "august"
       },
       {
         "term": "September",
         "ar": "سبتمبر",
-        "de": "September",
-        "fr": "septembre",
+        "de": "der September",
+        "fr": "septembre (m)",
         "tags": ["time"],
         "image": "september"
       },
       {
         "term": "October",
         "ar": "أكتوبر",
-        "de": "Oktober",
-        "fr": "octobre",
+        "de": "der Oktober",
+        "fr": "octobre (m)",
         "tags": ["time"],
         "image": "october"
       },
       {
         "term": "November",
         "ar": "نوفمبر",
-        "de": "November",
-        "fr": "novembre",
+        "de": "der November",
+        "fr": "novembre (m)",
         "tags": ["time"],
         "image": "november"
       },
       {
         "term": "December",
         "ar": "ديسمبر",
-        "de": "Dezember",
-        "fr": "décembre",
+        "de": "der Dezember",
+        "fr": "décembre (m)",
         "tags": ["time"],
         "image": "december"
       },
       {
         "term": "spring",
         "ar": "ربيع",
-        "de": "Frühling",
-        "fr": "printemps",
+        "de": "der Frühling",
+        "fr": "le printemps",
         "tags": ["time"],
         "image": "spring"
       },
       {
         "term": "summer",
         "ar": "صيف",
-        "de": "Sommer",
-        "fr": "été",
+        "de": "der Sommer",
+        "fr": "l’été (m)",
         "tags": ["time"],
         "image": "summer"
       },
       {
         "term": "autumn",
         "ar": "خريف",
-        "de": "Herbst",
-        "fr": "automne",
+        "de": "der Herbst",
+        "fr": "l’automne (m)",
         "tags": ["time"],
         "image": "autumn"
       },
       {
         "term": "winter",
         "ar": "شتاء",
-        "de": "Winter",
-        "fr": "hiver",
+        "de": "der Winter",
+        "fr": "l’hiver (m)",
         "tags": ["time"],
         "image": "winter"
       },
       {
         "term": "date",
         "ar": "تاريخ",
-        "de": "Datum",
-        "fr": "date",
+        "de": "das Datum",
+        "fr": "la date",
         "tags": ["time"],
         "image": "date"
       },
       {
         "term": "beginning",
         "ar": "بداية",
-        "de": "Anfang",
-        "fr": "début",
+        "de": "der Anfang",
+        "fr": "le début",
         "tags": ["time"]
       },
       {
         "term": "end",
         "ar": "نهاية",
-        "de": "Ende",
-        "fr": "fin",
+        "de": "das Ende",
+        "fr": "la fin",
         "tags": ["time"]
       },
       {
         "term": "future",
         "ar": "مستقبل",
-        "de": "Zukunft",
-        "fr": "avenir",
+        "de": "die Zukunft",
+        "fr": "l’avenir (m)",
         "tags": ["time"],
         "image": "future"
       },
       {
         "term": "past",
         "ar": "ماضٍ",
-        "de": "Vergangenheit",
-        "fr": "passé",
+        "de": "die Vergangenheit",
+        "fr": "le passé",
         "tags": ["time"],
         "image": "past"
       },
       {
         "term": "present",
         "ar": "حاضر",
-        "de": "Gegenwart",
-        "fr": "présent",
+        "de": "die Gegenwart",
+        "fr": "le présent",
         "tags": ["time"]
       },
       {
         "term": "period",
         "ar": "فترة",
-        "de": "Zeitraum",
-        "fr": "période",
+        "de": "der Zeitraum",
+        "fr": "la période",
         "tags": ["time"]
       },
       {
         "term": "routine",
         "ar": "روتين",
-        "de": "Alltag",
-        "fr": "routine",
+        "de": "der Alltag",
+        "fr": "la routine",
         "tags": ["time"]
       },
       {
@@ -1470,336 +1471,336 @@
       {
         "term": "food",
         "ar": "طعام",
-        "de": "Essen",
-        "fr": "nourriture",
+        "de": "das Essen",
+        "fr": "la nourriture",
         "tags": ["food"],
         "image": "food"
       },
       {
         "term": "apple",
         "ar": "تفاحة",
-        "de": "Apfel",
-        "fr": "pomme",
+        "de": "der Apfel",
+        "fr": "la pomme",
         "tags": ["food"],
         "image": "apple"
       },
       {
         "term": "banana",
         "ar": "موزة",
-        "de": "Banane",
-        "fr": "banane",
+        "de": "die Banane",
+        "fr": "la banane",
         "tags": ["food"],
         "image": "banana"
       },
       {
         "term": "orange",
         "ar": "برتقالة",
-        "de": "Orange",
-        "fr": "orange",
+        "de": "die Orange",
+        "fr": "l’orange (f)",
         "tags": ["food"],
         "image": "orange"
       },
       {
         "term": "tomato",
-        "ar": "طماطم",
-        "de": "Tomate",
-        "fr": "tomate",
+        "ar": "طماطمة",
+        "de": "die Tomate",
+        "fr": "la tomate",
         "tags": ["food"],
         "image": "tomato"
       },
       {
         "term": "potato",
-        "ar": "بطاطس",
-        "de": "Kartoffel",
-        "fr": "pomme de terre",
+        "ar": "حبة بطاطس",
+        "de": "die Kartoffel",
+        "fr": "la pomme de terre",
         "tags": ["food"],
         "image": "potato"
       },
       {
         "term": "carrot",
         "ar": "جزرة",
-        "de": "Karotte",
-        "fr": "carotte",
+        "de": "die Karotte",
+        "fr": "la carotte",
         "tags": ["food"],
         "image": "carrot"
       },
       {
         "term": "onion",
-        "ar": "بصل",
-        "de": "Zwiebel",
-        "fr": "oignon",
+        "ar": "بصلة",
+        "de": "die Zwiebel",
+        "fr": "l’oignon (m)",
         "tags": ["food"],
         "image": "onion"
       },
       {
         "term": "vegetable",
-        "ar": "خضار",
-        "de": "Gemüse",
-        "fr": "légume",
+        "ar": "خُضرة",
+        "de": "das Gemüse",
+        "fr": "le légume",
         "tags": ["food"],
         "image": "vegetable"
       },
       {
         "term": "fruit",
         "ar": "فاكهة",
-        "de": "Obst",
-        "fr": "fruit",
+        "de": "die Frucht",
+        "fr": "le fruit",
         "tags": ["food"],
         "image": "fruit"
       },
       {
         "term": "bread",
         "ar": "خبز",
-        "de": "Brot",
-        "fr": "pain",
+        "de": "das Brot",
+        "fr": "le pain",
         "tags": ["food"],
         "image": "bread"
       },
       {
         "term": "butter",
         "ar": "زبدة",
-        "de": "Butter",
-        "fr": "beurre",
+        "de": "die Butter",
+        "fr": "le beurre",
         "tags": ["food"],
         "image": "butter"
       },
       {
         "term": "cheese",
         "ar": "جبن",
-        "de": "Käse",
-        "fr": "fromage",
+        "de": "der Käse",
+        "fr": "le fromage",
         "tags": ["food"],
         "image": "cheese"
       },
       {
         "term": "egg",
         "ar": "بيضة",
-        "de": "Ei",
-        "fr": "œuf",
+        "de": "das Ei",
+        "fr": "l’œuf (m)",
         "tags": ["food"],
         "image": "egg"
       },
       {
         "term": "milk",
         "ar": "حليب",
-        "de": "Milch",
-        "fr": "lait",
+        "de": "die Milch",
+        "fr": "le lait",
         "tags": ["food"],
         "image": "milk"
       },
       {
         "term": "meat",
         "ar": "لحم",
-        "de": "Fleisch",
-        "fr": "viande",
+        "de": "das Fleisch",
+        "fr": "la viande",
         "tags": ["food"],
         "image": "meat"
       },
       {
         "term": "chicken",
         "ar": "دجاج",
-        "de": "Hähnchen",
-        "fr": "poulet",
+        "de": "das Hähnchen",
+        "fr": "le poulet",
         "tags": ["food"],
         "image": "chicken"
       },
       {
         "term": "fish",
         "ar": "سمك",
-        "de": "Fisch",
-        "fr": "poisson",
+        "de": "der Fisch",
+        "fr": "le poisson",
         "tags": ["food"],
         "image": "fish"
       },
       {
         "term": "rice",
         "ar": "أرز",
-        "de": "Reis",
-        "fr": "riz",
+        "de": "der Reis",
+        "fr": "le riz",
         "tags": ["food"],
         "image": "rice"
       },
       {
         "term": "pizza",
         "ar": "بيتزا",
-        "de": "Pizza",
-        "fr": "pizza",
+        "de": "die Pizza",
+        "fr": "la pizza",
         "tags": ["food"],
         "image": "pizza"
       },
       {
         "term": "sandwich",
         "ar": "شطيرة",
-        "de": "Sandwich",
-        "fr": "sandwich",
+        "de": "das Sandwich",
+        "fr": "le sandwich",
         "tags": ["food"],
         "image": "sandwich"
       },
       {
         "term": "salad",
         "ar": "سلطة",
-        "de": "Salat",
-        "fr": "salade",
+        "de": "der Salat",
+        "fr": "la salade",
         "tags": ["food"],
         "image": "salad"
       },
       {
         "term": "soup",
         "ar": "حساء",
-        "de": "Suppe",
-        "fr": "soupe",
+        "de": "die Suppe",
+        "fr": "la soupe",
         "tags": ["food"],
         "image": "soup"
       },
       {
         "term": "cake",
         "ar": "كعكة",
-        "de": "Kuchen",
-        "fr": "gâteau",
+        "de": "der Kuchen",
+        "fr": "le gâteau",
         "tags": ["food"],
         "image": "cake"
       },
       {
         "term": "chocolate",
         "ar": "شوكولاتة",
-        "de": "Schokolade",
-        "fr": "chocolat",
+        "de": "die Schokolade",
+        "fr": "le chocolat",
         "tags": ["food"],
         "image": "chocolate"
       },
       {
         "term": "ice cream",
         "ar": "مثلجات",
-        "de": "Eis",
-        "fr": "glace",
+        "de": "das Eis",
+        "fr": "la glace",
         "tags": ["food"],
         "image": "ice-cream"
       },
       {
         "term": "cream",
         "ar": "قشدة",
-        "de": "Sahne",
-        "fr": "crème",
+        "de": "die Sahne",
+        "fr": "la crème",
         "tags": ["food"],
         "image": "cream"
       },
       {
         "term": "sugar",
         "ar": "سكر",
-        "de": "Zucker",
-        "fr": "sucre",
+        "de": "der Zucker",
+        "fr": "le sucre",
         "tags": ["food"],
         "image": "sugar"
       },
       {
         "term": "salt",
         "ar": "ملح",
-        "de": "Salz",
-        "fr": "sel",
+        "de": "das Salz",
+        "fr": "le sel",
         "tags": ["food"],
         "image": "salt"
       },
       {
         "term": "pepper",
         "ar": "فلفل",
-        "de": "Pfeffer",
-        "fr": "poivre",
+        "de": "der Pfeffer",
+        "fr": "le poivre",
         "tags": ["food"],
         "image": "pepper"
       },
       {
         "term": "water",
         "ar": "ماء",
-        "de": "Wasser",
-        "fr": "eau",
+        "de": "das Wasser",
+        "fr": "l’eau (f)",
         "tags": ["food"],
         "image": "water"
       },
       {
         "term": "juice",
         "ar": "عصير",
-        "de": "Saft",
-        "fr": "jus",
+        "de": "der Saft",
+        "fr": "le jus",
         "tags": ["food"],
         "image": "juice"
       },
       {
         "term": "coffee",
         "ar": "قهوة",
-        "de": "Kaffee",
-        "fr": "café",
+        "de": "der Kaffee",
+        "fr": "le café",
         "tags": ["food"],
         "image": "coffee"
       },
       {
         "term": "tea",
         "ar": "شاي",
-        "de": "Tee",
-        "fr": "thé",
+        "de": "der Tee",
+        "fr": "le thé",
         "tags": ["food"],
         "image": "tea"
       },
       {
         "term": "beer",
         "ar": "جعة",
-        "de": "Bier",
-        "fr": "bière",
+        "de": "das Bier",
+        "fr": "la bière",
         "tags": ["food"],
         "image": "beer"
       },
       {
         "term": "wine",
         "ar": "نبيذ",
-        "de": "Wein",
-        "fr": "vin",
+        "de": "der Wein",
+        "fr": "le vin",
         "tags": ["food"],
         "image": "wine"
       },
       {
         "term": "drink",
         "ar": "مشروب",
-        "de": "Getränk",
-        "fr": "boisson",
+        "de": "das Getränk",
+        "fr": "la boisson",
         "tags": ["food"],
         "image": "drink"
       },
       {
         "term": "breakfast",
         "ar": "فطور",
-        "de": "Frühstück",
-        "fr": "petit-déjeuner",
+        "de": "das Frühstück",
+        "fr": "le petit-déjeuner",
         "tags": ["food"],
         "image": "breakfast"
       },
       {
         "term": "lunch",
         "ar": "غداء",
-        "de": "Mittagessen",
-        "fr": "déjeuner",
+        "de": "das Mittagessen",
+        "fr": "le déjeuner",
         "tags": ["food"],
         "image": "lunch"
       },
       {
         "term": "dinner",
         "ar": "عشاء",
-        "de": "Abendessen",
-        "fr": "dîner",
+        "de": "das Abendessen",
+        "fr": "le dîner",
         "tags": ["food"],
         "image": "dinner"
       },
       {
         "term": "meal",
         "ar": "وجبة",
-        "de": "Mahlzeit",
-        "fr": "repas",
+        "de": "die Mahlzeit",
+        "fr": "le repas",
         "tags": ["food"],
         "image": "meal"
       },
       {
         "term": "menu",
         "ar": "قائمة الطعام",
-        "de": "Speisekarte",
-        "fr": "menu",
+        "de": "die Speisekarte",
+        "fr": "le menu",
         "tags": ["food"],
         "image": "menu"
       },
@@ -1814,48 +1815,48 @@
       {
         "term": "dish",
         "ar": "طبق",
-        "de": "Gericht",
-        "fr": "plat",
+        "de": "das Gericht",
+        "fr": "le plat",
         "tags": ["food"],
         "image": "dish"
       },
       {
         "term": "cup",
         "ar": "فنجان",
-        "de": "Tasse",
-        "fr": "tasse",
+        "de": "die Tasse",
+        "fr": "la tasse",
         "tags": ["food"],
         "image": "cup"
       },
       {
         "term": "glass",
         "ar": "كأس",
-        "de": "Glas",
-        "fr": "verre",
+        "de": "das Glas",
+        "fr": "le verre",
         "tags": ["food"],
         "image": "glass"
       },
       {
         "term": "bottle",
         "ar": "زجاجة",
-        "de": "Flasche",
-        "fr": "bouteille",
+        "de": "die Flasche",
+        "fr": "la bouteille",
         "tags": ["food"],
         "image": "bottle"
       },
       {
         "term": "diet",
         "ar": "نظام غذائي",
-        "de": "Ernährung",
-        "fr": "régime",
+        "de": "die Ernährung",
+        "fr": "le régime",
         "tags": ["food"],
         "image": "diet"
       },
       {
         "term": "cooking",
         "ar": "طبخ",
-        "de": "Kochen",
-        "fr": "cuisine",
+        "de": "das Kochen",
+        "fr": "la cuisine",
         "tags": ["food"],
         "image": "cooking"
       },
@@ -1922,96 +1923,96 @@
       {
         "term": "trip",
         "ar": "رحلة قصيرة",
-        "de": "Ausflug",
-        "fr": "excursion",
+        "de": "der Ausflug",
+        "fr": "l’excursion (f)",
         "tags": ["travel"],
         "image": "trip"
       },
       {
         "term": "journey",
         "ar": "رحلة",
-        "de": "Reise",
-        "fr": "voyage",
+        "de": "die Reise",
+        "fr": "le voyage",
         "tags": ["travel"],
         "image": "journey"
       },
       {
         "term": "holiday",
         "ar": "عطلة",
-        "de": "Urlaub",
-        "fr": "vacances",
+        "de": "der Urlaub",
+        "fr": "les vacances",
         "tags": ["travel"],
         "image": "holiday"
       },
       {
         "term": "vacation",
         "ar": "إجازة",
-        "de": "Ferien",
-        "fr": "vacances",
+        "de": "die Ferien (Pl.)",
+        "fr": "les vacances",
         "tags": ["travel"],
         "image": "vacation"
       },
       {
         "term": "tourist",
         "ar": "سائح",
-        "de": "Tourist",
-        "fr": "touriste",
+        "de": "der Tourist",
+        "fr": "le touriste",
         "tags": ["travel"],
         "image": "tourist"
       },
       {
         "term": "visitor",
         "ar": "زائر",
-        "de": "Besucher",
-        "fr": "visiteur",
+        "de": "der Besucher",
+        "fr": "le visiteur",
         "tags": ["travel"],
         "image": "visitor"
       },
       {
         "term": "passport",
         "ar": "جواز سفر",
-        "de": "Reisepass",
-        "fr": "passeport",
+        "de": "der Reisepass",
+        "fr": "le passeport",
         "tags": ["travel"],
         "image": "passport"
       },
       {
         "term": "ticket",
         "ar": "تذكرة",
-        "de": "Fahrkarte",
-        "fr": "billet",
+        "de": "die Fahrkarte",
+        "fr": "le billet",
         "tags": ["travel"],
         "image": "ticket"
       },
       {
         "term": "map",
         "ar": "خريطة",
-        "de": "Karte",
-        "fr": "carte",
+        "de": "die Karte",
+        "fr": "la carte",
         "tags": ["travel"],
         "image": "map"
       },
       {
         "term": "airport",
         "ar": "مطار",
-        "de": "Flughafen",
-        "fr": "aéroport",
+        "de": "der Flughafen",
+        "fr": "l’aéroport (m)",
         "tags": ["travel"],
         "image": "airport"
       },
       {
         "term": "plane",
         "ar": "طائرة",
-        "de": "Flugzeug",
-        "fr": "avion",
+        "de": "das Flugzeug",
+        "fr": "l’avion (m)",
         "tags": ["travel"],
         "image": "plane"
       },
       {
         "term": "flight",
         "ar": "رحلة جوية",
-        "de": "Flug",
-        "fr": "vol",
+        "de": "der Flug",
+        "fr": "le vol",
         "tags": ["travel"],
         "image": "flight"
       },
@@ -2026,48 +2027,48 @@
       {
         "term": "train",
         "ar": "قطار",
-        "de": "Zug",
-        "fr": "train",
+        "de": "der Zug",
+        "fr": "le train",
         "tags": ["travel"],
         "image": "train"
       },
       {
         "term": "station",
         "ar": "محطة",
-        "de": "Bahnhof",
-        "fr": "gare",
+        "de": "der Bahnhof",
+        "fr": "la gare",
         "tags": ["travel"],
         "image": "station"
       },
       {
         "term": "bus",
         "ar": "حافلة",
-        "de": "Bus",
-        "fr": "bus",
+        "de": "der Bus",
+        "fr": "le bus",
         "tags": ["travel"],
         "image": "bus"
       },
       {
         "term": "taxi",
         "ar": "سيارة أجرة",
-        "de": "Taxi",
-        "fr": "taxi",
+        "de": "das Taxi",
+        "fr": "le taxi",
         "tags": ["travel"],
         "image": "taxi"
       },
       {
         "term": "car",
         "ar": "سيارة",
-        "de": "Auto",
-        "fr": "voiture",
+        "de": "das Auto",
+        "fr": "la voiture",
         "tags": ["travel"],
         "image": "car"
       },
       {
         "term": "driver",
         "ar": "سائق",
-        "de": "Fahrer",
-        "fr": "conducteur",
+        "de": "der Fahrer",
+        "fr": "le conducteur",
         "tags": ["travel"],
         "image": "driver"
       },
@@ -2082,16 +2083,16 @@
       {
         "term": "bicycle",
         "ar": "دراجة هوائية",
-        "de": "Fahrrad",
-        "fr": "bicyclette",
+        "de": "das Fahrrad",
+        "fr": "la bicyclette",
         "tags": ["travel"],
         "image": "bicycle"
       },
       {
         "term": "bike",
         "ar": "دراجة",
-        "de": "Rad",
-        "fr": "vélo",
+        "de": "das Rad",
+        "fr": "le vélo",
         "tags": ["travel"],
         "image": "bike"
       },
@@ -2106,56 +2107,56 @@
       {
         "term": "boat",
         "ar": "قارب",
-        "de": "Boot",
-        "fr": "bateau",
+        "de": "das Boot",
+        "fr": "le bateau",
         "tags": ["travel"],
         "image": "boat"
       },
       {
         "term": "traffic",
         "ar": "حركة المرور",
-        "de": "Verkehr",
-        "fr": "circulation",
+        "de": "der Verkehr",
+        "fr": "la circulation",
         "tags": ["travel"],
         "image": "traffic"
       },
       {
         "term": "hotel",
         "ar": "فندق",
-        "de": "Hotel",
-        "fr": "hôtel",
+        "de": "das Hotel",
+        "fr": "l’hôtel (m)",
         "tags": ["travel"],
         "image": "hotel"
       },
       {
         "term": "country",
         "ar": "بلد",
-        "de": "Land",
-        "fr": "pays",
+        "de": "das Land",
+        "fr": "le pays",
         "tags": ["travel"],
         "image": "country"
       },
       {
         "term": "world",
         "ar": "عالم",
-        "de": "Welt",
-        "fr": "monde",
+        "de": "die Welt",
+        "fr": "le monde",
         "tags": ["travel"],
         "image": "world"
       },
       {
         "term": "kilometre",
         "ar": "كيلومتر",
-        "de": "Kilometer",
-        "fr": "kilomètre",
+        "de": "der Kilometer",
+        "fr": "le kilomètre",
         "tags": ["travel"],
         "image": "kilometre"
       },
       {
         "term": "mile",
         "ar": "ميل",
-        "de": "Meile",
-        "fr": "mile",
+        "de": "die Meile",
+        "fr": "le mile",
         "tags": ["travel"]
       },
       {
@@ -2213,208 +2214,208 @@
       {
         "term": "city",
         "ar": "مدينة",
-        "de": "Stadt",
-        "fr": "ville",
+        "de": "die Stadt",
+        "fr": "la ville",
         "tags": ["city"],
         "image": "city"
       },
       {
         "term": "town",
         "ar": "بلدة",
-        "de": "Kleinstadt",
-        "fr": "petite ville",
+        "de": "die Kleinstadt",
+        "fr": "la petite ville",
         "tags": ["city"],
         "image": "town"
       },
       {
         "term": "village",
         "ar": "قرية",
-        "de": "Dorf",
-        "fr": "village",
+        "de": "das Dorf",
+        "fr": "le village",
         "tags": ["city"],
         "image": "village"
       },
       {
         "term": "capital",
         "ar": "عاصمة",
-        "de": "Hauptstadt",
-        "fr": "capitale",
+        "de": "die Hauptstadt",
+        "fr": "la capitale",
         "tags": ["city"],
         "image": "capital"
       },
       {
         "term": "street",
         "ar": "شارع",
-        "de": "Straße",
-        "fr": "rue",
+        "de": "die Straße",
+        "fr": "la rue",
         "tags": ["city"],
         "image": "street"
       },
       {
         "term": "road",
         "ar": "طريق",
-        "de": "Landstraße",
-        "fr": "route",
+        "de": "die Landstraße",
+        "fr": "la route",
         "tags": ["city"],
         "image": "road"
       },
       {
         "term": "way",
         "ar": "طريق",
-        "de": "Weg",
-        "fr": "chemin",
+        "de": "der Weg",
+        "fr": "le chemin",
         "tags": ["city"],
         "image": "way"
       },
       {
         "term": "place",
         "ar": "مكان",
-        "de": "Ort",
-        "fr": "endroit",
+        "de": "der Ort",
+        "fr": "l’endroit (m)",
         "tags": ["city"],
         "image": "place"
       },
       {
         "term": "area",
         "ar": "منطقة",
-        "de": "Gegend",
-        "fr": "quartier",
+        "de": "die Gegend",
+        "fr": "le quartier",
         "tags": ["city"],
         "image": "area"
       },
       {
         "term": "centre",
         "ar": "مركز",
-        "de": "Zentrum",
-        "fr": "centre",
+        "de": "das Zentrum",
+        "fr": "le centre",
         "tags": ["city"],
         "image": "centre"
       },
       {
         "term": "building",
         "ar": "مبنى",
-        "de": "Gebäude",
-        "fr": "bâtiment",
+        "de": "das Gebäude",
+        "fr": "le bâtiment",
         "tags": ["city"],
         "image": "building"
       },
       {
         "term": "bank",
         "ar": "مصرف",
-        "de": "Bank",
-        "fr": "banque",
+        "de": "die Bank",
+        "fr": "la banque",
         "tags": ["city"],
         "image": "bank"
       },
       {
         "term": "bar",
         "ar": "حانة",
-        "de": "Bar",
-        "fr": "bar",
+        "de": "die Bar",
+        "fr": "le bar",
         "tags": ["city"],
         "image": "bar"
       },
       {
         "term": "cafe",
         "ar": "مقهى",
-        "de": "Café",
-        "fr": "café",
+        "de": "das Café",
+        "fr": "le café",
         "tags": ["city"],
         "image": "cafe"
       },
       {
         "term": "restaurant",
         "ar": "مطعم",
-        "de": "Restaurant",
-        "fr": "restaurant",
+        "de": "das Restaurant",
+        "fr": "le restaurant",
         "tags": ["city"],
         "image": "restaurant"
       },
       {
         "term": "cinema",
         "ar": "سينما",
-        "de": "Kino",
-        "fr": "cinéma",
+        "de": "das Kino",
+        "fr": "le cinéma",
         "tags": ["city"],
         "image": "cinema"
       },
       {
         "term": "theatre",
         "ar": "مسرح",
-        "de": "Theater",
-        "fr": "théâtre",
+        "de": "das Theater",
+        "fr": "le théâtre",
         "tags": ["city"],
         "image": "theatre"
       },
       {
         "term": "museum",
         "ar": "متحف",
-        "de": "Museum",
-        "fr": "musée",
+        "de": "das Museum",
+        "fr": "le musée",
         "tags": ["city"],
         "image": "museum"
       },
       {
         "term": "library",
         "ar": "مكتبة",
-        "de": "Bibliothek",
-        "fr": "bibliothèque",
+        "de": "die Bibliothek",
+        "fr": "la bibliothèque",
         "tags": ["city"],
         "image": "library"
       },
       {
         "term": "park",
         "ar": "حديقة عامة",
-        "de": "Park",
-        "fr": "parc",
+        "de": "der Park",
+        "fr": "le parc",
         "tags": ["city"],
         "image": "park"
       },
       {
         "term": "police",
         "ar": "شرطة",
-        "de": "Polizei",
-        "fr": "police",
+        "de": "die Polizei",
+        "fr": "la police",
         "tags": ["city"],
         "image": "police"
       },
       {
         "term": "post",
         "ar": "بريد",
-        "de": "Post",
-        "fr": "poste",
+        "de": "die Post",
+        "fr": "la poste",
         "tags": ["city"],
         "image": "post"
       },
       {
         "term": "north",
         "ar": "شمال",
-        "de": "Norden",
-        "fr": "nord",
+        "de": "der Norden",
+        "fr": "le nord",
         "tags": ["city"],
         "image": "north"
       },
       {
         "term": "south",
         "ar": "جنوب",
-        "de": "Süden",
-        "fr": "sud",
+        "de": "der Süden",
+        "fr": "le sud",
         "tags": ["city"],
         "image": "south"
       },
       {
         "term": "east",
         "ar": "شرق",
-        "de": "Osten",
-        "fr": "est",
+        "de": "der Osten",
+        "fr": "l’est (m)",
         "tags": ["city"],
         "image": "east"
       },
       {
         "term": "west",
         "ar": "غرب",
-        "de": "Westen",
-        "fr": "ouest",
+        "de": "der Westen",
+        "fr": "l’ouest (m)",
         "tags": ["city"],
         "image": "west"
       },
@@ -2529,183 +2530,183 @@
       {
         "term": "home",
         "ar": "منزل",
-        "de": "Zuhause",
-        "fr": "maison",
+        "de": "das Zuhause",
+        "fr": "la maison",
         "tags": ["home"],
         "image": "home"
       },
       {
         "term": "house",
         "ar": "بيت",
-        "de": "Haus",
-        "fr": "maison",
+        "de": "das Haus",
+        "fr": "la maison",
         "tags": ["home"],
         "image": "house"
       },
       {
         "term": "flat",
         "ar": "شقة",
-        "de": "Wohnung",
-        "fr": "appartement",
+        "de": "die Wohnung",
+        "fr": "l’appartement (m)",
         "tags": ["home"],
         "image": "flat"
       },
       {
         "term": "apartment",
         "ar": "شقة",
-        "de": "Apartment",
-        "fr": "appartement",
+        "de": "das Apartment",
+        "fr": "l’appartement (m)",
         "tags": ["home"],
         "image": "apartment"
       },
       {
         "term": "address",
         "ar": "عنوان",
-        "de": "Adresse",
-        "fr": "adresse",
+        "de": "die Adresse",
+        "fr": "l’adresse (f)",
         "tags": ["home"],
         "image": "address"
       },
       {
         "term": "room",
         "ar": "غرفة",
-        "de": "Zimmer",
-        "fr": "pièce",
+        "de": "das Zimmer",
+        "fr": "la pièce",
         "tags": ["home"],
         "image": "room"
       },
       {
         "term": "bedroom",
         "ar": "غرفة النوم",
-        "de": "Schlafzimmer",
-        "fr": "chambre",
+        "de": "das Schlafzimmer",
+        "fr": "la chambre",
         "tags": ["home"],
         "image": "bedroom"
       },
       {
         "term": "bathroom",
         "ar": "حمّام",
-        "de": "Badezimmer",
-        "fr": "salle de bain",
+        "de": "das Badezimmer",
+        "fr": "la salle de bain",
         "tags": ["home"],
         "image": "bathroom"
       },
       {
         "term": "kitchen",
         "ar": "مطبخ",
-        "de": "Küche",
-        "fr": "cuisine",
+        "de": "die Küche",
+        "fr": "la cuisine",
         "tags": ["home"],
         "image": "kitchen"
       },
       {
         "term": "garden",
         "ar": "حديقة",
-        "de": "Garten",
-        "fr": "jardin",
+        "de": "der Garten",
+        "fr": "le jardin",
         "tags": ["home"],
         "image": "garden"
       },
       {
         "term": "door",
         "ar": "باب",
-        "de": "Tür",
-        "fr": "porte",
+        "de": "die Tür",
+        "fr": "la porte",
         "tags": ["home"],
         "image": "door"
       },
       {
         "term": "window",
         "ar": "نافذة",
-        "de": "Fenster",
-        "fr": "fenêtre",
+        "de": "das Fenster",
+        "fr": "la fenêtre",
         "tags": ["home"],
         "image": "window"
       },
       {
         "term": "wall",
         "ar": "جدار",
-        "de": "Wand",
-        "fr": "mur",
+        "de": "die Wand",
+        "fr": "le mur",
         "tags": ["home"],
         "image": "wall"
       },
       {
         "term": "floor",
         "ar": "أرضية",
-        "de": "Boden",
-        "fr": "sol",
+        "de": "der Boden",
+        "fr": "le sol",
         "tags": ["home"]
       },
       {
         "term": "table",
         "ar": "طاولة",
-        "de": "Tisch",
-        "fr": "table",
+        "de": "der Tisch",
+        "fr": "la table",
         "tags": ["home"],
         "image": "table"
       },
       {
         "term": "chair",
         "ar": "كرسي",
-        "de": "Stuhl",
-        "fr": "chaise",
+        "de": "der Stuhl",
+        "fr": "la chaise",
         "tags": ["home"],
         "image": "chair"
       },
       {
         "term": "bed",
         "ar": "سرير",
-        "de": "Bett",
-        "fr": "lit",
+        "de": "das Bett",
+        "fr": "le lit",
         "tags": ["home"],
         "image": "bed"
       },
       {
         "term": "bath",
         "ar": "حوض الاستحمام",
-        "de": "Badewanne",
-        "fr": "baignoire",
+        "de": "die Badewanne",
+        "fr": "la baignoire",
         "tags": ["home"],
         "image": "bath"
       },
       {
         "term": "shower",
         "ar": "دُش",
-        "de": "Dusche",
-        "fr": "douche",
+        "de": "die Dusche",
+        "fr": "la douche",
         "tags": ["home"],
         "image": "shower"
       },
       {
         "term": "toilet",
         "ar": "مرحاض",
-        "de": "Toilette",
-        "fr": "toilettes",
+        "de": "die Toilette",
+        "fr": "les toilettes",
         "tags": ["home"],
         "image": "toilet"
       },
       {
         "term": "key",
         "ar": "مفتاح",
-        "de": "Schlüssel",
-        "fr": "clé",
+        "de": "der Schlüssel",
+        "fr": "la clé",
         "tags": ["home"],
         "image": "key"
       },
       {
         "term": "light",
         "ar": "ضوء",
-        "de": "Licht",
-        "fr": "lumière",
+        "de": "das Licht",
+        "fr": "la lumière",
         "tags": ["home"],
         "image": "light"
       },
       {
         "term": "box",
         "ar": "صندوق",
-        "de": "Kiste",
-        "fr": "boîte",
+        "de": "die Kiste",
+        "fr": "la boîte",
         "tags": ["home"],
         "image": "box"
       },
@@ -2788,120 +2789,120 @@
       {
         "term": "body",
         "ar": "جسم",
-        "de": "Körper",
-        "fr": "corps",
+        "de": "der Körper",
+        "fr": "le corps",
         "tags": ["body"],
         "image": "body"
       },
       {
         "term": "head",
         "ar": "رأس",
-        "de": "Kopf",
-        "fr": "tête",
+        "de": "der Kopf",
+        "fr": "la tête",
         "tags": ["body"],
         "image": "head"
       },
       {
         "term": "face",
         "ar": "وجه",
-        "de": "Gesicht",
-        "fr": "visage",
+        "de": "das Gesicht",
+        "fr": "le visage",
         "tags": ["body"],
         "image": "face"
       },
       {
         "term": "eye",
         "ar": "عين",
-        "de": "Auge",
-        "fr": "œil",
+        "de": "das Auge",
+        "fr": "l’œil (m)",
         "tags": ["body"],
         "image": "eye"
       },
       {
         "term": "ear",
         "ar": "أذن",
-        "de": "Ohr",
-        "fr": "oreille",
+        "de": "das Ohr",
+        "fr": "l’oreille (f)",
         "tags": ["body"],
         "image": "ear"
       },
       {
         "term": "nose",
         "ar": "أنف",
-        "de": "Nase",
-        "fr": "nez",
+        "de": "die Nase",
+        "fr": "le nez",
         "tags": ["body"],
         "image": "nose"
       },
       {
         "term": "mouth",
         "ar": "فم",
-        "de": "Mund",
-        "fr": "bouche",
+        "de": "der Mund",
+        "fr": "la bouche",
         "tags": ["body"],
         "image": "mouth"
       },
       {
         "term": "tooth",
         "ar": "سن",
-        "de": "Zahn",
-        "fr": "dent",
+        "de": "der Zahn",
+        "fr": "la dent",
         "tags": ["body"],
         "image": "tooth"
       },
       {
         "term": "hair",
         "ar": "شعر",
-        "de": "Haare",
-        "fr": "cheveux",
+        "de": "das Haar",
+        "fr": "les cheveux",
         "tags": ["body"],
         "image": "hair"
       },
       {
         "term": "arm",
         "ar": "ذراع",
-        "de": "Arm",
-        "fr": "bras",
+        "de": "der Arm",
+        "fr": "le bras",
         "tags": ["body"],
         "image": "arm"
       },
       {
         "term": "hand",
         "ar": "يد",
-        "de": "Hand",
-        "fr": "main",
+        "de": "die Hand",
+        "fr": "la main",
         "tags": ["body"],
         "image": "hand"
       },
       {
         "term": "leg",
         "ar": "ساق",
-        "de": "Bein",
-        "fr": "jambe",
+        "de": "das Bein",
+        "fr": "la jambe",
         "tags": ["body"],
         "image": "leg"
       },
       {
         "term": "foot",
         "ar": "قدم",
-        "de": "Fuß",
-        "fr": "pied",
+        "de": "der Fuß",
+        "fr": "le pied",
         "tags": ["body"],
         "image": "foot"
       },
       {
         "term": "back",
         "ar": "ظهر",
-        "de": "Rücken",
-        "fr": "dos",
+        "de": "der Rücken",
+        "fr": "le dos",
         "tags": ["body"],
         "image": "back"
       },
       {
         "term": "health",
         "ar": "صحة",
-        "de": "Gesundheit",
-        "fr": "santé",
+        "de": "die Gesundheit",
+        "fr": "la santé",
         "tags": ["body"],
         "image": "health"
       },
@@ -2924,24 +2925,24 @@
       {
         "term": "doctor",
         "ar": "طبيب",
-        "de": "Arzt",
-        "fr": "médecin",
+        "de": "der Arzt",
+        "fr": "le médecin",
         "tags": ["body"],
         "image": "doctor"
       },
       {
         "term": "nurse",
         "ar": "ممرض",
-        "de": "Krankenpfleger",
-        "fr": "infirmier",
+        "de": "der Krankenpfleger",
+        "fr": "l’infirmier (m)",
         "tags": ["body"],
         "image": "nurse"
       },
       {
         "term": "hospital",
         "ar": "مستشفى",
-        "de": "Krankenhaus",
-        "fr": "hôpital",
+        "de": "das Krankenhaus",
+        "fr": "l’hôpital (m)",
         "tags": ["body"],
         "image": "hospital"
       },
@@ -2976,120 +2977,123 @@
       {
         "term": "clothes",
         "ar": "ملابس",
-        "de": "Kleidung",
-        "fr": "vêtements",
+        "de": "die Kleider (Pl.)",
+        "fr": "les vêtements",
         "tags": ["clothes"],
+        "notes": "always plural in English: these clothes",
         "image": "clothes"
       },
       {
         "term": "shirt",
         "ar": "قميص",
-        "de": "Hemd",
-        "fr": "chemise",
+        "de": "das Hemd",
+        "fr": "la chemise",
         "tags": ["clothes"],
         "image": "shirt"
       },
       {
         "term": "T-shirt",
         "ar": "قميص قصير الأكمام",
-        "de": "T-Shirt",
-        "fr": "tee-shirt",
+        "de": "das T-Shirt",
+        "fr": "le tee-shirt",
         "tags": ["clothes"],
         "image": "t-shirt"
       },
       {
         "term": "trousers",
         "ar": "بنطال",
-        "de": "Hose",
-        "fr": "pantalon",
+        "de": "die Hose",
+        "fr": "le pantalon",
         "tags": ["clothes"],
+        "notes": "always plural in English: these trousers",
         "image": "trousers"
       },
       {
         "term": "jeans",
         "ar": "جينز",
-        "de": "Jeans",
-        "fr": "jean",
+        "de": "die Jeans",
+        "fr": "le jean",
         "tags": ["clothes"],
+        "notes": "always plural in English: these jeans",
         "image": "jeans"
       },
       {
         "term": "dress",
         "ar": "فستان",
-        "de": "Kleid",
-        "fr": "robe",
+        "de": "das Kleid",
+        "fr": "la robe",
         "tags": ["clothes"],
         "image": "dress"
       },
       {
         "term": "skirt",
         "ar": "تنورة",
-        "de": "Rock",
-        "fr": "jupe",
+        "de": "der Rock",
+        "fr": "la jupe",
         "tags": ["clothes"],
         "image": "skirt"
       },
       {
         "term": "sweater",
         "ar": "كنزة",
-        "de": "Pullover",
-        "fr": "pull",
+        "de": "der Pullover",
+        "fr": "le pull",
         "tags": ["clothes"],
         "image": "sweater"
       },
       {
         "term": "jacket",
         "ar": "سترة",
-        "de": "Jacke",
-        "fr": "veste",
+        "de": "die Jacke",
+        "fr": "la veste",
         "tags": ["clothes"],
         "image": "jacket"
       },
       {
         "term": "coat",
         "ar": "معطف",
-        "de": "Mantel",
-        "fr": "manteau",
+        "de": "der Mantel",
+        "fr": "le manteau",
         "tags": ["clothes"],
         "image": "coat"
       },
       {
         "term": "hat",
         "ar": "قبعة",
-        "de": "Hut",
-        "fr": "chapeau",
+        "de": "der Hut",
+        "fr": "le chapeau",
         "tags": ["clothes"],
         "image": "hat"
       },
       {
         "term": "shoe",
         "ar": "حذاء",
-        "de": "Schuh",
-        "fr": "chaussure",
+        "de": "der Schuh",
+        "fr": "la chaussure",
         "tags": ["clothes"],
         "image": "shoe"
       },
       {
         "term": "boot",
         "ar": "جزمة",
-        "de": "Stiefel",
-        "fr": "botte",
+        "de": "der Stiefel",
+        "fr": "la botte",
         "tags": ["clothes"],
         "image": "boot"
       },
       {
         "term": "umbrella",
         "ar": "مظلة",
-        "de": "Regenschirm",
-        "fr": "parapluie",
+        "de": "der Regenschirm",
+        "fr": "le parapluie",
         "tags": ["clothes"],
         "image": "umbrella"
       },
       {
         "term": "style",
         "ar": "أسلوب",
-        "de": "Stil",
-        "fr": "style",
+        "de": "der Stil",
+        "fr": "le style",
         "tags": ["clothes"],
         "image": "style"
       },
@@ -3104,8 +3108,8 @@
       {
         "term": "colour",
         "ar": "لون",
-        "de": "Farbe",
-        "fr": "couleur",
+        "de": "die Farbe",
+        "fr": "la couleur",
         "tags": ["clothes"],
         "image": "colour"
       },
@@ -3212,56 +3216,56 @@
       {
         "term": "shop",
         "ar": "متجر",
-        "de": "Geschäft",
-        "fr": "magasin",
+        "de": "das Geschäft",
+        "fr": "le magasin",
         "tags": ["shopping"],
         "image": "shop"
       },
       {
         "term": "shopping",
         "ar": "تسوق",
-        "de": "Einkaufen",
-        "fr": "courses",
+        "de": "das Einkaufen",
+        "fr": "les courses",
         "tags": ["shopping"],
         "image": "shopping"
       },
       {
         "term": "supermarket",
         "ar": "سوبرماركت",
-        "de": "Supermarkt",
-        "fr": "supermarché",
+        "de": "der Supermarkt",
+        "fr": "le supermarché",
         "tags": ["shopping"],
         "image": "supermarket"
       },
       {
         "term": "market",
         "ar": "سوق",
-        "de": "Markt",
-        "fr": "marché",
+        "de": "der Markt",
+        "fr": "le marché",
         "tags": ["shopping"],
         "image": "market"
       },
       {
         "term": "customer",
         "ar": "زبون",
-        "de": "Kunde",
-        "fr": "client",
+        "de": "der Kunde",
+        "fr": "le client",
         "tags": ["shopping"],
         "image": "customer"
       },
       {
         "term": "product",
         "ar": "منتج",
-        "de": "Produkt",
-        "fr": "produit",
+        "de": "das Produkt",
+        "fr": "le produit",
         "tags": ["shopping"],
         "image": "product"
       },
       {
         "term": "price",
         "ar": "سعر",
-        "de": "Preis",
-        "fr": "prix",
+        "de": "der Preis",
+        "fr": "le prix",
         "tags": ["shopping"],
         "image": "price"
       },
@@ -3276,64 +3280,64 @@
       {
         "term": "bill",
         "ar": "فاتورة",
-        "de": "Rechnung",
-        "fr": "addition",
+        "de": "die Rechnung",
+        "fr": "l’addition (f)",
         "tags": ["shopping"],
         "image": "bill"
       },
       {
         "term": "card",
         "ar": "بطاقة",
-        "de": "Karte",
-        "fr": "carte",
+        "de": "die Karte",
+        "fr": "la carte",
         "tags": ["shopping"],
         "image": "card"
       },
       {
         "term": "bag",
         "ar": "حقيبة",
-        "de": "Tasche",
-        "fr": "sac",
+        "de": "die Tasche",
+        "fr": "le sac",
         "tags": ["shopping"],
         "image": "bag"
       },
       {
         "term": "money",
         "ar": "مال",
-        "de": "Geld",
-        "fr": "argent",
+        "de": "das Geld",
+        "fr": "l’argent (m)",
         "tags": ["shopping"],
         "image": "money"
       },
       {
         "term": "cent",
         "ar": "سنت",
-        "de": "Cent",
-        "fr": "centime",
+        "de": "der Cent",
+        "fr": "le centime",
         "tags": ["shopping"],
         "image": "cent"
       },
       {
         "term": "euro",
         "ar": "يورو",
-        "de": "Euro",
-        "fr": "euro",
+        "de": "der Euro",
+        "fr": "l’euro (m)",
         "tags": ["shopping"],
         "image": "euro"
       },
       {
         "term": "dollar",
         "ar": "دولار",
-        "de": "Dollar",
-        "fr": "dollar",
+        "de": "der Dollar",
+        "fr": "le dollar",
         "tags": ["shopping"],
         "image": "dollar"
       },
       {
         "term": "pound",
         "ar": "جنيه",
-        "de": "Pfund",
-        "fr": "livre",
+        "de": "das Pfund",
+        "fr": "la livre",
         "tags": ["shopping"],
         "image": "pound"
       },
@@ -3424,484 +3428,484 @@
       {
         "term": "school",
         "ar": "مدرسة",
-        "de": "Schule",
-        "fr": "école",
+        "de": "die Schule",
+        "fr": "l’école (f)",
         "tags": ["school"],
         "image": "school"
       },
       {
         "term": "class",
         "ar": "صف",
-        "de": "Klasse",
-        "fr": "classe",
+        "de": "die Klasse",
+        "fr": "la classe",
         "tags": ["school"],
         "image": "class"
       },
       {
         "term": "classroom",
         "ar": "قاعة الدرس",
-        "de": "Klassenzimmer",
-        "fr": "salle de classe",
+        "de": "das Klassenzimmer",
+        "fr": "la salle de classe",
         "tags": ["school"],
         "image": "classroom"
       },
       {
         "term": "teacher",
         "ar": "معلم",
-        "de": "Lehrer",
-        "fr": "professeur",
+        "de": "der Lehrer",
+        "fr": "le professeur",
         "tags": ["school"],
         "image": "teacher"
       },
       {
         "term": "student",
         "ar": "طالب",
-        "de": "Schüler",
-        "fr": "élève",
+        "de": "der Schüler",
+        "fr": "l’élève (m)",
         "tags": ["school"],
         "image": "student"
       },
       {
         "term": "lesson",
         "ar": "درس",
-        "de": "Unterrichtsstunde",
-        "fr": "leçon",
+        "de": "die Unterrichtsstunde",
+        "fr": "la leçon",
         "tags": ["school"],
         "image": "lesson"
       },
       {
         "term": "course",
         "ar": "دورة",
-        "de": "Kurs",
-        "fr": "cours",
+        "de": "der Kurs",
+        "fr": "le cours",
         "tags": ["school"],
         "image": "course"
       },
       {
         "term": "college",
         "ar": "كلية",
-        "de": "Hochschule",
-        "fr": "établissement d’enseignement supérieur",
+        "de": "die Hochschule",
+        "fr": "l’établissement d’enseignement supérieur (m)",
         "tags": ["school"],
         "image": "college"
       },
       {
         "term": "university",
         "ar": "جامعة",
-        "de": "Universität",
-        "fr": "université",
+        "de": "die Universität",
+        "fr": "l’université (f)",
         "tags": ["school"],
         "image": "university"
       },
       {
         "term": "homework",
         "ar": "واجب منزلي",
-        "de": "Hausaufgaben",
-        "fr": "devoirs",
+        "de": "die Hausaufgaben (Pl.)",
+        "fr": "les devoirs",
         "tags": ["school"],
         "image": "homework"
       },
       {
         "term": "exam",
         "ar": "امتحان",
-        "de": "Prüfung",
-        "fr": "examen",
+        "de": "die Prüfung",
+        "fr": "l’examen (m)",
         "tags": ["school"],
         "image": "exam"
       },
       {
         "term": "test",
         "ar": "اختبار",
-        "de": "Test",
-        "fr": "test",
+        "de": "der Test",
+        "fr": "le test",
         "tags": ["school"],
         "image": "test"
       },
       {
         "term": "exercise",
         "ar": "تمرين",
-        "de": "Übung",
-        "fr": "exercice",
+        "de": "die Übung",
+        "fr": "l’exercice (m)",
         "tags": ["school"],
         "image": "exercise"
       },
       {
         "term": "practice",
         "ar": "ممارسة",
-        "de": "Übung",
-        "fr": "entraînement",
+        "de": "die Übung",
+        "fr": "l’entraînement (m)",
         "tags": ["school"]
       },
       {
         "term": "book",
         "ar": "كتاب",
-        "de": "Buch",
-        "fr": "livre",
+        "de": "das Buch",
+        "fr": "le livre",
         "tags": ["school"],
         "image": "book"
       },
       {
         "term": "dictionary",
         "ar": "قاموس",
-        "de": "Wörterbuch",
-        "fr": "dictionnaire",
+        "de": "das Wörterbuch",
+        "fr": "le dictionnaire",
         "tags": ["school"],
         "image": "dictionary"
       },
       {
         "term": "pen",
         "ar": "قلم",
-        "de": "Kugelschreiber",
-        "fr": "stylo",
+        "de": "der Kugelschreiber",
+        "fr": "le stylo",
         "tags": ["school"],
         "image": "pen"
       },
       {
         "term": "pencil",
         "ar": "قلم رصاص",
-        "de": "Bleistift",
-        "fr": "crayon",
+        "de": "der Bleistift",
+        "fr": "le crayon",
         "tags": ["school"],
         "image": "pencil"
       },
       {
         "term": "paper",
         "ar": "ورق",
-        "de": "Papier",
-        "fr": "papier",
+        "de": "das Papier",
+        "fr": "le papier",
         "tags": ["school"],
         "image": "paper"
       },
       {
         "term": "desk",
         "ar": "مكتب",
-        "de": "Schreibtisch",
-        "fr": "bureau",
+        "de": "der Schreibtisch",
+        "fr": "le bureau",
         "tags": ["school"],
         "image": "desk"
       },
       {
         "term": "page",
         "ar": "صفحة",
-        "de": "Seite",
-        "fr": "page",
+        "de": "die Seite",
+        "fr": "la page",
         "tags": ["school"],
         "image": "page"
       },
       {
         "term": "note",
         "ar": "ملاحظة",
-        "de": "Notiz",
-        "fr": "note",
+        "de": "die Notiz",
+        "fr": "la note",
         "tags": ["school"],
         "image": "note"
       },
       {
         "term": "list",
         "ar": "قائمة",
-        "de": "Liste",
-        "fr": "liste",
+        "de": "die Liste",
+        "fr": "la liste",
         "tags": ["school"],
         "image": "list"
       },
       {
         "term": "word",
         "ar": "كلمة",
-        "de": "Wort",
-        "fr": "mot",
+        "de": "das Wort",
+        "fr": "le mot",
         "tags": ["school"],
         "image": "word"
       },
       {
         "term": "sentence",
         "ar": "جملة",
-        "de": "Satz",
-        "fr": "phrase",
+        "de": "der Satz",
+        "fr": "la phrase",
         "tags": ["school"]
       },
       {
         "term": "phrase",
         "ar": "عبارة",
-        "de": "Ausdruck",
-        "fr": "expression",
+        "de": "der Ausdruck",
+        "fr": "l’expression (f)",
         "tags": ["school"]
       },
       {
         "term": "paragraph",
         "ar": "فقرة",
-        "de": "Absatz",
-        "fr": "paragraphe",
+        "de": "der Absatz",
+        "fr": "le paragraphe",
         "tags": ["school"]
       },
       {
         "term": "text",
         "ar": "نص",
-        "de": "Text",
-        "fr": "texte",
+        "de": "der Text",
+        "fr": "le texte",
         "tags": ["school"]
       },
       {
         "term": "letter",
         "ar": "رسالة",
-        "de": "Brief",
-        "fr": "lettre",
+        "de": "der Brief",
+        "fr": "la lettre",
         "tags": ["school"],
         "image": "letter"
       },
       {
         "term": "title",
         "ar": "عنوان",
-        "de": "Titel",
-        "fr": "titre",
+        "de": "der Titel",
+        "fr": "le titre",
         "tags": ["school"]
       },
       {
         "term": "topic",
         "ar": "موضوع",
-        "de": "Thema",
-        "fr": "sujet",
+        "de": "das Thema",
+        "fr": "le sujet",
         "tags": ["school"]
       },
       {
         "term": "subject",
         "ar": "مادة دراسية",
-        "de": "Fach",
-        "fr": "matière",
+        "de": "das Fach",
+        "fr": "la matière",
         "tags": ["school"]
       },
       {
         "term": "language",
         "ar": "لغة",
-        "de": "Sprache",
-        "fr": "langue",
+        "de": "die Sprache",
+        "fr": "la langue",
         "tags": ["school"],
         "image": "language"
       },
       {
         "term": "spelling",
         "ar": "تهجئة",
-        "de": "Rechtschreibung",
-        "fr": "orthographe",
+        "de": "die Rechtschreibung",
+        "fr": "l’orthographe (f)",
         "tags": ["school"]
       },
       {
         "term": "reading",
         "ar": "قراءة",
-        "de": "Lesen",
-        "fr": "lecture",
+        "de": "das Lesen",
+        "fr": "la lecture",
         "tags": ["school"],
         "image": "reading"
       },
       {
         "term": "writing",
         "ar": "كتابة",
-        "de": "Schreiben",
-        "fr": "écriture",
+        "de": "das Schreiben",
+        "fr": "l’écriture (f)",
         "tags": ["school"],
         "image": "writing"
       },
       {
         "term": "reader",
         "ar": "قارئ",
-        "de": "Leser",
-        "fr": "lecteur",
+        "de": "der Leser",
+        "fr": "le lecteur",
         "tags": ["school"],
         "image": "reader"
       },
       {
         "term": "question",
         "ar": "سؤال",
-        "de": "Frage",
-        "fr": "question",
+        "de": "die Frage",
+        "fr": "la question",
         "tags": ["school"],
         "image": "question"
       },
       {
         "term": "answer",
         "ar": "جواب",
-        "de": "Antwort",
-        "fr": "réponse",
+        "de": "die Antwort",
+        "fr": "la réponse",
         "tags": ["school"],
         "image": "answer"
       },
       {
         "term": "example",
         "ar": "مثال",
-        "de": "Beispiel",
-        "fr": "exemple",
+        "de": "das Beispiel",
+        "fr": "l’exemple (m)",
         "tags": ["school"]
       },
       {
         "term": "mistake",
         "ar": "خطأ",
-        "de": "Fehler",
-        "fr": "erreur",
+        "de": "der Fehler",
+        "fr": "l’erreur (f)",
         "tags": ["school"],
         "image": "mistake"
       },
       {
         "term": "meaning",
         "ar": "معنى",
-        "de": "Bedeutung",
-        "fr": "sens",
+        "de": "die Bedeutung",
+        "fr": "le sens",
         "tags": ["school"],
         "image": "meaning"
       },
       {
         "term": "idea",
         "ar": "فكرة",
-        "de": "Idee",
-        "fr": "idée",
+        "de": "die Idee",
+        "fr": "l’idée (f)",
         "tags": ["school"],
         "image": "idea"
       },
       {
         "term": "fact",
         "ar": "حقيقة",
-        "de": "Tatsache",
-        "fr": "fait",
+        "de": "die Tatsache",
+        "fr": "le fait",
         "tags": ["school"]
       },
       {
         "term": "opinion",
         "ar": "رأي",
-        "de": "Meinung",
-        "fr": "opinion",
+        "de": "die Meinung",
+        "fr": "l’opinion (f)",
         "tags": ["school"],
         "image": "opinion"
       },
       {
         "term": "reason",
         "ar": "سبب",
-        "de": "Grund",
-        "fr": "raison",
+        "de": "der Grund",
+        "fr": "la raison",
         "tags": ["school"]
       },
       {
         "term": "result",
         "ar": "نتيجة",
-        "de": "Ergebnis",
-        "fr": "résultat",
+        "de": "das Ergebnis",
+        "fr": "le résultat",
         "tags": ["school"]
       },
       {
         "term": "point",
         "ar": "نقطة",
-        "de": "Punkt",
-        "fr": "point",
+        "de": "der Punkt",
+        "fr": "le point",
         "tags": ["school"]
       },
       {
         "term": "rule",
         "ar": "قاعدة",
-        "de": "Regel",
-        "fr": "règle",
+        "de": "die Regel",
+        "fr": "la règle",
         "tags": ["school"]
       },
       {
         "term": "chart",
         "ar": "رسم بياني",
-        "de": "Diagramm",
-        "fr": "graphique",
+        "de": "das Diagramm",
+        "fr": "le graphique",
         "tags": ["school"],
         "image": "chart"
       },
       {
         "term": "line",
         "ar": "سطر",
-        "de": "Linie",
-        "fr": "ligne",
+        "de": "die Linie",
+        "fr": "la ligne",
         "tags": ["school"]
       },
       {
         "term": "section",
         "ar": "قسم",
-        "de": "Abschnitt",
-        "fr": "section",
+        "de": "der Abschnitt",
+        "fr": "la section",
         "tags": ["school"]
       },
       {
         "term": "statement",
         "ar": "عبارة",
-        "de": "Aussage",
-        "fr": "déclaration",
+        "de": "die Aussage",
+        "fr": "la déclaration",
         "tags": ["school"]
       },
       {
         "term": "description",
         "ar": "وصف",
-        "de": "Beschreibung",
-        "fr": "description",
+        "de": "die Beschreibung",
+        "fr": "la description",
         "tags": ["school"]
       },
       {
         "term": "dialogue",
         "ar": "حوار",
-        "de": "Dialog",
-        "fr": "dialogue",
+        "de": "der Dialog",
+        "fr": "le dialogue",
         "tags": ["school"],
         "image": "dialogue"
       },
       {
         "term": "detail",
         "ar": "تفصيل",
-        "de": "Detail",
-        "fr": "détail",
+        "de": "das Detail",
+        "fr": "le détail",
         "tags": ["school"],
         "image": "detail"
       },
       {
         "term": "difference",
         "ar": "فرق",
-        "de": "Unterschied",
-        "fr": "différence",
+        "de": "der Unterschied",
+        "fr": "la différence",
         "tags": ["school"]
       },
       {
         "term": "conversation",
         "ar": "محادثة",
-        "de": "Gespräch",
-        "fr": "conversation",
+        "de": "das Gespräch",
+        "fr": "la conversation",
         "tags": ["school"],
         "image": "conversation"
       },
       {
         "term": "advice",
         "ar": "نصيحة",
-        "de": "Rat",
-        "fr": "conseil",
+        "de": "der Rat",
+        "fr": "le conseil",
         "tags": ["school"],
         "image": "advice"
       },
       {
         "term": "article",
         "ar": "مقال",
-        "de": "Artikel",
-        "fr": "article",
+        "de": "der Artikel",
+        "fr": "l’article (m)",
         "tags": ["school"],
         "image": "article"
       },
       {
         "term": "science",
         "ar": "علم",
-        "de": "Wissenschaft",
-        "fr": "science",
+        "de": "die Wissenschaft",
+        "fr": "la science",
         "tags": ["school"],
         "image": "science"
       },
       {
         "term": "history",
         "ar": "تاريخ",
-        "de": "Geschichte",
-        "fr": "histoire",
+        "de": "die Geschichte",
+        "fr": "l’histoire (f)",
         "tags": ["school"],
         "image": "history"
       },
       {
         "term": "geography",
         "ar": "جغرافيا",
-        "de": "Erdkunde",
-        "fr": "géographie",
+        "de": "die Erdkunde",
+        "fr": "la géographie",
         "tags": ["school"],
         "image": "geography"
       },
@@ -4042,23 +4046,23 @@
       {
         "term": "form",
         "ar": "استمارة",
-        "de": "Formular",
-        "fr": "formulaire",
+        "de": "das Formular",
+        "fr": "le formulaire",
         "tags": ["school"]
       },
       {
         "term": "problem",
         "ar": "مشكلة",
-        "de": "Problem",
-        "fr": "problème",
+        "de": "das Problem",
+        "fr": "le problème",
         "tags": ["school"],
         "image": "problem"
       },
       {
         "term": "situation",
         "ar": "موقف",
-        "de": "Situation",
-        "fr": "situation",
+        "de": "die Situation",
+        "fr": "la situation",
         "tags": ["school"]
       }
     ]
@@ -4084,160 +4088,160 @@
       {
         "term": "job",
         "ar": "وظيفة",
-        "de": "Job",
-        "fr": "emploi",
+        "de": "der Job",
+        "fr": "l’emploi (m)",
         "tags": ["work"],
         "image": "job"
       },
       {
         "term": "worker",
         "ar": "عامل",
-        "de": "Arbeiter",
-        "fr": "travailleur",
+        "de": "der Arbeiter",
+        "fr": "le travailleur",
         "tags": ["work"],
         "image": "worker"
       },
       {
         "term": "office",
         "ar": "مكتب",
-        "de": "Büro",
-        "fr": "bureau",
+        "de": "das Büro",
+        "fr": "le bureau",
         "tags": ["work"],
         "image": "office"
       },
       {
         "term": "company",
         "ar": "شركة",
-        "de": "Firma",
-        "fr": "entreprise",
+        "de": "die Firma",
+        "fr": "l’entreprise (f)",
         "tags": ["work"],
         "image": "company"
       },
       {
         "term": "business",
         "ar": "أعمال",
-        "de": "Geschäft",
-        "fr": "affaires",
+        "de": "das Geschäft",
+        "fr": "les affaires",
         "tags": ["work"],
         "image": "business"
       },
       {
         "term": "career",
         "ar": "مسيرة مهنية",
-        "de": "Karriere",
-        "fr": "carrière",
+        "de": "die Karriere",
+        "fr": "la carrière",
         "tags": ["work"],
         "image": "career"
       },
       {
         "term": "meeting",
         "ar": "اجتماع",
-        "de": "Besprechung",
-        "fr": "réunion",
+        "de": "die Besprechung",
+        "fr": "la réunion",
         "tags": ["work"],
         "image": "meeting"
       },
       {
         "term": "interview",
         "ar": "مقابلة",
-        "de": "Vorstellungsgespräch",
-        "fr": "entretien",
+        "de": "das Vorstellungsgespräch",
+        "fr": "l’entretien (m)",
         "tags": ["work"],
         "image": "interview"
       },
       {
         "term": "project",
         "ar": "مشروع",
-        "de": "Projekt",
-        "fr": "projet",
+        "de": "das Projekt",
+        "fr": "le projet",
         "tags": ["work"],
         "image": "project"
       },
       {
         "term": "plan",
         "ar": "خطة",
-        "de": "Plan",
-        "fr": "plan",
+        "de": "der Plan",
+        "fr": "le plan",
         "tags": ["work"],
         "image": "plan"
       },
       {
         "term": "report",
         "ar": "تقرير",
-        "de": "Bericht",
-        "fr": "rapport",
+        "de": "der Bericht",
+        "fr": "le rapport",
         "tags": ["work"],
         "image": "report"
       },
       {
         "term": "skill",
         "ar": "مهارة",
-        "de": "Fähigkeit",
-        "fr": "compétence",
+        "de": "die Fähigkeit",
+        "fr": "la compétence",
         "tags": ["work"],
         "image": "skill"
       },
       {
         "term": "success",
         "ar": "نجاح",
-        "de": "Erfolg",
-        "fr": "succès",
+        "de": "der Erfolg",
+        "fr": "le succès",
         "tags": ["work"],
         "image": "success"
       },
       {
         "term": "artist",
         "ar": "فنان",
-        "de": "Künstler",
-        "fr": "artiste",
+        "de": "der Künstler",
+        "fr": "l’artiste (m)",
         "tags": ["work"],
         "image": "artist"
       },
       {
         "term": "writer",
         "ar": "كاتب",
-        "de": "Schriftsteller",
-        "fr": "écrivain",
+        "de": "der Schriftsteller",
+        "fr": "l’écrivain (m)",
         "tags": ["work"],
         "image": "writer"
       },
       {
         "term": "scientist",
         "ar": "عالِم",
-        "de": "Wissenschaftler",
-        "fr": "scientifique",
+        "de": "der Wissenschaftler",
+        "fr": "le scientifique",
         "tags": ["work"],
         "image": "scientist"
       },
       {
         "term": "farmer",
         "ar": "مزارع",
-        "de": "Bauer",
-        "fr": "agriculteur",
+        "de": "der Bauer",
+        "fr": "l’agriculteur (m)",
         "tags": ["work"],
         "image": "farmer"
       },
       {
         "term": "waiter",
         "ar": "نادل",
-        "de": "Kellner",
-        "fr": "serveur",
+        "de": "der Kellner",
+        "fr": "le serveur",
         "tags": ["work"],
         "image": "waiter"
       },
       {
         "term": "model",
         "ar": "عارض أزياء",
-        "de": "Model",
-        "fr": "mannequin",
+        "de": "das Model",
+        "fr": "le mannequin",
         "tags": ["work"],
         "image": "model"
       },
       {
         "term": "design",
         "ar": "تصميم",
-        "de": "Design",
-        "fr": "design",
+        "de": "das Design",
+        "fr": "le design",
         "tags": ["work"],
         "image": "design"
       },
@@ -4264,48 +4268,48 @@
       {
         "term": "hobby",
         "ar": "هواية",
-        "de": "Hobby",
-        "fr": "passe-temps",
+        "de": "das Hobby",
+        "fr": "le passe-temps",
         "tags": ["freetime"],
         "image": "hobby"
       },
       {
         "term": "fun",
         "ar": "متعة",
-        "de": "Spaß",
-        "fr": "amusement",
+        "de": "der Spaß",
+        "fr": "l’amusement (m)",
         "tags": ["freetime"],
         "image": "fun"
       },
       {
         "term": "party",
         "ar": "حفلة",
-        "de": "Party",
-        "fr": "fête",
+        "de": "die Party",
+        "fr": "la fête",
         "tags": ["freetime"],
         "image": "party"
       },
       {
         "term": "festival",
         "ar": "مهرجان",
-        "de": "Festival",
-        "fr": "festival",
+        "de": "das Festival",
+        "fr": "le festival",
         "tags": ["freetime"],
         "image": "festival"
       },
       {
         "term": "event",
         "ar": "حدث",
-        "de": "Veranstaltung",
-        "fr": "événement",
+        "de": "die Veranstaltung",
+        "fr": "l’événement (m)",
         "tags": ["freetime"],
         "image": "event"
       },
       {
         "term": "game",
         "ar": "لعبة",
-        "de": "Spiel",
-        "fr": "jeu",
+        "de": "das Spiel",
+        "fr": "le jeu",
         "tags": ["freetime"],
         "image": "game"
       },
@@ -4320,24 +4324,24 @@
       {
         "term": "player",
         "ar": "لاعب",
-        "de": "Spieler",
-        "fr": "joueur",
+        "de": "der Spieler",
+        "fr": "le joueur",
         "tags": ["freetime"],
         "image": "player"
       },
       {
         "term": "team",
         "ar": "فريق",
-        "de": "Mannschaft",
-        "fr": "équipe",
+        "de": "die Mannschaft",
+        "fr": "l’équipe (f)",
         "tags": ["freetime"],
         "image": "team"
       },
       {
         "term": "match",
         "ar": "مباراة",
-        "de": "Spiel",
-        "fr": "match",
+        "de": "das Spiel",
+        "fr": "le match",
         "tags": ["freetime"],
         "image": "match"
       },
@@ -4352,32 +4356,32 @@
       {
         "term": "sport",
         "ar": "رياضة",
-        "de": "Sport",
-        "fr": "sport",
+        "de": "der Sport",
+        "fr": "le sport",
         "tags": ["freetime"],
         "image": "sport"
       },
       {
         "term": "football",
         "ar": "كرة القدم",
-        "de": "Fußball",
-        "fr": "football",
+        "de": "der Fußball",
+        "fr": "le football",
         "tags": ["freetime"],
         "image": "football"
       },
       {
         "term": "tennis",
         "ar": "تنس",
-        "de": "Tennis",
-        "fr": "tennis",
+        "de": "das Tennis",
+        "fr": "le tennis",
         "tags": ["freetime"],
         "image": "tennis"
       },
       {
         "term": "swimming",
         "ar": "سباحة",
-        "de": "Schwimmen",
-        "fr": "natation",
+        "de": "das Schwimmen",
+        "fr": "la natation",
         "tags": ["freetime"],
         "image": "swimming"
       },
@@ -4392,40 +4396,40 @@
       {
         "term": "ball",
         "ar": "كرة",
-        "de": "Ball",
-        "fr": "ballon",
+        "de": "der Ball",
+        "fr": "le ballon",
         "tags": ["freetime"],
         "image": "ball"
       },
       {
         "term": "gym",
         "ar": "نادٍ رياضي",
-        "de": "Fitnessstudio",
-        "fr": "salle de sport",
+        "de": "das Fitnessstudio",
+        "fr": "la salle de sport",
         "tags": ["freetime"],
         "image": "gym"
       },
       {
         "term": "pool",
         "ar": "مسبح",
-        "de": "Schwimmbad",
-        "fr": "piscine",
+        "de": "das Schwimmbad",
+        "fr": "la piscine",
         "tags": ["freetime"],
         "image": "pool"
       },
       {
         "term": "music",
         "ar": "موسيقى",
-        "de": "Musik",
-        "fr": "musique",
+        "de": "die Musik",
+        "fr": "la musique",
         "tags": ["freetime"],
         "image": "music"
       },
       {
         "term": "song",
         "ar": "أغنية",
-        "de": "Lied",
-        "fr": "chanson",
+        "de": "das Lied",
+        "fr": "la chanson",
         "tags": ["freetime"],
         "image": "song"
       },
@@ -4440,40 +4444,40 @@
       {
         "term": "singer",
         "ar": "مغنٍّ",
-        "de": "Sänger",
-        "fr": "chanteur",
+        "de": "der Sänger",
+        "fr": "le chanteur",
         "tags": ["freetime"],
         "image": "singer"
       },
       {
         "term": "band",
         "ar": "فرقة موسيقية",
-        "de": "Band",
-        "fr": "groupe",
+        "de": "die Band",
+        "fr": "le groupe",
         "tags": ["freetime"],
         "image": "band"
       },
       {
         "term": "concert",
         "ar": "حفلة موسيقية",
-        "de": "Konzert",
-        "fr": "concert",
+        "de": "das Konzert",
+        "fr": "le concert",
         "tags": ["freetime"],
         "image": "concert"
       },
       {
         "term": "guitar",
         "ar": "غيتار",
-        "de": "Gitarre",
-        "fr": "guitare",
+        "de": "die Gitarre",
+        "fr": "la guitare",
         "tags": ["freetime"],
         "image": "guitar"
       },
       {
         "term": "piano",
         "ar": "بيانو",
-        "de": "Klavier",
-        "fr": "piano",
+        "de": "das Klavier",
+        "fr": "le piano",
         "tags": ["freetime"],
         "image": "piano"
       },
@@ -4488,87 +4492,87 @@
       {
         "term": "dancer",
         "ar": "راقص",
-        "de": "Tänzer",
-        "fr": "danseur",
+        "de": "der Tänzer",
+        "fr": "le danseur",
         "tags": ["freetime"],
         "image": "dancer"
       },
       {
         "term": "dancing",
         "ar": "رقص",
-        "de": "Tanzen",
-        "fr": "danse",
+        "de": "das Tanzen",
+        "fr": "la danse",
         "tags": ["freetime"],
         "image": "dancing"
       },
       {
         "term": "film",
         "ar": "فيلم",
-        "de": "Film",
-        "fr": "film",
+        "de": "der Film",
+        "fr": "le film",
         "tags": ["freetime"],
         "image": "film"
       },
       {
         "term": "movie",
         "ar": "فيلم",
-        "de": "Film",
-        "fr": "film",
+        "de": "der Film",
+        "fr": "le film",
         "tags": ["freetime"],
         "image": "movie"
       },
       {
         "term": "actor",
         "ar": "ممثل",
-        "de": "Schauspieler",
-        "fr": "acteur",
+        "de": "der Schauspieler",
+        "fr": "l’acteur (m)",
         "tags": ["freetime"],
         "image": "actor"
       },
       {
         "term": "actress",
         "ar": "ممثلة",
-        "de": "Schauspielerin",
-        "fr": "actrice",
+        "de": "die Schauspielerin",
+        "fr": "l’actrice (f)",
         "tags": ["freetime"],
         "image": "actress"
       },
       {
         "term": "action",
         "ar": "حركة",
-        "de": "Handlung",
-        "fr": "action",
+        "de": "die Handlung",
+        "fr": "l’action (f)",
         "tags": ["freetime"]
       },
       {
         "term": "activity",
         "ar": "نشاط",
-        "de": "Aktivität",
-        "fr": "activité",
+        "de": "die Aktivität",
+        "fr": "l’activité (f)",
         "tags": ["freetime"],
         "image": "activity"
       },
       {
         "term": "story",
         "ar": "قصة",
-        "de": "Geschichte",
-        "fr": "histoire",
+        "de": "die Geschichte",
+        "fr": "l’histoire (f)",
         "tags": ["freetime"],
         "image": "story"
       },
       {
         "term": "art",
         "ar": "فن",
-        "de": "Kunst",
-        "fr": "art",
+        "de": "die Kunst",
+        "fr": "l’art (m)",
         "tags": ["freetime"],
         "image": "art"
       },
       {
         "term": "painting",
         "ar": "لوحة",
-        "de": "Gemälde",
-        "fr": "tableau",
+        "de": "das Gemälde",
+        "fr": "le tableau",
         "tags": ["freetime"],
         "image": "painting"
       },
@@ -4591,24 +4595,24 @@
       {
         "term": "picture",
         "ar": "صورة",
-        "de": "Bild",
-        "fr": "image",
+        "de": "das Bild",
+        "fr": "l’image (f)",
         "tags": ["freetime"],
         "image": "picture"
       },
       {
         "term": "culture",
         "ar": "ثقافة",
-        "de": "Kultur",
-        "fr": "culture",
+        "de": "die Kultur",
+        "fr": "la culture",
         "tags": ["freetime"],
         "image": "culture"
       },
       {
         "term": "interest",
         "ar": "اهتمام",
-        "de": "Interesse",
-        "fr": "intérêt",
+        "de": "das Interesse",
+        "fr": "l’intérêt (m)",
         "tags": ["freetime"]
       },
       {
@@ -4630,16 +4634,16 @@
       {
         "term": "sound",
         "ar": "صوت",
-        "de": "Klang",
-        "fr": "son",
+        "de": "der Klang",
+        "fr": "le son",
         "tags": ["freetime"],
         "image": "sound"
       },
       {
         "term": "club",
         "ar": "نادٍ",
-        "de": "Verein",
-        "fr": "club",
+        "de": "der Verein",
+        "fr": "le club",
         "tags": ["freetime"],
         "image": "club"
       }
@@ -4658,128 +4662,128 @@
       {
         "term": "animal",
         "ar": "حيوان",
-        "de": "Tier",
-        "fr": "animal",
+        "de": "das Tier",
+        "fr": "l’animal (m)",
         "tags": ["nature"],
         "image": "animal"
       },
       {
         "term": "dog",
         "ar": "كلب",
-        "de": "Hund",
-        "fr": "chien",
+        "de": "der Hund",
+        "fr": "le chien",
         "tags": ["nature"],
         "image": "dog"
       },
       {
         "term": "cat",
         "ar": "قطة",
-        "de": "Katze",
-        "fr": "chat",
+        "de": "die Katze",
+        "fr": "le chat",
         "tags": ["nature"],
         "image": "cat"
       },
       {
         "term": "bird",
         "ar": "طائر",
-        "de": "Vogel",
-        "fr": "oiseau",
+        "de": "der Vogel",
+        "fr": "l’oiseau (m)",
         "tags": ["nature"],
         "image": "bird"
       },
       {
         "term": "horse",
         "ar": "حصان",
-        "de": "Pferd",
-        "fr": "cheval",
+        "de": "das Pferd",
+        "fr": "le cheval",
         "tags": ["nature"],
         "image": "horse"
       },
       {
         "term": "cow",
         "ar": "بقرة",
-        "de": "Kuh",
-        "fr": "vache",
+        "de": "die Kuh",
+        "fr": "la vache",
         "tags": ["nature"],
         "image": "cow"
       },
       {
         "term": "pig",
         "ar": "خنزير",
-        "de": "Schwein",
-        "fr": "cochon",
+        "de": "das Schwein",
+        "fr": "le cochon",
         "tags": ["nature"],
         "image": "pig"
       },
       {
         "term": "sheep",
         "ar": "خروف",
-        "de": "Schaf",
-        "fr": "mouton",
+        "de": "das Schaf",
+        "fr": "le mouton",
         "tags": ["nature"],
         "image": "sheep"
       },
       {
         "term": "lion",
         "ar": "أسد",
-        "de": "Löwe",
-        "fr": "lion",
+        "de": "der Löwe",
+        "fr": "le lion",
         "tags": ["nature"],
         "image": "lion"
       },
       {
         "term": "elephant",
         "ar": "فيل",
-        "de": "Elefant",
-        "fr": "éléphant",
+        "de": "der Elefant",
+        "fr": "l’éléphant (m)",
         "tags": ["nature"],
         "image": "elephant"
       },
       {
         "term": "snake",
         "ar": "ثعبان",
-        "de": "Schlange",
-        "fr": "serpent",
+        "de": "die Schlange",
+        "fr": "le serpent",
         "tags": ["nature"],
         "image": "snake"
       },
       {
         "term": "mouse",
         "ar": "فأر",
-        "de": "Maus",
-        "fr": "souris",
+        "de": "die Maus",
+        "fr": "la souris",
         "tags": ["nature"],
         "image": "mouse"
       },
       {
         "term": "farm",
         "ar": "مزرعة",
-        "de": "Bauernhof",
-        "fr": "ferme",
+        "de": "der Bauernhof",
+        "fr": "la ferme",
         "tags": ["nature"],
         "image": "farm"
       },
       {
         "term": "tree",
         "ar": "شجرة",
-        "de": "Baum",
-        "fr": "arbre",
+        "de": "der Baum",
+        "fr": "l’arbre (m)",
         "tags": ["nature"],
         "image": "tree"
       },
       {
         "term": "flower",
         "ar": "زهرة",
-        "de": "Blume",
-        "fr": "fleur",
+        "de": "die Blume",
+        "fr": "la fleur",
         "tags": ["nature"],
         "image": "flower"
       },
       {
         "term": "plant",
         "ar": "نبات",
-        "de": "Pflanze",
-        "fr": "plante",
+        "de": "die Pflanze",
+        "fr": "la plante",
         "tags": ["nature"],
         "image": "plant"
       },
@@ -4794,120 +4798,120 @@
       {
         "term": "sea",
         "ar": "بحر",
-        "de": "Meer",
-        "fr": "mer",
+        "de": "das Meer",
+        "fr": "la mer",
         "tags": ["nature"],
         "image": "sea"
       },
       {
         "term": "beach",
         "ar": "شاطئ",
-        "de": "Strand",
-        "fr": "plage",
+        "de": "der Strand",
+        "fr": "la plage",
         "tags": ["nature"],
         "image": "beach"
       },
       {
         "term": "river",
         "ar": "نهر",
-        "de": "Fluss",
-        "fr": "rivière",
+        "de": "der Fluss",
+        "fr": "la rivière",
         "tags": ["nature"],
         "image": "river"
       },
       {
         "term": "mountain",
         "ar": "جبل",
-        "de": "Berg",
-        "fr": "montagne",
+        "de": "der Berg",
+        "fr": "la montagne",
         "tags": ["nature"],
         "image": "mountain"
       },
       {
         "term": "island",
         "ar": "جزيرة",
-        "de": "Insel",
-        "fr": "île",
+        "de": "die Insel",
+        "fr": "l’île (f)",
         "tags": ["nature"],
         "image": "island"
       },
       {
         "term": "land",
         "ar": "أرض",
-        "de": "Land",
-        "fr": "terre",
+        "de": "das Land",
+        "fr": "la terre",
         "tags": ["nature"],
         "image": "land"
       },
       {
         "term": "fire",
         "ar": "نار",
-        "de": "Feuer",
-        "fr": "feu",
+        "de": "das Feuer",
+        "fr": "le feu",
         "tags": ["nature"],
         "image": "fire"
       },
       {
         "term": "ice",
         "ar": "جليد",
-        "de": "Eis",
-        "fr": "glace",
+        "de": "das Eis",
+        "fr": "la glace",
         "tags": ["nature"],
         "image": "ice"
       },
       {
         "term": "air",
         "ar": "هواء",
-        "de": "Luft",
-        "fr": "air",
+        "de": "die Luft",
+        "fr": "l’air (m)",
         "tags": ["nature"],
         "image": "air"
       },
       {
         "term": "sun",
         "ar": "شمس",
-        "de": "Sonne",
-        "fr": "soleil",
+        "de": "die Sonne",
+        "fr": "le soleil",
         "tags": ["nature"],
         "image": "sun"
       },
       {
         "term": "star",
         "ar": "نجمة",
-        "de": "Stern",
-        "fr": "étoile",
+        "de": "der Stern",
+        "fr": "l’étoile (f)",
         "tags": ["nature"],
         "image": "star"
       },
       {
         "term": "space",
         "ar": "فضاء",
-        "de": "Weltraum",
-        "fr": "espace",
+        "de": "der Weltraum",
+        "fr": "l’espace (m)",
         "tags": ["nature"],
         "image": "space"
       },
       {
         "term": "weather",
         "ar": "طقس",
-        "de": "Wetter",
-        "fr": "météo",
+        "de": "das Wetter",
+        "fr": "la météo",
         "tags": ["nature"],
         "image": "weather"
       },
       {
         "term": "rain",
         "ar": "مطر",
-        "de": "Regen",
-        "fr": "pluie",
+        "de": "der Regen",
+        "fr": "la pluie",
         "tags": ["nature"],
         "image": "rain"
       },
       {
         "term": "snow",
         "ar": "ثلج",
-        "de": "Schnee",
-        "fr": "neige",
+        "de": "der Schnee",
+        "fr": "la neige",
         "tags": ["nature"],
         "image": "snow"
       },
@@ -4966,40 +4970,40 @@
       {
         "term": "phone",
         "ar": "هاتف",
-        "de": "Handy",
-        "fr": "téléphone",
+        "de": "das Handy",
+        "fr": "le téléphone",
         "tags": ["tech"],
         "image": "phone"
       },
       {
         "term": "telephone",
         "ar": "هاتف",
-        "de": "Telefon",
-        "fr": "téléphone",
+        "de": "das Telefon",
+        "fr": "le téléphone",
         "tags": ["tech"],
         "image": "telephone"
       },
       {
         "term": "computer",
         "ar": "حاسوب",
-        "de": "Computer",
-        "fr": "ordinateur",
+        "de": "der Computer",
+        "fr": "l’ordinateur (m)",
         "tags": ["tech"],
         "image": "computer"
       },
       {
         "term": "internet",
         "ar": "إنترنت",
-        "de": "Internet",
-        "fr": "internet",
+        "de": "das Internet",
+        "fr": "l’internet (m)",
         "tags": ["tech"],
         "image": "internet"
       },
       {
         "term": "website",
         "ar": "موقع إلكتروني",
-        "de": "Webseite",
-        "fr": "site web",
+        "de": "die Webseite",
+        "fr": "le site web",
         "tags": ["tech"],
         "image": "website"
       },
@@ -5014,128 +5018,128 @@
       {
         "term": "email",
         "ar": "بريد إلكتروني",
-        "de": "E-Mail",
-        "fr": "e-mail",
+        "de": "die E-Mail",
+        "fr": "l’e-mail (m)",
         "tags": ["tech"],
         "image": "email"
       },
       {
         "term": "message",
         "ar": "رسالة",
-        "de": "Nachricht",
-        "fr": "message",
+        "de": "die Nachricht",
+        "fr": "le message",
         "tags": ["tech"],
         "image": "message"
       },
       {
         "term": "blog",
         "ar": "مدونة",
-        "de": "Blog",
-        "fr": "blog",
+        "de": "der Blog",
+        "fr": "le blog",
         "tags": ["tech"],
         "image": "blog"
       },
       {
         "term": "video",
         "ar": "فيديو",
-        "de": "Video",
-        "fr": "vidéo",
+        "de": "das Video",
+        "fr": "la vidéo",
         "tags": ["tech"],
         "image": "video"
       },
       {
         "term": "photo",
         "ar": "صورة",
-        "de": "Foto",
-        "fr": "photo",
+        "de": "das Foto",
+        "fr": "la photo",
         "tags": ["tech"],
         "image": "photo"
       },
       {
         "term": "photograph",
         "ar": "صورة فوتوغرافية",
-        "de": "Fotografie",
-        "fr": "photographie",
+        "de": "die Fotografie",
+        "fr": "la photographie",
         "tags": ["tech"],
         "image": "photograph"
       },
       {
         "term": "camera",
         "ar": "كاميرا",
-        "de": "Kamera",
-        "fr": "appareil photo",
+        "de": "die Kamera",
+        "fr": "l’appareil photo (m)",
         "tags": ["tech"],
         "image": "camera"
       },
       {
         "term": "TV",
         "ar": "تلفاز",
-        "de": "Fernseher",
-        "fr": "télé",
+        "de": "der Fernseher",
+        "fr": "la télé",
         "tags": ["tech"],
         "image": "tv"
       },
       {
         "term": "television",
         "ar": "تلفزيون",
-        "de": "Fernsehen",
-        "fr": "télévision",
+        "de": "das Fernsehen",
+        "fr": "la télévision",
         "tags": ["tech"],
         "image": "television"
       },
       {
         "term": "radio",
         "ar": "راديو",
-        "de": "Radio",
-        "fr": "radio",
+        "de": "das Radio",
+        "fr": "la radio",
         "tags": ["tech"],
         "image": "radio"
       },
       {
         "term": "news",
         "ar": "أخبار",
-        "de": "Nachrichten",
-        "fr": "informations",
+        "de": "die Nachrichten (Pl.)",
+        "fr": "les informations",
         "tags": ["tech"],
         "image": "news"
       },
       {
         "term": "newspaper",
         "ar": "جريدة",
-        "de": "Zeitung",
-        "fr": "journal",
+        "de": "die Zeitung",
+        "fr": "le journal",
         "tags": ["tech"],
         "image": "newspaper"
       },
       {
         "term": "magazine",
         "ar": "مجلة",
-        "de": "Zeitschrift",
-        "fr": "magazine",
+        "de": "die Zeitschrift",
+        "fr": "le magazine",
         "tags": ["tech"],
         "image": "magazine"
       },
       {
         "term": "programme",
         "ar": "برنامج",
-        "de": "Sendung",
-        "fr": "émission",
+        "de": "die Sendung",
+        "fr": "l’émission (f)",
         "tags": ["tech"],
         "image": "programme"
       },
       {
         "term": "information",
         "ar": "معلومات",
-        "de": "Information",
-        "fr": "information",
+        "de": "die Information",
+        "fr": "l’information (f)",
         "tags": ["tech"],
         "image": "information"
       },
       {
         "term": "machine",
         "ar": "آلة",
-        "de": "Maschine",
-        "fr": "machine",
+        "de": "die Maschine",
+        "fr": "la machine",
         "tags": ["tech"],
         "image": "machine"
       },
@@ -5170,8 +5174,8 @@
       {
         "term": "feeling",
         "ar": "شعور",
-        "de": "Gefühl",
-        "fr": "sentiment",
+        "de": "das Gefühl",
+        "fr": "le sentiment",
         "tags": ["feelings"],
         "image": "feeling"
       },
@@ -5804,29 +5808,29 @@
       {
         "term": "thing",
         "ar": "شيء",
-        "de": "Ding",
-        "fr": "chose",
+        "de": "das Ding",
+        "fr": "la chose",
         "tags": ["describing"]
       },
       {
         "term": "object",
         "ar": "غرض",
-        "de": "Gegenstand",
-        "fr": "objet",
+        "de": "der Gegenstand",
+        "fr": "l’objet (m)",
         "tags": ["describing"]
       },
       {
         "term": "kind",
         "ar": "نوع",
-        "de": "Art",
-        "fr": "sorte",
+        "de": "die Art",
+        "fr": "la sorte",
         "tags": ["describing"]
       },
       {
         "term": "type",
         "ar": "صنف",
-        "de": "Typ",
-        "fr": "type",
+        "de": "der Typ",
+        "fr": "le type",
         "tags": ["describing"]
       }
     ]
