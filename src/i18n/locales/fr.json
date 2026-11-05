@@ -435,7 +435,7 @@
   "starter": {
     "title": "Paquets de départ",
     "browse": "Parcourir les paquets de départ",
-    "intro": "Des paquets d'anglais prêts à l'emploi pour commencer tout de suite. Choisissez la langue des traductions.",
+    "intro": "Les mots officiels d'anglais du niveau A1, un paquet par thème, avec images. Choisissez la langue des traductions.",
     "translateInto": "Traductions en",
     "wordCount_one": "{{count}} mot",
     "wordCount_other": "{{count}} mots",
@@ -512,7 +512,7 @@
     "setupTitle": "Vos réglages",
     "translations": "Traductions des mots de départ en",
     "goalHint": "Modifiable à tout moment dans les Réglages.",
-    "starterTitle": "Commencer avec 100 mots essentiels ?",
+    "starterTitle": "Commencer avec vos premiers mots d’anglais ?",
     "addStarter": "Ajouter ce paquet",
     "noStarter": "Pas maintenant",
     "replay": "Revoir l’introduction"

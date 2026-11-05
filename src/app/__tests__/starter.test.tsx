@@ -21,42 +21,42 @@ beforeEach(() => {
   mockDb = createTestDb();
 });
 
-const essential = STARTER_DECKS.find((deck) => deck.id === 'essential-words')!;
+const greetings = STARTER_DECKS.find((deck) => deck.id === 'en-a1-greetings')!;
 
 describe('Starter decks', () => {
-  it('adds "100 essential words" in one tap from the empty Decks tab and opens it', async () => {
+  it('adds "English A1 · Greetings" in one tap from the empty Decks tab and opens it', async () => {
     await renderRouter(appRoutes, { initialUrl: '/' });
     await fireEvent.press(await screen.findByTestId('open-starter-empty'));
     await fireEvent.press(await screen.findByTestId('starter-target-fr'));
-    expect(screen.getByTestId('starter-essential-words-preview')).toHaveTextContent(/time → temps/);
-    await fireEvent.press(screen.getByTestId('starter-essential-words-add'));
-
-    expect(await screen.findByTestId('deck-title')).toHaveTextContent(
-      '100 essential English words',
+    expect(screen.getByTestId('starter-en-a1-greetings-preview')).toHaveTextContent(
+      /hello → Bonjour/,
     );
+    await fireEvent.press(screen.getByTestId('starter-en-a1-greetings-add'));
+
+    expect(await screen.findByTestId('deck-title')).toHaveTextContent('English A1 · Greetings');
     const [deck] = listDecks(mockDb);
-    expect(deck).toMatchObject({ targetLang: 'fr', cardCount: 100 });
-    expect(listCards(mockDb, deck.id).find((card) => card.term === 'bread')?.translation).toBe(
-      'pain',
+    expect(deck).toMatchObject({ targetLang: 'fr', cardCount: greetings.cards.length });
+    expect(listCards(mockDb, deck.id).find((card) => card.term === 'thank you')?.translation).toBe(
+      'Merci',
     );
     expect(screen.getByTestId('study-count')).toHaveTextContent('7 cards to study'); // new words per session
   });
 
   it('shows which decks are already added and offers a copy', async () => {
     await renderRouter(appRoutes, { initialUrl: '/starter' });
-    await fireEvent.press(await screen.findByTestId('starter-everyday-verbs-add'));
+    await fireEvent.press(await screen.findByTestId('starter-en-a1-actions-add'));
     await screen.findByTestId('deck-title');
 
     await renderRouter(appRoutes, { initialUrl: '/starter' });
-    expect(await screen.findByTestId('starter-everyday-verbs-added')).toBeOnTheScreen();
-    expect(screen.getByTestId('starter-everyday-verbs-add')).toHaveTextContent(/Add a copy/);
-    expect(screen.queryByTestId('starter-travel-phrases-added')).toBeNull();
-    expect(essential.cards).toHaveLength(100);
+    expect(await screen.findByTestId('starter-en-a1-actions-added')).toBeOnTheScreen();
+    expect(screen.getByTestId('starter-en-a1-actions-add')).toHaveTextContent(/Add a copy/);
+    expect(screen.queryByTestId('starter-en-a1-travel-added')).toBeNull();
+    expect(STARTER_DECKS).toHaveLength(20);
   });
 
   it('is reachable from a non-empty Decks list too', async () => {
     await renderRouter(appRoutes, { initialUrl: '/starter' });
-    await fireEvent.press(await screen.findByTestId('starter-travel-phrases-add'));
+    await fireEvent.press(await screen.findByTestId('starter-en-a1-travel-add'));
     await screen.findByTestId('deck-title');
     await renderRouter(appRoutes, { initialUrl: '/' });
     expect(await screen.findByTestId('open-starter')).toBeOnTheScreen();

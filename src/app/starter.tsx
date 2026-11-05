@@ -7,6 +7,7 @@ import { Button, Card, Chip, Screen, Text } from '@/components';
 import { notifyChanged, useDb, useDbQuery, type AppDatabase } from '@/db';
 import { useAiGate } from '@/features/ai/hooks';
 import { localized, STARTER_DECKS, type StarterTarget } from '@/features/starter/decks';
+import { attachStarterImages } from '@/features/starter/attachImages';
 import { addedStarterIds, addStarterDeck } from '@/features/starter/repository';
 import { now } from '@/lib/time';
 import { makeStyles } from '@/theme';
@@ -29,8 +30,13 @@ export default function StarterScreen() {
   const { ensureAi } = useAiGate();
 
   const add = (index: number) => {
-    const { deck } = addStarterDeck(db, STARTER_DECKS[index], target, i18n.language, now());
+    const starter = STARTER_DECKS[index];
+    const { deck } = addStarterDeck(db, starter, target, i18n.language, now());
     notifyChanged('decks', 'cards', 'card_progress', 'tags', 'card_tags');
+    // Pictures arrive a moment later; the deck is usable right away.
+    void attachStarterImages(db, deck.id, starter)
+      .then((attached) => attached > 0 && notifyChanged('cards'))
+      .catch(() => undefined);
     router.replace(`/deck/${deck.id}`);
   };
 

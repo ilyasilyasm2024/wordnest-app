@@ -1,12 +1,19 @@
 import type { ImportItem } from '@/features/import-export/csv';
 
-import essentialWords from './data/essential-words.json';
-import everydayVerbs from './data/everyday-verbs.json';
-import travelPhrases from './data/travel-phrases.json';
+import englishA1 from './data/en-a1.json';
 
 type Localized = { en: string; fr: string; ar: string };
 
-export type StarterCard = { term: string; ar: string; fr: string; tags: string[] };
+export type StarterCard = {
+  term: string;
+  ar: string;
+  fr: string;
+  tags: string[];
+  /** Tells homonyms apart, e.g. "time" for "second". */
+  notes?: string;
+  /** Picture id: a key of STARTER_IMAGES (bundled WebP). */
+  image?: string;
+};
 
 /** A ready-made deck shipped with the app (our own content). Terms are English. */
 export type StarterDeck = {
@@ -14,16 +21,18 @@ export type StarterDeck = {
   version: number;
   sourceLang: 'en';
   translations: ('ar' | 'fr')[];
+  /** CEFR level of the words. */
+  level: 'A1';
   title: Localized;
   description: Localized;
   cards: StarterCard[];
 };
 
-export const STARTER_DECKS: readonly StarterDeck[] = [
-  essentialWords,
-  everydayVerbs,
-  travelPhrases,
-] as StarterDeck[];
+/**
+ * The official English A1 words, one deck per topic, with pictures. Generated from the WordNest
+ * Studio dictionary by scripts/build-starter-decks.js.
+ */
+export const STARTER_DECKS: readonly StarterDeck[] = englishA1 as StarterDeck[];
 
 export type StarterTarget = 'ar' | 'fr';
 
@@ -35,7 +44,11 @@ export function localized(text: Localized, language: string): string {
 export function starterItems(deck: StarterDeck, target: StarterTarget): ImportItem[] {
   return deck.cards.map((card, index) => ({
     line: index + 1,
-    input: { term: card.term, translation: card[target] },
+    input: {
+      term: card.term,
+      translation: card[target],
+      ...(card.notes ? { notes: card.notes } : {}),
+    },
     tags: card.tags,
   }));
 }

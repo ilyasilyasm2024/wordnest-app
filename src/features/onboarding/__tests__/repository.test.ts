@@ -38,9 +38,9 @@ describe('completeOnboarding', () => {
     const deck = completeOnboarding(db, { dailyGoal: 30, starter: 'fr', uiLanguage: 'fr' }, now);
     expect(getSetting(db, 'dailyGoal')).toBe(30);
     expect(getSetting(db, 'onboardingDone')).toBe(true);
-    expect(deck?.name).toBe('100 mots anglais essentiels');
+    expect(deck?.name).toBe('Anglais A1 · Salutations');
     expect(deck?.targetLang).toBe('fr');
-    expect(listCards(db, deck!.id)).toHaveLength(100);
+    expect(listCards(db, deck!.id)).toHaveLength(21);
   });
 
   it('can finish without a starter deck', () => {

@@ -1,0 +1,6540 @@
+[
+  {
+    "id": "en-a1-greetings",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Greetings",
+      "fr": "Anglais A1 · Salutations",
+      "ar": "الإنجليزية A1 · التحية"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "hello",
+        "ar": "مرحبًا",
+        "fr": "Bonjour",
+        "tags": ["greetings"],
+        "image": "hello"
+      },
+      {
+        "term": "hi",
+        "ar": "أهلًا",
+        "fr": "Salut",
+        "tags": ["greetings"],
+        "image": "hi"
+      },
+      {
+        "term": "hey",
+        "ar": "مهلًا",
+        "fr": "Hé",
+        "tags": ["greetings"],
+        "image": "hey"
+      },
+      {
+        "term": "bye",
+        "ar": "إلى اللقاء",
+        "fr": "Salut",
+        "tags": ["greetings"],
+        "image": "bye"
+      },
+      {
+        "term": "goodbye",
+        "ar": "مع السلامة",
+        "fr": "Au revoir",
+        "tags": ["greetings"],
+        "image": "goodbye"
+      },
+      {
+        "term": "thank you",
+        "ar": "شكرًا",
+        "fr": "Merci",
+        "tags": ["greetings"],
+        "image": "thank-you"
+      },
+      {
+        "term": "thanks",
+        "ar": "شكرًا",
+        "fr": "Merci",
+        "tags": ["greetings"],
+        "image": "thanks"
+      },
+      {
+        "term": "please",
+        "ar": "من فضلك",
+        "fr": "S’il te plaît",
+        "tags": ["greetings"],
+        "image": "please"
+      },
+      {
+        "term": "sorry",
+        "ar": "آسف",
+        "fr": "Pardon",
+        "tags": ["greetings"],
+        "image": "sorry"
+      },
+      {
+        "term": "welcome",
+        "ar": "أهلًا وسهلًا",
+        "fr": "Bienvenue",
+        "tags": ["greetings"],
+        "image": "welcome"
+      },
+      {
+        "term": "yes",
+        "ar": "نعم",
+        "fr": "Oui",
+        "tags": ["greetings"],
+        "image": "yes"
+      },
+      {
+        "term": "no",
+        "ar": "لا",
+        "fr": "Non",
+        "tags": ["greetings"],
+        "image": "no"
+      },
+      {
+        "term": "yeah",
+        "ar": "أجل",
+        "fr": "Ouais",
+        "tags": ["greetings"],
+        "image": "yeah"
+      },
+      {
+        "term": "OK",
+        "ar": "حسنًا",
+        "fr": "D’accord",
+        "tags": ["greetings"],
+        "image": "ok"
+      },
+      {
+        "term": "oh",
+        "ar": "آه",
+        "fr": "Oh",
+        "tags": ["greetings"],
+        "image": "oh"
+      },
+      {
+        "term": "name",
+        "ar": "اسم",
+        "fr": "nom",
+        "tags": ["greetings"],
+        "image": "name"
+      },
+      {
+        "term": "meet",
+        "ar": "يقابل",
+        "fr": "rencontrer",
+        "tags": ["greetings"],
+        "image": "meet"
+      },
+      {
+        "term": "introduce",
+        "ar": "يقدّم",
+        "fr": "présenter",
+        "tags": ["greetings"],
+        "image": "introduce"
+      },
+      {
+        "term": "nice",
+        "ar": "لطيف",
+        "fr": "sympa",
+        "tags": ["greetings"],
+        "image": "nice"
+      },
+      {
+        "term": "fine",
+        "ar": "بخير",
+        "fr": "bien",
+        "tags": ["greetings"],
+        "image": "fine"
+      },
+      {
+        "term": "dear",
+        "ar": "عزيز",
+        "fr": "cher",
+        "tags": ["greetings"],
+        "image": "dear"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-people",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · People & family",
+      "fr": "Anglais A1 · Les gens et la famille",
+      "ar": "الإنجليزية A1 · الناس والعائلة"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "family",
+        "ar": "عائلة",
+        "fr": "famille",
+        "tags": ["people"],
+        "image": "family"
+      },
+      {
+        "term": "mother",
+        "ar": "أم",
+        "fr": "mère",
+        "tags": ["people"],
+        "image": "mother"
+      },
+      {
+        "term": "father",
+        "ar": "أب",
+        "fr": "père",
+        "tags": ["people"],
+        "image": "father"
+      },
+      {
+        "term": "mum",
+        "ar": "ماما",
+        "fr": "maman",
+        "tags": ["people"],
+        "image": "mum"
+      },
+      {
+        "term": "dad",
+        "ar": "بابا",
+        "fr": "papa",
+        "tags": ["people"],
+        "image": "dad"
+      },
+      {
+        "term": "parent",
+        "ar": "والد",
+        "fr": "parent",
+        "tags": ["people"]
+      },
+      {
+        "term": "brother",
+        "ar": "أخ",
+        "fr": "frère",
+        "tags": ["people"]
+      },
+      {
+        "term": "sister",
+        "ar": "أخت",
+        "fr": "sœur",
+        "tags": ["people"]
+      },
+      {
+        "term": "son",
+        "ar": "ابن",
+        "fr": "fils",
+        "tags": ["people"]
+      },
+      {
+        "term": "daughter",
+        "ar": "ابنة",
+        "fr": "fille",
+        "tags": ["people"]
+      },
+      {
+        "term": "baby",
+        "ar": "طفل رضيع",
+        "fr": "bébé",
+        "tags": ["people"],
+        "image": "baby"
+      },
+      {
+        "term": "child",
+        "ar": "طفل",
+        "fr": "enfant",
+        "tags": ["people"],
+        "image": "child"
+      },
+      {
+        "term": "boy",
+        "ar": "ولد",
+        "fr": "garçon",
+        "tags": ["people"],
+        "image": "boy"
+      },
+      {
+        "term": "girl",
+        "ar": "بنت",
+        "fr": "fille",
+        "tags": ["people"],
+        "image": "girl"
+      },
+      {
+        "term": "man",
+        "ar": "رجل",
+        "fr": "homme",
+        "tags": ["people"],
+        "image": "man"
+      },
+      {
+        "term": "woman",
+        "ar": "امرأة",
+        "fr": "femme",
+        "tags": ["people"],
+        "image": "woman"
+      },
+      {
+        "term": "people",
+        "ar": "ناس",
+        "fr": "gens",
+        "tags": ["people"],
+        "image": "people"
+      },
+      {
+        "term": "person",
+        "ar": "شخص",
+        "fr": "personne",
+        "tags": ["people"],
+        "image": "person"
+      },
+      {
+        "term": "husband",
+        "ar": "زوج",
+        "fr": "mari",
+        "tags": ["people"],
+        "image": "husband"
+      },
+      {
+        "term": "wife",
+        "ar": "زوجة",
+        "fr": "femme",
+        "tags": ["people"],
+        "image": "wife"
+      },
+      {
+        "term": "grandmother",
+        "ar": "جدة",
+        "fr": "grand-mère",
+        "tags": ["people"],
+        "image": "grandmother"
+      },
+      {
+        "term": "grandfather",
+        "ar": "جد",
+        "fr": "grand-père",
+        "tags": ["people"],
+        "image": "grandfather"
+      },
+      {
+        "term": "grandparent",
+        "ar": "جد أو جدة",
+        "fr": "grand-parent",
+        "tags": ["people"],
+        "image": "grandparent"
+      },
+      {
+        "term": "aunt",
+        "ar": "عمة",
+        "fr": "tante",
+        "tags": ["people"]
+      },
+      {
+        "term": "uncle",
+        "ar": "عم",
+        "fr": "oncle",
+        "tags": ["people"]
+      },
+      {
+        "term": "cousin",
+        "ar": "ابن العم",
+        "fr": "cousin",
+        "tags": ["people"]
+      },
+      {
+        "term": "friend",
+        "ar": "صديق",
+        "fr": "ami",
+        "tags": ["people"],
+        "image": "friend"
+      },
+      {
+        "term": "boyfriend",
+        "ar": "حبيب",
+        "fr": "petit ami",
+        "tags": ["people"],
+        "image": "boyfriend"
+      },
+      {
+        "term": "girlfriend",
+        "ar": "حبيبة",
+        "fr": "petite amie",
+        "tags": ["people"],
+        "image": "girlfriend"
+      },
+      {
+        "term": "partner",
+        "ar": "شريك",
+        "fr": "partenaire",
+        "tags": ["people"],
+        "image": "partner"
+      },
+      {
+        "term": "neighbour",
+        "ar": "جار",
+        "fr": "voisin",
+        "tags": ["people"],
+        "image": "neighbour"
+      },
+      {
+        "term": "teenager",
+        "ar": "مراهق",
+        "fr": "adolescent",
+        "tags": ["people"]
+      },
+      {
+        "term": "adult",
+        "ar": "بالغ",
+        "fr": "adulte",
+        "tags": ["people"]
+      },
+      {
+        "term": "group",
+        "ar": "مجموعة",
+        "fr": "groupe",
+        "tags": ["people"],
+        "image": "group"
+      },
+      {
+        "term": "member",
+        "ar": "عضو",
+        "fr": "membre",
+        "tags": ["people"],
+        "image": "member"
+      },
+      {
+        "term": "age",
+        "ar": "عمر",
+        "fr": "âge",
+        "tags": ["people"],
+        "image": "age"
+      },
+      {
+        "term": "birthday",
+        "ar": "عيد ميلاد",
+        "fr": "anniversaire",
+        "tags": ["people"],
+        "image": "birthday"
+      },
+      {
+        "term": "life",
+        "ar": "حياة",
+        "fr": "vie",
+        "tags": ["people"],
+        "image": "life"
+      },
+      {
+        "term": "married",
+        "ar": "متزوج",
+        "fr": "marié",
+        "tags": ["people"],
+        "image": "married"
+      },
+      {
+        "term": "young",
+        "ar": "شاب",
+        "fr": "jeune",
+        "tags": ["people"],
+        "image": "young"
+      },
+      {
+        "term": "born",
+        "ar": "مولود",
+        "fr": "né",
+        "tags": ["people"],
+        "image": "born"
+      },
+      {
+        "term": "die",
+        "ar": "يموت",
+        "fr": "mourir",
+        "tags": ["people"],
+        "image": "die"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-numbers",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Numbers",
+      "fr": "Anglais A1 · Les nombres",
+      "ar": "الإنجليزية A1 · الأرقام"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "one",
+        "ar": "واحد",
+        "fr": "un",
+        "tags": ["numbers"],
+        "image": "one"
+      },
+      {
+        "term": "two",
+        "ar": "اثنان",
+        "fr": "deux",
+        "tags": ["numbers"],
+        "image": "two"
+      },
+      {
+        "term": "three",
+        "ar": "ثلاثة",
+        "fr": "trois",
+        "tags": ["numbers"],
+        "image": "three"
+      },
+      {
+        "term": "four",
+        "ar": "أربعة",
+        "fr": "quatre",
+        "tags": ["numbers"],
+        "image": "four"
+      },
+      {
+        "term": "five",
+        "ar": "خمسة",
+        "fr": "cinq",
+        "tags": ["numbers"],
+        "image": "five"
+      },
+      {
+        "term": "six",
+        "ar": "ستة",
+        "fr": "six",
+        "tags": ["numbers"],
+        "image": "six"
+      },
+      {
+        "term": "seven",
+        "ar": "سبعة",
+        "fr": "sept",
+        "tags": ["numbers"],
+        "image": "seven"
+      },
+      {
+        "term": "eight",
+        "ar": "ثمانية",
+        "fr": "huit",
+        "tags": ["numbers"],
+        "image": "eight"
+      },
+      {
+        "term": "nine",
+        "ar": "تسعة",
+        "fr": "neuf",
+        "tags": ["numbers"],
+        "image": "nine"
+      },
+      {
+        "term": "ten",
+        "ar": "عشرة",
+        "fr": "dix",
+        "tags": ["numbers"],
+        "image": "ten"
+      },
+      {
+        "term": "eleven",
+        "ar": "أحد عشر",
+        "fr": "onze",
+        "tags": ["numbers"],
+        "image": "eleven"
+      },
+      {
+        "term": "twelve",
+        "ar": "اثنا عشر",
+        "fr": "douze",
+        "tags": ["numbers"],
+        "image": "twelve"
+      },
+      {
+        "term": "thirteen",
+        "ar": "ثلاثة عشر",
+        "fr": "treize",
+        "tags": ["numbers"],
+        "image": "thirteen"
+      },
+      {
+        "term": "fourteen",
+        "ar": "أربعة عشر",
+        "fr": "quatorze",
+        "tags": ["numbers"],
+        "image": "fourteen"
+      },
+      {
+        "term": "fifteen",
+        "ar": "خمسة عشر",
+        "fr": "quinze",
+        "tags": ["numbers"],
+        "image": "fifteen"
+      },
+      {
+        "term": "sixteen",
+        "ar": "ستة عشر",
+        "fr": "seize",
+        "tags": ["numbers"],
+        "image": "sixteen"
+      },
+      {
+        "term": "seventeen",
+        "ar": "سبعة عشر",
+        "fr": "dix-sept",
+        "tags": ["numbers"],
+        "image": "seventeen"
+      },
+      {
+        "term": "eighteen",
+        "ar": "ثمانية عشر",
+        "fr": "dix-huit",
+        "tags": ["numbers"],
+        "image": "eighteen"
+      },
+      {
+        "term": "nineteen",
+        "ar": "تسعة عشر",
+        "fr": "dix-neuf",
+        "tags": ["numbers"],
+        "image": "nineteen"
+      },
+      {
+        "term": "twenty",
+        "ar": "عشرون",
+        "fr": "vingt",
+        "tags": ["numbers"],
+        "image": "twenty"
+      },
+      {
+        "term": "thirty",
+        "ar": "ثلاثون",
+        "fr": "trente",
+        "tags": ["numbers"],
+        "image": "thirty"
+      },
+      {
+        "term": "forty",
+        "ar": "أربعون",
+        "fr": "quarante",
+        "tags": ["numbers"],
+        "image": "forty"
+      },
+      {
+        "term": "fifty",
+        "ar": "خمسون",
+        "fr": "cinquante",
+        "tags": ["numbers"],
+        "image": "fifty"
+      },
+      {
+        "term": "sixty",
+        "ar": "ستون",
+        "fr": "soixante",
+        "tags": ["numbers"],
+        "image": "sixty"
+      },
+      {
+        "term": "seventy",
+        "ar": "سبعون",
+        "fr": "soixante-dix",
+        "tags": ["numbers"],
+        "image": "seventy"
+      },
+      {
+        "term": "eighty",
+        "ar": "ثمانون",
+        "fr": "quatre-vingts",
+        "tags": ["numbers"],
+        "image": "eighty"
+      },
+      {
+        "term": "ninety",
+        "ar": "تسعون",
+        "fr": "quatre-vingt-dix",
+        "tags": ["numbers"],
+        "image": "ninety"
+      },
+      {
+        "term": "hundred",
+        "ar": "مئة",
+        "fr": "cent",
+        "tags": ["numbers"],
+        "image": "hundred"
+      },
+      {
+        "term": "thousand",
+        "ar": "ألف",
+        "fr": "mille",
+        "tags": ["numbers"],
+        "image": "thousand"
+      },
+      {
+        "term": "million",
+        "ar": "مليون",
+        "fr": "million",
+        "tags": ["numbers"]
+      },
+      {
+        "term": "first",
+        "ar": "أول",
+        "fr": "premier",
+        "tags": ["numbers"],
+        "image": "first"
+      },
+      {
+        "term": "second",
+        "ar": "ثانٍ",
+        "fr": "deuxième",
+        "tags": ["numbers"],
+        "image": "second"
+      },
+      {
+        "term": "third",
+        "ar": "ثالث",
+        "fr": "troisième",
+        "tags": ["numbers"],
+        "image": "third"
+      },
+      {
+        "term": "fourth",
+        "ar": "رابع",
+        "fr": "quatrième",
+        "tags": ["numbers"],
+        "image": "fourth"
+      },
+      {
+        "term": "fifth",
+        "ar": "خامس",
+        "fr": "cinquième",
+        "tags": ["numbers"],
+        "image": "fifth"
+      },
+      {
+        "term": "number",
+        "ar": "رقم",
+        "fr": "nombre",
+        "tags": ["numbers"],
+        "image": "number"
+      },
+      {
+        "term": "half",
+        "ar": "نصف",
+        "fr": "moitié",
+        "tags": ["numbers"],
+        "image": "half"
+      },
+      {
+        "term": "quarter",
+        "ar": "ربع",
+        "fr": "quart",
+        "tags": ["numbers"]
+      },
+      {
+        "term": "part",
+        "ar": "جزء",
+        "fr": "partie",
+        "tags": ["numbers"],
+        "image": "part"
+      },
+      {
+        "term": "piece",
+        "ar": "قطعة",
+        "fr": "morceau",
+        "tags": ["numbers"],
+        "image": "piece"
+      },
+      {
+        "term": "pair",
+        "ar": "زوج",
+        "fr": "paire",
+        "tags": ["numbers"],
+        "image": "pair"
+      },
+      {
+        "term": "metre",
+        "ar": "متر",
+        "fr": "mètre",
+        "tags": ["numbers"],
+        "image": "metre"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-time",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Time & calendar",
+      "fr": "Anglais A1 · Le temps et le calendrier",
+      "ar": "الإنجليزية A1 · الوقت والتقويم"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "time",
+        "ar": "وقت",
+        "fr": "temps",
+        "tags": ["time"],
+        "image": "time"
+      },
+      {
+        "term": "clock",
+        "ar": "ساعة حائط",
+        "fr": "horloge",
+        "tags": ["time"],
+        "image": "clock"
+      },
+      {
+        "term": "o’clock",
+        "ar": "الساعة",
+        "fr": "heure(s)",
+        "tags": ["time"],
+        "image": "oclock"
+      },
+      {
+        "term": "hour",
+        "ar": "ساعة",
+        "fr": "heure",
+        "tags": ["time"],
+        "image": "hour"
+      },
+      {
+        "term": "minute",
+        "ar": "دقيقة",
+        "fr": "minute",
+        "tags": ["time"],
+        "image": "minute"
+      },
+      {
+        "term": "second",
+        "ar": "ثانية",
+        "fr": "seconde",
+        "tags": ["time"],
+        "notes": "time",
+        "image": "second-time"
+      },
+      {
+        "term": "moment",
+        "ar": "لحظة",
+        "fr": "moment",
+        "tags": ["time"],
+        "image": "moment"
+      },
+      {
+        "term": "day",
+        "ar": "يوم",
+        "fr": "jour",
+        "tags": ["time"],
+        "image": "day"
+      },
+      {
+        "term": "week",
+        "ar": "أسبوع",
+        "fr": "semaine",
+        "tags": ["time"],
+        "image": "week"
+      },
+      {
+        "term": "weekend",
+        "ar": "عطلة نهاية الأسبوع",
+        "fr": "week-end",
+        "tags": ["time"],
+        "image": "weekend"
+      },
+      {
+        "term": "month",
+        "ar": "شهر",
+        "fr": "mois",
+        "tags": ["time"],
+        "image": "month"
+      },
+      {
+        "term": "year",
+        "ar": "سنة",
+        "fr": "année",
+        "tags": ["time"],
+        "image": "year"
+      },
+      {
+        "term": "century",
+        "ar": "قرن",
+        "fr": "siècle",
+        "tags": ["time"],
+        "image": "century"
+      },
+      {
+        "term": "morning",
+        "ar": "صباح",
+        "fr": "matin",
+        "tags": ["time"],
+        "image": "morning"
+      },
+      {
+        "term": "afternoon",
+        "ar": "بعد الظهر",
+        "fr": "après-midi",
+        "tags": ["time"],
+        "image": "afternoon"
+      },
+      {
+        "term": "evening",
+        "ar": "مساء",
+        "fr": "soir",
+        "tags": ["time"],
+        "image": "evening"
+      },
+      {
+        "term": "night",
+        "ar": "ليل",
+        "fr": "nuit",
+        "tags": ["time"],
+        "image": "night"
+      },
+      {
+        "term": "midnight",
+        "ar": "منتصف الليل",
+        "fr": "minuit",
+        "tags": ["time"],
+        "image": "midnight"
+      },
+      {
+        "term": "today",
+        "ar": "اليوم",
+        "fr": "aujourd’hui",
+        "tags": ["time"],
+        "image": "today"
+      },
+      {
+        "term": "tomorrow",
+        "ar": "غدًا",
+        "fr": "demain",
+        "tags": ["time"],
+        "image": "tomorrow"
+      },
+      {
+        "term": "tonight",
+        "ar": "الليلة",
+        "fr": "ce soir",
+        "tags": ["time"],
+        "image": "tonight"
+      },
+      {
+        "term": "yesterday",
+        "ar": "أمس",
+        "fr": "hier",
+        "tags": ["time"],
+        "image": "yesterday"
+      },
+      {
+        "term": "now",
+        "ar": "الآن",
+        "fr": "maintenant",
+        "tags": ["time"],
+        "image": "now"
+      },
+      {
+        "term": "soon",
+        "ar": "قريبًا",
+        "fr": "bientôt",
+        "tags": ["time"],
+        "image": "soon"
+      },
+      {
+        "term": "later",
+        "ar": "لاحقًا",
+        "fr": "plus tard",
+        "tags": ["time"],
+        "image": "later"
+      },
+      {
+        "term": "then",
+        "ar": "ثم",
+        "fr": "puis",
+        "tags": ["time"]
+      },
+      {
+        "term": "ago",
+        "ar": "منذ",
+        "fr": "il y a",
+        "tags": ["time"],
+        "image": "ago"
+      },
+      {
+        "term": "always",
+        "ar": "دائمًا",
+        "fr": "toujours",
+        "tags": ["time"],
+        "image": "always"
+      },
+      {
+        "term": "usually",
+        "ar": "عادةً",
+        "fr": "d’habitude",
+        "tags": ["time"],
+        "image": "usually"
+      },
+      {
+        "term": "often",
+        "ar": "غالبًا",
+        "fr": "souvent",
+        "tags": ["time"],
+        "image": "often"
+      },
+      {
+        "term": "sometimes",
+        "ar": "أحيانًا",
+        "fr": "parfois",
+        "tags": ["time"],
+        "image": "sometimes"
+      },
+      {
+        "term": "never",
+        "ar": "أبدًا",
+        "fr": "jamais",
+        "tags": ["time"],
+        "image": "never"
+      },
+      {
+        "term": "once",
+        "ar": "مرة واحدة",
+        "fr": "une fois",
+        "tags": ["time"],
+        "image": "once"
+      },
+      {
+        "term": "twice",
+        "ar": "مرتان",
+        "fr": "deux fois",
+        "tags": ["time"],
+        "image": "twice"
+      },
+      {
+        "term": "early",
+        "ar": "مبكرًا",
+        "fr": "tôt",
+        "tags": ["time"],
+        "image": "early"
+      },
+      {
+        "term": "late",
+        "ar": "متأخرًا",
+        "fr": "tard",
+        "tags": ["time"],
+        "image": "late"
+      },
+      {
+        "term": "Monday",
+        "ar": "الاثنين",
+        "fr": "lundi",
+        "tags": ["time"],
+        "image": "monday"
+      },
+      {
+        "term": "Tuesday",
+        "ar": "الثلاثاء",
+        "fr": "mardi",
+        "tags": ["time"],
+        "image": "tuesday"
+      },
+      {
+        "term": "Wednesday",
+        "ar": "الأربعاء",
+        "fr": "mercredi",
+        "tags": ["time"],
+        "image": "wednesday"
+      },
+      {
+        "term": "Thursday",
+        "ar": "الخميس",
+        "fr": "jeudi",
+        "tags": ["time"],
+        "image": "thursday"
+      },
+      {
+        "term": "Friday",
+        "ar": "الجمعة",
+        "fr": "vendredi",
+        "tags": ["time"],
+        "image": "friday"
+      },
+      {
+        "term": "Saturday",
+        "ar": "السبت",
+        "fr": "samedi",
+        "tags": ["time"],
+        "image": "saturday"
+      },
+      {
+        "term": "Sunday",
+        "ar": "الأحد",
+        "fr": "dimanche",
+        "tags": ["time"],
+        "image": "sunday"
+      },
+      {
+        "term": "January",
+        "ar": "يناير",
+        "fr": "janvier",
+        "tags": ["time"],
+        "image": "january"
+      },
+      {
+        "term": "February",
+        "ar": "فبراير",
+        "fr": "février",
+        "tags": ["time"],
+        "image": "february"
+      },
+      {
+        "term": "March",
+        "ar": "مارس",
+        "fr": "mars",
+        "tags": ["time"],
+        "image": "march"
+      },
+      {
+        "term": "April",
+        "ar": "أبريل",
+        "fr": "avril",
+        "tags": ["time"],
+        "image": "april"
+      },
+      {
+        "term": "May",
+        "ar": "مايو",
+        "fr": "mai",
+        "tags": ["time"],
+        "image": "may"
+      },
+      {
+        "term": "June",
+        "ar": "يونيو",
+        "fr": "juin",
+        "tags": ["time"],
+        "image": "june"
+      },
+      {
+        "term": "July",
+        "ar": "يوليو",
+        "fr": "juillet",
+        "tags": ["time"],
+        "image": "july"
+      },
+      {
+        "term": "August",
+        "ar": "أغسطس",
+        "fr": "août",
+        "tags": ["time"],
+        "image": "august"
+      },
+      {
+        "term": "September",
+        "ar": "سبتمبر",
+        "fr": "septembre",
+        "tags": ["time"],
+        "image": "september"
+      },
+      {
+        "term": "October",
+        "ar": "أكتوبر",
+        "fr": "octobre",
+        "tags": ["time"],
+        "image": "october"
+      },
+      {
+        "term": "November",
+        "ar": "نوفمبر",
+        "fr": "novembre",
+        "tags": ["time"],
+        "image": "november"
+      },
+      {
+        "term": "December",
+        "ar": "ديسمبر",
+        "fr": "décembre",
+        "tags": ["time"],
+        "image": "december"
+      },
+      {
+        "term": "spring",
+        "ar": "ربيع",
+        "fr": "printemps",
+        "tags": ["time"],
+        "image": "spring"
+      },
+      {
+        "term": "summer",
+        "ar": "صيف",
+        "fr": "été",
+        "tags": ["time"],
+        "image": "summer"
+      },
+      {
+        "term": "autumn",
+        "ar": "خريف",
+        "fr": "automne",
+        "tags": ["time"],
+        "image": "autumn"
+      },
+      {
+        "term": "winter",
+        "ar": "شتاء",
+        "fr": "hiver",
+        "tags": ["time"],
+        "image": "winter"
+      },
+      {
+        "term": "date",
+        "ar": "تاريخ",
+        "fr": "date",
+        "tags": ["time"],
+        "image": "date"
+      },
+      {
+        "term": "beginning",
+        "ar": "بداية",
+        "fr": "début",
+        "tags": ["time"]
+      },
+      {
+        "term": "end",
+        "ar": "نهاية",
+        "fr": "fin",
+        "tags": ["time"]
+      },
+      {
+        "term": "future",
+        "ar": "مستقبل",
+        "fr": "avenir",
+        "tags": ["time"],
+        "image": "future"
+      },
+      {
+        "term": "past",
+        "ar": "ماضٍ",
+        "fr": "passé",
+        "tags": ["time"],
+        "image": "past"
+      },
+      {
+        "term": "present",
+        "ar": "حاضر",
+        "fr": "présent",
+        "tags": ["time"]
+      },
+      {
+        "term": "period",
+        "ar": "فترة",
+        "fr": "période",
+        "tags": ["time"]
+      },
+      {
+        "term": "routine",
+        "ar": "روتين",
+        "fr": "routine",
+        "tags": ["time"]
+      },
+      {
+        "term": "last",
+        "ar": "أخير",
+        "fr": "dernier",
+        "tags": ["time"],
+        "image": "last"
+      },
+      {
+        "term": "next",
+        "ar": "تالٍ",
+        "fr": "prochain",
+        "tags": ["time"],
+        "image": "next"
+      },
+      {
+        "term": "final",
+        "ar": "نهائي",
+        "fr": "final",
+        "tags": ["time"]
+      },
+      {
+        "term": "until",
+        "ar": "حتى",
+        "fr": "jusqu’à",
+        "tags": ["time"]
+      },
+      {
+        "term": "during",
+        "ar": "خلال",
+        "fr": "pendant",
+        "tags": ["time"]
+      },
+      {
+        "term": "before",
+        "ar": "قبل",
+        "fr": "avant",
+        "tags": ["time"]
+      },
+      {
+        "term": "after",
+        "ar": "بعد",
+        "fr": "après",
+        "tags": ["time"]
+      }
+    ]
+  },
+  {
+    "id": "en-a1-food",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Food & drink",
+      "fr": "Anglais A1 · Nourriture et boissons",
+      "ar": "الإنجليزية A1 · الطعام والشراب"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "food",
+        "ar": "طعام",
+        "fr": "nourriture",
+        "tags": ["food"],
+        "image": "food"
+      },
+      {
+        "term": "apple",
+        "ar": "تفاحة",
+        "fr": "pomme",
+        "tags": ["food"],
+        "image": "apple"
+      },
+      {
+        "term": "banana",
+        "ar": "موزة",
+        "fr": "banane",
+        "tags": ["food"],
+        "image": "banana"
+      },
+      {
+        "term": "orange",
+        "ar": "برتقالة",
+        "fr": "orange",
+        "tags": ["food"],
+        "image": "orange"
+      },
+      {
+        "term": "tomato",
+        "ar": "طماطم",
+        "fr": "tomate",
+        "tags": ["food"],
+        "image": "tomato"
+      },
+      {
+        "term": "potato",
+        "ar": "بطاطس",
+        "fr": "pomme de terre",
+        "tags": ["food"],
+        "image": "potato"
+      },
+      {
+        "term": "carrot",
+        "ar": "جزرة",
+        "fr": "carotte",
+        "tags": ["food"],
+        "image": "carrot"
+      },
+      {
+        "term": "onion",
+        "ar": "بصل",
+        "fr": "oignon",
+        "tags": ["food"],
+        "image": "onion"
+      },
+      {
+        "term": "vegetable",
+        "ar": "خضار",
+        "fr": "légume",
+        "tags": ["food"],
+        "image": "vegetable"
+      },
+      {
+        "term": "fruit",
+        "ar": "فاكهة",
+        "fr": "fruit",
+        "tags": ["food"],
+        "image": "fruit"
+      },
+      {
+        "term": "bread",
+        "ar": "خبز",
+        "fr": "pain",
+        "tags": ["food"],
+        "image": "bread"
+      },
+      {
+        "term": "butter",
+        "ar": "زبدة",
+        "fr": "beurre",
+        "tags": ["food"],
+        "image": "butter"
+      },
+      {
+        "term": "cheese",
+        "ar": "جبن",
+        "fr": "fromage",
+        "tags": ["food"],
+        "image": "cheese"
+      },
+      {
+        "term": "egg",
+        "ar": "بيضة",
+        "fr": "œuf",
+        "tags": ["food"],
+        "image": "egg"
+      },
+      {
+        "term": "milk",
+        "ar": "حليب",
+        "fr": "lait",
+        "tags": ["food"],
+        "image": "milk"
+      },
+      {
+        "term": "meat",
+        "ar": "لحم",
+        "fr": "viande",
+        "tags": ["food"],
+        "image": "meat"
+      },
+      {
+        "term": "chicken",
+        "ar": "دجاج",
+        "fr": "poulet",
+        "tags": ["food"],
+        "image": "chicken"
+      },
+      {
+        "term": "fish",
+        "ar": "سمك",
+        "fr": "poisson",
+        "tags": ["food"],
+        "image": "fish"
+      },
+      {
+        "term": "rice",
+        "ar": "أرز",
+        "fr": "riz",
+        "tags": ["food"],
+        "image": "rice"
+      },
+      {
+        "term": "pizza",
+        "ar": "بيتزا",
+        "fr": "pizza",
+        "tags": ["food"],
+        "image": "pizza"
+      },
+      {
+        "term": "sandwich",
+        "ar": "شطيرة",
+        "fr": "sandwich",
+        "tags": ["food"],
+        "image": "sandwich"
+      },
+      {
+        "term": "salad",
+        "ar": "سلطة",
+        "fr": "salade",
+        "tags": ["food"],
+        "image": "salad"
+      },
+      {
+        "term": "soup",
+        "ar": "حساء",
+        "fr": "soupe",
+        "tags": ["food"],
+        "image": "soup"
+      },
+      {
+        "term": "cake",
+        "ar": "كعكة",
+        "fr": "gâteau",
+        "tags": ["food"],
+        "image": "cake"
+      },
+      {
+        "term": "chocolate",
+        "ar": "شوكولاتة",
+        "fr": "chocolat",
+        "tags": ["food"],
+        "image": "chocolate"
+      },
+      {
+        "term": "ice cream",
+        "ar": "مثلجات",
+        "fr": "glace",
+        "tags": ["food"],
+        "image": "ice-cream"
+      },
+      {
+        "term": "cream",
+        "ar": "قشدة",
+        "fr": "crème",
+        "tags": ["food"],
+        "image": "cream"
+      },
+      {
+        "term": "sugar",
+        "ar": "سكر",
+        "fr": "sucre",
+        "tags": ["food"],
+        "image": "sugar"
+      },
+      {
+        "term": "salt",
+        "ar": "ملح",
+        "fr": "sel",
+        "tags": ["food"],
+        "image": "salt"
+      },
+      {
+        "term": "pepper",
+        "ar": "فلفل",
+        "fr": "poivre",
+        "tags": ["food"],
+        "image": "pepper"
+      },
+      {
+        "term": "water",
+        "ar": "ماء",
+        "fr": "eau",
+        "tags": ["food"],
+        "image": "water"
+      },
+      {
+        "term": "juice",
+        "ar": "عصير",
+        "fr": "jus",
+        "tags": ["food"],
+        "image": "juice"
+      },
+      {
+        "term": "coffee",
+        "ar": "قهوة",
+        "fr": "café",
+        "tags": ["food"],
+        "image": "coffee"
+      },
+      {
+        "term": "tea",
+        "ar": "شاي",
+        "fr": "thé",
+        "tags": ["food"],
+        "image": "tea"
+      },
+      {
+        "term": "beer",
+        "ar": "جعة",
+        "fr": "bière",
+        "tags": ["food"],
+        "image": "beer"
+      },
+      {
+        "term": "wine",
+        "ar": "نبيذ",
+        "fr": "vin",
+        "tags": ["food"],
+        "image": "wine"
+      },
+      {
+        "term": "drink",
+        "ar": "مشروب",
+        "fr": "boisson",
+        "tags": ["food"],
+        "image": "drink"
+      },
+      {
+        "term": "breakfast",
+        "ar": "فطور",
+        "fr": "petit-déjeuner",
+        "tags": ["food"],
+        "image": "breakfast"
+      },
+      {
+        "term": "lunch",
+        "ar": "غداء",
+        "fr": "déjeuner",
+        "tags": ["food"],
+        "image": "lunch"
+      },
+      {
+        "term": "dinner",
+        "ar": "عشاء",
+        "fr": "dîner",
+        "tags": ["food"],
+        "image": "dinner"
+      },
+      {
+        "term": "meal",
+        "ar": "وجبة",
+        "fr": "repas",
+        "tags": ["food"],
+        "image": "meal"
+      },
+      {
+        "term": "menu",
+        "ar": "قائمة الطعام",
+        "fr": "menu",
+        "tags": ["food"],
+        "image": "menu"
+      },
+      {
+        "term": "order",
+        "ar": "يطلب",
+        "fr": "commander",
+        "tags": ["food"],
+        "image": "order"
+      },
+      {
+        "term": "dish",
+        "ar": "طبق",
+        "fr": "plat",
+        "tags": ["food"],
+        "image": "dish"
+      },
+      {
+        "term": "cup",
+        "ar": "فنجان",
+        "fr": "tasse",
+        "tags": ["food"],
+        "image": "cup"
+      },
+      {
+        "term": "glass",
+        "ar": "كأس",
+        "fr": "verre",
+        "tags": ["food"],
+        "image": "glass"
+      },
+      {
+        "term": "bottle",
+        "ar": "زجاجة",
+        "fr": "bouteille",
+        "tags": ["food"],
+        "image": "bottle"
+      },
+      {
+        "term": "diet",
+        "ar": "نظام غذائي",
+        "fr": "régime",
+        "tags": ["food"],
+        "image": "diet"
+      },
+      {
+        "term": "cooking",
+        "ar": "طبخ",
+        "fr": "cuisine",
+        "tags": ["food"],
+        "image": "cooking"
+      },
+      {
+        "term": "cook",
+        "ar": "يطبخ",
+        "fr": "cuisiner",
+        "tags": ["food"],
+        "image": "cook"
+      },
+      {
+        "term": "eat",
+        "ar": "يأكل",
+        "fr": "manger",
+        "tags": ["food"],
+        "image": "eat"
+      },
+      {
+        "term": "hungry",
+        "ar": "جائع",
+        "fr": "affamé",
+        "tags": ["food"],
+        "image": "hungry"
+      },
+      {
+        "term": "thirsty",
+        "ar": "عطشان",
+        "fr": "assoiffé",
+        "tags": ["food"],
+        "image": "thirsty"
+      },
+      {
+        "term": "delicious",
+        "ar": "لذيذ",
+        "fr": "délicieux",
+        "tags": ["food"],
+        "image": "delicious"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-travel",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Travel & transport",
+      "fr": "Anglais A1 · Voyages et transports",
+      "ar": "الإنجليزية A1 · السفر والمواصلات"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "travel",
+        "ar": "يسافر",
+        "fr": "voyager",
+        "tags": ["travel"],
+        "image": "travel"
+      },
+      {
+        "term": "trip",
+        "ar": "رحلة قصيرة",
+        "fr": "excursion",
+        "tags": ["travel"],
+        "image": "trip"
+      },
+      {
+        "term": "journey",
+        "ar": "رحلة",
+        "fr": "voyage",
+        "tags": ["travel"],
+        "image": "journey"
+      },
+      {
+        "term": "holiday",
+        "ar": "عطلة",
+        "fr": "vacances",
+        "tags": ["travel"],
+        "image": "holiday"
+      },
+      {
+        "term": "vacation",
+        "ar": "إجازة",
+        "fr": "vacances",
+        "tags": ["travel"],
+        "image": "vacation"
+      },
+      {
+        "term": "tourist",
+        "ar": "سائح",
+        "fr": "touriste",
+        "tags": ["travel"],
+        "image": "tourist"
+      },
+      {
+        "term": "visitor",
+        "ar": "زائر",
+        "fr": "visiteur",
+        "tags": ["travel"],
+        "image": "visitor"
+      },
+      {
+        "term": "passport",
+        "ar": "جواز سفر",
+        "fr": "passeport",
+        "tags": ["travel"],
+        "image": "passport"
+      },
+      {
+        "term": "ticket",
+        "ar": "تذكرة",
+        "fr": "billet",
+        "tags": ["travel"],
+        "image": "ticket"
+      },
+      {
+        "term": "map",
+        "ar": "خريطة",
+        "fr": "carte",
+        "tags": ["travel"],
+        "image": "map"
+      },
+      {
+        "term": "airport",
+        "ar": "مطار",
+        "fr": "aéroport",
+        "tags": ["travel"],
+        "image": "airport"
+      },
+      {
+        "term": "plane",
+        "ar": "طائرة",
+        "fr": "avion",
+        "tags": ["travel"],
+        "image": "plane"
+      },
+      {
+        "term": "flight",
+        "ar": "رحلة جوية",
+        "fr": "vol",
+        "tags": ["travel"],
+        "image": "flight"
+      },
+      {
+        "term": "fly",
+        "ar": "يطير",
+        "fr": "voler",
+        "tags": ["travel"],
+        "image": "fly"
+      },
+      {
+        "term": "train",
+        "ar": "قطار",
+        "fr": "train",
+        "tags": ["travel"],
+        "image": "train"
+      },
+      {
+        "term": "station",
+        "ar": "محطة",
+        "fr": "gare",
+        "tags": ["travel"],
+        "image": "station"
+      },
+      {
+        "term": "bus",
+        "ar": "حافلة",
+        "fr": "bus",
+        "tags": ["travel"],
+        "image": "bus"
+      },
+      {
+        "term": "taxi",
+        "ar": "سيارة أجرة",
+        "fr": "taxi",
+        "tags": ["travel"],
+        "image": "taxi"
+      },
+      {
+        "term": "car",
+        "ar": "سيارة",
+        "fr": "voiture",
+        "tags": ["travel"],
+        "image": "car"
+      },
+      {
+        "term": "driver",
+        "ar": "سائق",
+        "fr": "conducteur",
+        "tags": ["travel"],
+        "image": "driver"
+      },
+      {
+        "term": "drive",
+        "ar": "يقود",
+        "fr": "conduire",
+        "tags": ["travel"],
+        "image": "drive"
+      },
+      {
+        "term": "bicycle",
+        "ar": "دراجة هوائية",
+        "fr": "bicyclette",
+        "tags": ["travel"],
+        "image": "bicycle"
+      },
+      {
+        "term": "bike",
+        "ar": "دراجة",
+        "fr": "vélo",
+        "tags": ["travel"],
+        "image": "bike"
+      },
+      {
+        "term": "ride",
+        "ar": "يركب",
+        "fr": "faire du vélo",
+        "tags": ["travel"],
+        "image": "ride"
+      },
+      {
+        "term": "boat",
+        "ar": "قارب",
+        "fr": "bateau",
+        "tags": ["travel"],
+        "image": "boat"
+      },
+      {
+        "term": "traffic",
+        "ar": "حركة المرور",
+        "fr": "circulation",
+        "tags": ["travel"],
+        "image": "traffic"
+      },
+      {
+        "term": "hotel",
+        "ar": "فندق",
+        "fr": "hôtel",
+        "tags": ["travel"],
+        "image": "hotel"
+      },
+      {
+        "term": "country",
+        "ar": "بلد",
+        "fr": "pays",
+        "tags": ["travel"],
+        "image": "country"
+      },
+      {
+        "term": "world",
+        "ar": "عالم",
+        "fr": "monde",
+        "tags": ["travel"],
+        "image": "world"
+      },
+      {
+        "term": "kilometre",
+        "ar": "كيلومتر",
+        "fr": "kilomètre",
+        "tags": ["travel"],
+        "image": "kilometre"
+      },
+      {
+        "term": "mile",
+        "ar": "ميل",
+        "fr": "mile",
+        "tags": ["travel"]
+      },
+      {
+        "term": "arrive",
+        "ar": "يصل",
+        "fr": "arriver",
+        "tags": ["travel"],
+        "image": "arrive"
+      },
+      {
+        "term": "leave",
+        "ar": "يغادر",
+        "fr": "partir",
+        "tags": ["travel"],
+        "image": "leave"
+      },
+      {
+        "term": "visit",
+        "ar": "يزور",
+        "fr": "visiter",
+        "tags": ["travel"],
+        "image": "visit"
+      },
+      {
+        "term": "fast",
+        "ar": "سريع",
+        "fr": "rapide",
+        "tags": ["travel"],
+        "image": "fast"
+      },
+      {
+        "term": "slow",
+        "ar": "بطيء",
+        "fr": "lent",
+        "tags": ["travel"],
+        "image": "slow"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-city",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · City & places",
+      "fr": "Anglais A1 · La ville et les lieux",
+      "ar": "الإنجليزية A1 · المدينة والأماكن"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "city",
+        "ar": "مدينة",
+        "fr": "ville",
+        "tags": ["city"],
+        "image": "city"
+      },
+      {
+        "term": "town",
+        "ar": "بلدة",
+        "fr": "petite ville",
+        "tags": ["city"],
+        "image": "town"
+      },
+      {
+        "term": "village",
+        "ar": "قرية",
+        "fr": "village",
+        "tags": ["city"],
+        "image": "village"
+      },
+      {
+        "term": "capital",
+        "ar": "عاصمة",
+        "fr": "capitale",
+        "tags": ["city"],
+        "image": "capital"
+      },
+      {
+        "term": "street",
+        "ar": "شارع",
+        "fr": "rue",
+        "tags": ["city"],
+        "image": "street"
+      },
+      {
+        "term": "road",
+        "ar": "طريق",
+        "fr": "route",
+        "tags": ["city"],
+        "image": "road"
+      },
+      {
+        "term": "way",
+        "ar": "طريق",
+        "fr": "chemin",
+        "tags": ["city"],
+        "image": "way"
+      },
+      {
+        "term": "place",
+        "ar": "مكان",
+        "fr": "endroit",
+        "tags": ["city"],
+        "image": "place"
+      },
+      {
+        "term": "area",
+        "ar": "منطقة",
+        "fr": "quartier",
+        "tags": ["city"],
+        "image": "area"
+      },
+      {
+        "term": "centre",
+        "ar": "مركز",
+        "fr": "centre",
+        "tags": ["city"],
+        "image": "centre"
+      },
+      {
+        "term": "building",
+        "ar": "مبنى",
+        "fr": "bâtiment",
+        "tags": ["city"],
+        "image": "building"
+      },
+      {
+        "term": "bank",
+        "ar": "مصرف",
+        "fr": "banque",
+        "tags": ["city"],
+        "image": "bank"
+      },
+      {
+        "term": "bar",
+        "ar": "حانة",
+        "fr": "bar",
+        "tags": ["city"],
+        "image": "bar"
+      },
+      {
+        "term": "cafe",
+        "ar": "مقهى",
+        "fr": "café",
+        "tags": ["city"],
+        "image": "cafe"
+      },
+      {
+        "term": "restaurant",
+        "ar": "مطعم",
+        "fr": "restaurant",
+        "tags": ["city"],
+        "image": "restaurant"
+      },
+      {
+        "term": "cinema",
+        "ar": "سينما",
+        "fr": "cinéma",
+        "tags": ["city"],
+        "image": "cinema"
+      },
+      {
+        "term": "theatre",
+        "ar": "مسرح",
+        "fr": "théâtre",
+        "tags": ["city"],
+        "image": "theatre"
+      },
+      {
+        "term": "museum",
+        "ar": "متحف",
+        "fr": "musée",
+        "tags": ["city"],
+        "image": "museum"
+      },
+      {
+        "term": "library",
+        "ar": "مكتبة",
+        "fr": "bibliothèque",
+        "tags": ["city"],
+        "image": "library"
+      },
+      {
+        "term": "park",
+        "ar": "حديقة عامة",
+        "fr": "parc",
+        "tags": ["city"],
+        "image": "park"
+      },
+      {
+        "term": "police",
+        "ar": "شرطة",
+        "fr": "police",
+        "tags": ["city"],
+        "image": "police"
+      },
+      {
+        "term": "post",
+        "ar": "بريد",
+        "fr": "poste",
+        "tags": ["city"],
+        "image": "post"
+      },
+      {
+        "term": "north",
+        "ar": "شمال",
+        "fr": "nord",
+        "tags": ["city"],
+        "image": "north"
+      },
+      {
+        "term": "south",
+        "ar": "جنوب",
+        "fr": "sud",
+        "tags": ["city"],
+        "image": "south"
+      },
+      {
+        "term": "east",
+        "ar": "شرق",
+        "fr": "est",
+        "tags": ["city"],
+        "image": "east"
+      },
+      {
+        "term": "west",
+        "ar": "غرب",
+        "fr": "ouest",
+        "tags": ["city"],
+        "image": "west"
+      },
+      {
+        "term": "left",
+        "ar": "يسار",
+        "fr": "gauche",
+        "tags": ["city"],
+        "image": "left"
+      },
+      {
+        "term": "right",
+        "ar": "يمين",
+        "fr": "droite",
+        "tags": ["city"],
+        "image": "right"
+      },
+      {
+        "term": "front",
+        "ar": "أمام",
+        "fr": "devant",
+        "tags": ["city"],
+        "image": "front"
+      },
+      {
+        "term": "here",
+        "ar": "هنا",
+        "fr": "ici",
+        "tags": ["city"],
+        "image": "here"
+      },
+      {
+        "term": "there",
+        "ar": "هناك",
+        "fr": "là-bas",
+        "tags": ["city"],
+        "image": "there"
+      },
+      {
+        "term": "far",
+        "ar": "بعيد",
+        "fr": "loin",
+        "tags": ["city"],
+        "image": "far"
+      },
+      {
+        "term": "near",
+        "ar": "قريب",
+        "fr": "près",
+        "tags": ["city"],
+        "image": "near"
+      },
+      {
+        "term": "next to",
+        "ar": "بجانب",
+        "fr": "à côté de",
+        "tags": ["city"],
+        "image": "next-to"
+      },
+      {
+        "term": "outside",
+        "ar": "خارج",
+        "fr": "dehors",
+        "tags": ["city"],
+        "image": "outside"
+      },
+      {
+        "term": "up",
+        "ar": "أعلى",
+        "fr": "en haut",
+        "tags": ["city"],
+        "image": "up"
+      },
+      {
+        "term": "down",
+        "ar": "أسفل",
+        "fr": "en bas",
+        "tags": ["city"],
+        "image": "down"
+      },
+      {
+        "term": "away",
+        "ar": "بعيدًا",
+        "fr": "loin",
+        "tags": ["city"],
+        "image": "away"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-home",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Home",
+      "fr": "Anglais A1 · La maison",
+      "ar": "الإنجليزية A1 · البيت"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "home",
+        "ar": "منزل",
+        "fr": "maison",
+        "tags": ["home"],
+        "image": "home"
+      },
+      {
+        "term": "house",
+        "ar": "بيت",
+        "fr": "maison",
+        "tags": ["home"],
+        "image": "house"
+      },
+      {
+        "term": "flat",
+        "ar": "شقة",
+        "fr": "appartement",
+        "tags": ["home"],
+        "image": "flat"
+      },
+      {
+        "term": "apartment",
+        "ar": "شقة",
+        "fr": "appartement",
+        "tags": ["home"],
+        "image": "apartment"
+      },
+      {
+        "term": "address",
+        "ar": "عنوان",
+        "fr": "adresse",
+        "tags": ["home"],
+        "image": "address"
+      },
+      {
+        "term": "room",
+        "ar": "غرفة",
+        "fr": "pièce",
+        "tags": ["home"],
+        "image": "room"
+      },
+      {
+        "term": "bedroom",
+        "ar": "غرفة النوم",
+        "fr": "chambre",
+        "tags": ["home"],
+        "image": "bedroom"
+      },
+      {
+        "term": "bathroom",
+        "ar": "حمّام",
+        "fr": "salle de bain",
+        "tags": ["home"],
+        "image": "bathroom"
+      },
+      {
+        "term": "kitchen",
+        "ar": "مطبخ",
+        "fr": "cuisine",
+        "tags": ["home"],
+        "image": "kitchen"
+      },
+      {
+        "term": "garden",
+        "ar": "حديقة",
+        "fr": "jardin",
+        "tags": ["home"],
+        "image": "garden"
+      },
+      {
+        "term": "door",
+        "ar": "باب",
+        "fr": "porte",
+        "tags": ["home"],
+        "image": "door"
+      },
+      {
+        "term": "window",
+        "ar": "نافذة",
+        "fr": "fenêtre",
+        "tags": ["home"],
+        "image": "window"
+      },
+      {
+        "term": "wall",
+        "ar": "جدار",
+        "fr": "mur",
+        "tags": ["home"],
+        "image": "wall"
+      },
+      {
+        "term": "floor",
+        "ar": "أرضية",
+        "fr": "sol",
+        "tags": ["home"]
+      },
+      {
+        "term": "table",
+        "ar": "طاولة",
+        "fr": "table",
+        "tags": ["home"],
+        "image": "table"
+      },
+      {
+        "term": "chair",
+        "ar": "كرسي",
+        "fr": "chaise",
+        "tags": ["home"],
+        "image": "chair"
+      },
+      {
+        "term": "bed",
+        "ar": "سرير",
+        "fr": "lit",
+        "tags": ["home"],
+        "image": "bed"
+      },
+      {
+        "term": "bath",
+        "ar": "حوض الاستحمام",
+        "fr": "baignoire",
+        "tags": ["home"],
+        "image": "bath"
+      },
+      {
+        "term": "shower",
+        "ar": "دُش",
+        "fr": "douche",
+        "tags": ["home"],
+        "image": "shower"
+      },
+      {
+        "term": "toilet",
+        "ar": "مرحاض",
+        "fr": "toilettes",
+        "tags": ["home"],
+        "image": "toilet"
+      },
+      {
+        "term": "key",
+        "ar": "مفتاح",
+        "fr": "clé",
+        "tags": ["home"],
+        "image": "key"
+      },
+      {
+        "term": "light",
+        "ar": "ضوء",
+        "fr": "lumière",
+        "tags": ["home"],
+        "image": "light"
+      },
+      {
+        "term": "box",
+        "ar": "صندوق",
+        "fr": "boîte",
+        "tags": ["home"],
+        "image": "box"
+      },
+      {
+        "term": "upstairs",
+        "ar": "في الطابق العلوي",
+        "fr": "en haut",
+        "tags": ["home"],
+        "image": "upstairs"
+      },
+      {
+        "term": "downstairs",
+        "ar": "في الطابق السفلي",
+        "fr": "en bas",
+        "tags": ["home"],
+        "image": "downstairs"
+      },
+      {
+        "term": "live",
+        "ar": "يسكن",
+        "fr": "habiter",
+        "tags": ["home"],
+        "image": "live"
+      },
+      {
+        "term": "sleep",
+        "ar": "ينام",
+        "fr": "dormir",
+        "tags": ["home"],
+        "image": "sleep"
+      },
+      {
+        "term": "wake",
+        "ar": "يستيقظ",
+        "fr": "se réveiller",
+        "tags": ["home"],
+        "image": "wake"
+      },
+      {
+        "term": "wash",
+        "ar": "يغسل",
+        "fr": "laver",
+        "tags": ["home"],
+        "image": "wash"
+      },
+      {
+        "term": "clean",
+        "ar": "نظيف",
+        "fr": "propre",
+        "tags": ["home"],
+        "image": "clean"
+      },
+      {
+        "term": "dirty",
+        "ar": "متسخ",
+        "fr": "sale",
+        "tags": ["home"],
+        "image": "dirty"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-body",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Body & health",
+      "fr": "Anglais A1 · Le corps et la santé",
+      "ar": "الإنجليزية A1 · الجسم والصحة"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "body",
+        "ar": "جسم",
+        "fr": "corps",
+        "tags": ["body"],
+        "image": "body"
+      },
+      {
+        "term": "head",
+        "ar": "رأس",
+        "fr": "tête",
+        "tags": ["body"],
+        "image": "head"
+      },
+      {
+        "term": "face",
+        "ar": "وجه",
+        "fr": "visage",
+        "tags": ["body"],
+        "image": "face"
+      },
+      {
+        "term": "eye",
+        "ar": "عين",
+        "fr": "œil",
+        "tags": ["body"],
+        "image": "eye"
+      },
+      {
+        "term": "ear",
+        "ar": "أذن",
+        "fr": "oreille",
+        "tags": ["body"],
+        "image": "ear"
+      },
+      {
+        "term": "nose",
+        "ar": "أنف",
+        "fr": "nez",
+        "tags": ["body"],
+        "image": "nose"
+      },
+      {
+        "term": "mouth",
+        "ar": "فم",
+        "fr": "bouche",
+        "tags": ["body"],
+        "image": "mouth"
+      },
+      {
+        "term": "tooth",
+        "ar": "سن",
+        "fr": "dent",
+        "tags": ["body"],
+        "image": "tooth"
+      },
+      {
+        "term": "hair",
+        "ar": "شعر",
+        "fr": "cheveux",
+        "tags": ["body"],
+        "image": "hair"
+      },
+      {
+        "term": "arm",
+        "ar": "ذراع",
+        "fr": "bras",
+        "tags": ["body"],
+        "image": "arm"
+      },
+      {
+        "term": "hand",
+        "ar": "يد",
+        "fr": "main",
+        "tags": ["body"],
+        "image": "hand"
+      },
+      {
+        "term": "leg",
+        "ar": "ساق",
+        "fr": "jambe",
+        "tags": ["body"],
+        "image": "leg"
+      },
+      {
+        "term": "foot",
+        "ar": "قدم",
+        "fr": "pied",
+        "tags": ["body"],
+        "image": "foot"
+      },
+      {
+        "term": "back",
+        "ar": "ظهر",
+        "fr": "dos",
+        "tags": ["body"],
+        "image": "back"
+      },
+      {
+        "term": "health",
+        "ar": "صحة",
+        "fr": "santé",
+        "tags": ["body"],
+        "image": "health"
+      },
+      {
+        "term": "healthy",
+        "ar": "صحي",
+        "fr": "en bonne santé",
+        "tags": ["body"],
+        "image": "healthy"
+      },
+      {
+        "term": "sick",
+        "ar": "مريض",
+        "fr": "malade",
+        "tags": ["body"],
+        "image": "sick"
+      },
+      {
+        "term": "doctor",
+        "ar": "طبيب",
+        "fr": "médecin",
+        "tags": ["body"],
+        "image": "doctor"
+      },
+      {
+        "term": "nurse",
+        "ar": "ممرض",
+        "fr": "infirmier",
+        "tags": ["body"],
+        "image": "nurse"
+      },
+      {
+        "term": "hospital",
+        "ar": "مستشفى",
+        "fr": "hôpital",
+        "tags": ["body"],
+        "image": "hospital"
+      },
+      {
+        "term": "fat",
+        "ar": "سمين",
+        "fr": "gros",
+        "tags": ["body"],
+        "image": "fat"
+      },
+      {
+        "term": "tall",
+        "ar": "طويل",
+        "fr": "grand",
+        "tags": ["body"],
+        "image": "tall"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-clothes",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Clothes & colours",
+      "fr": "Anglais A1 · Vêtements et couleurs",
+      "ar": "الإنجليزية A1 · الملابس والألوان"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "clothes",
+        "ar": "ملابس",
+        "fr": "vêtements",
+        "tags": ["clothes"],
+        "image": "clothes"
+      },
+      {
+        "term": "shirt",
+        "ar": "قميص",
+        "fr": "chemise",
+        "tags": ["clothes"],
+        "image": "shirt"
+      },
+      {
+        "term": "T-shirt",
+        "ar": "قميص قصير الأكمام",
+        "fr": "tee-shirt",
+        "tags": ["clothes"],
+        "image": "t-shirt"
+      },
+      {
+        "term": "trousers",
+        "ar": "بنطال",
+        "fr": "pantalon",
+        "tags": ["clothes"],
+        "image": "trousers"
+      },
+      {
+        "term": "jeans",
+        "ar": "جينز",
+        "fr": "jean",
+        "tags": ["clothes"],
+        "image": "jeans"
+      },
+      {
+        "term": "dress",
+        "ar": "فستان",
+        "fr": "robe",
+        "tags": ["clothes"],
+        "image": "dress"
+      },
+      {
+        "term": "skirt",
+        "ar": "تنورة",
+        "fr": "jupe",
+        "tags": ["clothes"],
+        "image": "skirt"
+      },
+      {
+        "term": "sweater",
+        "ar": "كنزة",
+        "fr": "pull",
+        "tags": ["clothes"],
+        "image": "sweater"
+      },
+      {
+        "term": "jacket",
+        "ar": "سترة",
+        "fr": "veste",
+        "tags": ["clothes"],
+        "image": "jacket"
+      },
+      {
+        "term": "coat",
+        "ar": "معطف",
+        "fr": "manteau",
+        "tags": ["clothes"],
+        "image": "coat"
+      },
+      {
+        "term": "hat",
+        "ar": "قبعة",
+        "fr": "chapeau",
+        "tags": ["clothes"],
+        "image": "hat"
+      },
+      {
+        "term": "shoe",
+        "ar": "حذاء",
+        "fr": "chaussure",
+        "tags": ["clothes"],
+        "image": "shoe"
+      },
+      {
+        "term": "boot",
+        "ar": "جزمة",
+        "fr": "botte",
+        "tags": ["clothes"],
+        "image": "boot"
+      },
+      {
+        "term": "umbrella",
+        "ar": "مظلة",
+        "fr": "parapluie",
+        "tags": ["clothes"],
+        "image": "umbrella"
+      },
+      {
+        "term": "style",
+        "ar": "أسلوب",
+        "fr": "style",
+        "tags": ["clothes"],
+        "image": "style"
+      },
+      {
+        "term": "wear",
+        "ar": "يرتدي",
+        "fr": "porter",
+        "tags": ["clothes"],
+        "image": "wear"
+      },
+      {
+        "term": "colour",
+        "ar": "لون",
+        "fr": "couleur",
+        "tags": ["clothes"],
+        "image": "colour"
+      },
+      {
+        "term": "red",
+        "ar": "أحمر",
+        "fr": "rouge",
+        "tags": ["clothes"],
+        "image": "red"
+      },
+      {
+        "term": "blue",
+        "ar": "أزرق",
+        "fr": "bleu",
+        "tags": ["clothes"],
+        "image": "blue"
+      },
+      {
+        "term": "green",
+        "ar": "أخضر",
+        "fr": "vert",
+        "tags": ["clothes"],
+        "image": "green"
+      },
+      {
+        "term": "yellow",
+        "ar": "أصفر",
+        "fr": "jaune",
+        "tags": ["clothes"],
+        "image": "yellow"
+      },
+      {
+        "term": "black",
+        "ar": "أسود",
+        "fr": "noir",
+        "tags": ["clothes"],
+        "image": "black"
+      },
+      {
+        "term": "white",
+        "ar": "أبيض",
+        "fr": "blanc",
+        "tags": ["clothes"],
+        "image": "white"
+      },
+      {
+        "term": "brown",
+        "ar": "بني",
+        "fr": "marron",
+        "tags": ["clothes"],
+        "image": "brown"
+      },
+      {
+        "term": "grey",
+        "ar": "رمادي",
+        "fr": "gris",
+        "tags": ["clothes"],
+        "image": "grey"
+      },
+      {
+        "term": "pink",
+        "ar": "وردي",
+        "fr": "rose",
+        "tags": ["clothes"],
+        "image": "pink"
+      },
+      {
+        "term": "purple",
+        "ar": "بنفسجي",
+        "fr": "violet",
+        "tags": ["clothes"],
+        "image": "purple"
+      },
+      {
+        "term": "blonde",
+        "ar": "أشقر",
+        "fr": "blond",
+        "tags": ["clothes"],
+        "image": "blonde"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-shopping",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Shopping & money",
+      "fr": "Anglais A1 · Achats et argent",
+      "ar": "الإنجليزية A1 · التسوق والمال"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "shop",
+        "ar": "متجر",
+        "fr": "magasin",
+        "tags": ["shopping"],
+        "image": "shop"
+      },
+      {
+        "term": "shopping",
+        "ar": "تسوق",
+        "fr": "courses",
+        "tags": ["shopping"],
+        "image": "shopping"
+      },
+      {
+        "term": "supermarket",
+        "ar": "سوبرماركت",
+        "fr": "supermarché",
+        "tags": ["shopping"],
+        "image": "supermarket"
+      },
+      {
+        "term": "market",
+        "ar": "سوق",
+        "fr": "marché",
+        "tags": ["shopping"],
+        "image": "market"
+      },
+      {
+        "term": "customer",
+        "ar": "زبون",
+        "fr": "client",
+        "tags": ["shopping"],
+        "image": "customer"
+      },
+      {
+        "term": "product",
+        "ar": "منتج",
+        "fr": "produit",
+        "tags": ["shopping"],
+        "image": "product"
+      },
+      {
+        "term": "price",
+        "ar": "سعر",
+        "fr": "prix",
+        "tags": ["shopping"],
+        "image": "price"
+      },
+      {
+        "term": "cost",
+        "ar": "يكلّف",
+        "fr": "coûter",
+        "tags": ["shopping"],
+        "image": "cost"
+      },
+      {
+        "term": "bill",
+        "ar": "فاتورة",
+        "fr": "addition",
+        "tags": ["shopping"],
+        "image": "bill"
+      },
+      {
+        "term": "card",
+        "ar": "بطاقة",
+        "fr": "carte",
+        "tags": ["shopping"],
+        "image": "card"
+      },
+      {
+        "term": "bag",
+        "ar": "حقيبة",
+        "fr": "sac",
+        "tags": ["shopping"],
+        "image": "bag"
+      },
+      {
+        "term": "money",
+        "ar": "مال",
+        "fr": "argent",
+        "tags": ["shopping"],
+        "image": "money"
+      },
+      {
+        "term": "cent",
+        "ar": "سنت",
+        "fr": "centime",
+        "tags": ["shopping"],
+        "image": "cent"
+      },
+      {
+        "term": "euro",
+        "ar": "يورو",
+        "fr": "euro",
+        "tags": ["shopping"],
+        "image": "euro"
+      },
+      {
+        "term": "dollar",
+        "ar": "دولار",
+        "fr": "dollar",
+        "tags": ["shopping"],
+        "image": "dollar"
+      },
+      {
+        "term": "pound",
+        "ar": "جنيه",
+        "fr": "livre",
+        "tags": ["shopping"],
+        "image": "pound"
+      },
+      {
+        "term": "buy",
+        "ar": "يشتري",
+        "fr": "acheter",
+        "tags": ["shopping"],
+        "image": "buy"
+      },
+      {
+        "term": "sell",
+        "ar": "يبيع",
+        "fr": "vendre",
+        "tags": ["shopping"],
+        "image": "sell"
+      },
+      {
+        "term": "pay",
+        "ar": "يدفع",
+        "fr": "payer",
+        "tags": ["shopping"],
+        "image": "pay"
+      },
+      {
+        "term": "spend",
+        "ar": "ينفق",
+        "fr": "dépenser",
+        "tags": ["shopping"],
+        "image": "spend"
+      },
+      {
+        "term": "cheap",
+        "ar": "رخيص",
+        "fr": "bon marché",
+        "tags": ["shopping"],
+        "image": "cheap"
+      },
+      {
+        "term": "expensive",
+        "ar": "غالٍ",
+        "fr": "cher",
+        "tags": ["shopping"],
+        "image": "expensive"
+      },
+      {
+        "term": "free",
+        "ar": "مجاني",
+        "fr": "gratuit",
+        "tags": ["shopping"],
+        "image": "free"
+      },
+      {
+        "term": "rich",
+        "ar": "غني",
+        "fr": "riche",
+        "tags": ["shopping"],
+        "image": "rich"
+      },
+      {
+        "term": "poor",
+        "ar": "فقير",
+        "fr": "pauvre",
+        "tags": ["shopping"],
+        "image": "poor"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-school",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · School & learning",
+      "fr": "Anglais A1 · L'école et l'apprentissage",
+      "ar": "الإنجليزية A1 · المدرسة والتعلم"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "school",
+        "ar": "مدرسة",
+        "fr": "école",
+        "tags": ["school"],
+        "image": "school"
+      },
+      {
+        "term": "class",
+        "ar": "صف",
+        "fr": "classe",
+        "tags": ["school"],
+        "image": "class"
+      },
+      {
+        "term": "classroom",
+        "ar": "قاعة الدرس",
+        "fr": "salle de classe",
+        "tags": ["school"],
+        "image": "classroom"
+      },
+      {
+        "term": "teacher",
+        "ar": "معلم",
+        "fr": "professeur",
+        "tags": ["school"],
+        "image": "teacher"
+      },
+      {
+        "term": "student",
+        "ar": "طالب",
+        "fr": "élève",
+        "tags": ["school"],
+        "image": "student"
+      },
+      {
+        "term": "lesson",
+        "ar": "درس",
+        "fr": "leçon",
+        "tags": ["school"],
+        "image": "lesson"
+      },
+      {
+        "term": "course",
+        "ar": "دورة",
+        "fr": "cours",
+        "tags": ["school"],
+        "image": "course"
+      },
+      {
+        "term": "college",
+        "ar": "كلية",
+        "fr": "établissement d’enseignement supérieur",
+        "tags": ["school"],
+        "image": "college"
+      },
+      {
+        "term": "university",
+        "ar": "جامعة",
+        "fr": "université",
+        "tags": ["school"],
+        "image": "university"
+      },
+      {
+        "term": "homework",
+        "ar": "واجب منزلي",
+        "fr": "devoirs",
+        "tags": ["school"],
+        "image": "homework"
+      },
+      {
+        "term": "exam",
+        "ar": "امتحان",
+        "fr": "examen",
+        "tags": ["school"],
+        "image": "exam"
+      },
+      {
+        "term": "test",
+        "ar": "اختبار",
+        "fr": "test",
+        "tags": ["school"],
+        "image": "test"
+      },
+      {
+        "term": "exercise",
+        "ar": "تمرين",
+        "fr": "exercice",
+        "tags": ["school"],
+        "image": "exercise"
+      },
+      {
+        "term": "practice",
+        "ar": "ممارسة",
+        "fr": "entraînement",
+        "tags": ["school"]
+      },
+      {
+        "term": "book",
+        "ar": "كتاب",
+        "fr": "livre",
+        "tags": ["school"],
+        "image": "book"
+      },
+      {
+        "term": "dictionary",
+        "ar": "قاموس",
+        "fr": "dictionnaire",
+        "tags": ["school"],
+        "image": "dictionary"
+      },
+      {
+        "term": "pen",
+        "ar": "قلم",
+        "fr": "stylo",
+        "tags": ["school"],
+        "image": "pen"
+      },
+      {
+        "term": "pencil",
+        "ar": "قلم رصاص",
+        "fr": "crayon",
+        "tags": ["school"],
+        "image": "pencil"
+      },
+      {
+        "term": "paper",
+        "ar": "ورق",
+        "fr": "papier",
+        "tags": ["school"],
+        "image": "paper"
+      },
+      {
+        "term": "desk",
+        "ar": "مكتب",
+        "fr": "bureau",
+        "tags": ["school"],
+        "image": "desk"
+      },
+      {
+        "term": "page",
+        "ar": "صفحة",
+        "fr": "page",
+        "tags": ["school"],
+        "image": "page"
+      },
+      {
+        "term": "note",
+        "ar": "ملاحظة",
+        "fr": "note",
+        "tags": ["school"],
+        "image": "note"
+      },
+      {
+        "term": "list",
+        "ar": "قائمة",
+        "fr": "liste",
+        "tags": ["school"],
+        "image": "list"
+      },
+      {
+        "term": "word",
+        "ar": "كلمة",
+        "fr": "mot",
+        "tags": ["school"],
+        "image": "word"
+      },
+      {
+        "term": "sentence",
+        "ar": "جملة",
+        "fr": "phrase",
+        "tags": ["school"]
+      },
+      {
+        "term": "phrase",
+        "ar": "عبارة",
+        "fr": "expression",
+        "tags": ["school"]
+      },
+      {
+        "term": "paragraph",
+        "ar": "فقرة",
+        "fr": "paragraphe",
+        "tags": ["school"]
+      },
+      {
+        "term": "text",
+        "ar": "نص",
+        "fr": "texte",
+        "tags": ["school"]
+      },
+      {
+        "term": "letter",
+        "ar": "رسالة",
+        "fr": "lettre",
+        "tags": ["school"],
+        "image": "letter"
+      },
+      {
+        "term": "title",
+        "ar": "عنوان",
+        "fr": "titre",
+        "tags": ["school"]
+      },
+      {
+        "term": "topic",
+        "ar": "موضوع",
+        "fr": "sujet",
+        "tags": ["school"]
+      },
+      {
+        "term": "subject",
+        "ar": "مادة دراسية",
+        "fr": "matière",
+        "tags": ["school"]
+      },
+      {
+        "term": "language",
+        "ar": "لغة",
+        "fr": "langue",
+        "tags": ["school"],
+        "image": "language"
+      },
+      {
+        "term": "spelling",
+        "ar": "تهجئة",
+        "fr": "orthographe",
+        "tags": ["school"]
+      },
+      {
+        "term": "reading",
+        "ar": "قراءة",
+        "fr": "lecture",
+        "tags": ["school"],
+        "image": "reading"
+      },
+      {
+        "term": "writing",
+        "ar": "كتابة",
+        "fr": "écriture",
+        "tags": ["school"],
+        "image": "writing"
+      },
+      {
+        "term": "reader",
+        "ar": "قارئ",
+        "fr": "lecteur",
+        "tags": ["school"],
+        "image": "reader"
+      },
+      {
+        "term": "question",
+        "ar": "سؤال",
+        "fr": "question",
+        "tags": ["school"],
+        "image": "question"
+      },
+      {
+        "term": "answer",
+        "ar": "جواب",
+        "fr": "réponse",
+        "tags": ["school"],
+        "image": "answer"
+      },
+      {
+        "term": "example",
+        "ar": "مثال",
+        "fr": "exemple",
+        "tags": ["school"]
+      },
+      {
+        "term": "mistake",
+        "ar": "خطأ",
+        "fr": "erreur",
+        "tags": ["school"],
+        "image": "mistake"
+      },
+      {
+        "term": "meaning",
+        "ar": "معنى",
+        "fr": "sens",
+        "tags": ["school"],
+        "image": "meaning"
+      },
+      {
+        "term": "idea",
+        "ar": "فكرة",
+        "fr": "idée",
+        "tags": ["school"],
+        "image": "idea"
+      },
+      {
+        "term": "fact",
+        "ar": "حقيقة",
+        "fr": "fait",
+        "tags": ["school"]
+      },
+      {
+        "term": "opinion",
+        "ar": "رأي",
+        "fr": "opinion",
+        "tags": ["school"],
+        "image": "opinion"
+      },
+      {
+        "term": "reason",
+        "ar": "سبب",
+        "fr": "raison",
+        "tags": ["school"]
+      },
+      {
+        "term": "result",
+        "ar": "نتيجة",
+        "fr": "résultat",
+        "tags": ["school"]
+      },
+      {
+        "term": "point",
+        "ar": "نقطة",
+        "fr": "point",
+        "tags": ["school"]
+      },
+      {
+        "term": "rule",
+        "ar": "قاعدة",
+        "fr": "règle",
+        "tags": ["school"]
+      },
+      {
+        "term": "chart",
+        "ar": "رسم بياني",
+        "fr": "graphique",
+        "tags": ["school"],
+        "image": "chart"
+      },
+      {
+        "term": "line",
+        "ar": "سطر",
+        "fr": "ligne",
+        "tags": ["school"]
+      },
+      {
+        "term": "section",
+        "ar": "قسم",
+        "fr": "section",
+        "tags": ["school"]
+      },
+      {
+        "term": "statement",
+        "ar": "عبارة",
+        "fr": "déclaration",
+        "tags": ["school"]
+      },
+      {
+        "term": "description",
+        "ar": "وصف",
+        "fr": "description",
+        "tags": ["school"]
+      },
+      {
+        "term": "dialogue",
+        "ar": "حوار",
+        "fr": "dialogue",
+        "tags": ["school"],
+        "image": "dialogue"
+      },
+      {
+        "term": "detail",
+        "ar": "تفصيل",
+        "fr": "détail",
+        "tags": ["school"],
+        "image": "detail"
+      },
+      {
+        "term": "difference",
+        "ar": "فرق",
+        "fr": "différence",
+        "tags": ["school"]
+      },
+      {
+        "term": "conversation",
+        "ar": "محادثة",
+        "fr": "conversation",
+        "tags": ["school"],
+        "image": "conversation"
+      },
+      {
+        "term": "advice",
+        "ar": "نصيحة",
+        "fr": "conseil",
+        "tags": ["school"],
+        "image": "advice"
+      },
+      {
+        "term": "article",
+        "ar": "مقال",
+        "fr": "article",
+        "tags": ["school"],
+        "image": "article"
+      },
+      {
+        "term": "science",
+        "ar": "علم",
+        "fr": "science",
+        "tags": ["school"],
+        "image": "science"
+      },
+      {
+        "term": "history",
+        "ar": "تاريخ",
+        "fr": "histoire",
+        "tags": ["school"],
+        "image": "history"
+      },
+      {
+        "term": "geography",
+        "ar": "جغرافيا",
+        "fr": "géographie",
+        "tags": ["school"],
+        "image": "geography"
+      },
+      {
+        "term": "study",
+        "ar": "يدرس",
+        "fr": "étudier",
+        "tags": ["school"],
+        "image": "study"
+      },
+      {
+        "term": "learn",
+        "ar": "يتعلم",
+        "fr": "apprendre",
+        "tags": ["school"],
+        "image": "learn"
+      },
+      {
+        "term": "teach",
+        "ar": "يعلّم",
+        "fr": "enseigner",
+        "tags": ["school"],
+        "image": "teach"
+      },
+      {
+        "term": "read",
+        "ar": "يقرأ",
+        "fr": "lire",
+        "tags": ["school"],
+        "image": "read"
+      },
+      {
+        "term": "write",
+        "ar": "يكتب",
+        "fr": "écrire",
+        "tags": ["school"],
+        "image": "write"
+      },
+      {
+        "term": "spell",
+        "ar": "يتهجى",
+        "fr": "épeler",
+        "tags": ["school"]
+      },
+      {
+        "term": "explain",
+        "ar": "يشرح",
+        "fr": "expliquer",
+        "tags": ["school"],
+        "image": "explain"
+      },
+      {
+        "term": "repeat",
+        "ar": "يكرر",
+        "fr": "répéter",
+        "tags": ["school"],
+        "image": "repeat"
+      },
+      {
+        "term": "describe",
+        "ar": "يصف",
+        "fr": "décrire",
+        "tags": ["school"]
+      },
+      {
+        "term": "compare",
+        "ar": "يقارن",
+        "fr": "comparer",
+        "tags": ["school"],
+        "image": "compare"
+      },
+      {
+        "term": "discuss",
+        "ar": "يناقش",
+        "fr": "discuter",
+        "tags": ["school"],
+        "image": "discuss"
+      },
+      {
+        "term": "ask",
+        "ar": "يسأل",
+        "fr": "demander",
+        "tags": ["school"],
+        "image": "ask"
+      },
+      {
+        "term": "correct",
+        "ar": "صحيح",
+        "fr": "correct",
+        "tags": ["school"],
+        "image": "correct"
+      },
+      {
+        "term": "wrong",
+        "ar": "خاطئ",
+        "fr": "faux",
+        "tags": ["school"],
+        "image": "wrong"
+      },
+      {
+        "term": "easy",
+        "ar": "سهل",
+        "fr": "facile",
+        "tags": ["school"],
+        "image": "easy"
+      },
+      {
+        "term": "difficult",
+        "ar": "صعب",
+        "fr": "difficile",
+        "tags": ["school"],
+        "image": "difficult"
+      },
+      {
+        "term": "practise",
+        "ar": "يتدرب",
+        "fr": "s’entraîner",
+        "tags": ["school"],
+        "image": "practise"
+      },
+      {
+        "term": "form",
+        "ar": "استمارة",
+        "fr": "formulaire",
+        "tags": ["school"]
+      },
+      {
+        "term": "problem",
+        "ar": "مشكلة",
+        "fr": "problème",
+        "tags": ["school"],
+        "image": "problem"
+      },
+      {
+        "term": "situation",
+        "ar": "موقف",
+        "fr": "situation",
+        "tags": ["school"]
+      }
+    ]
+  },
+  {
+    "id": "en-a1-work",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Work & jobs",
+      "fr": "Anglais A1 · Le travail et les métiers",
+      "ar": "الإنجليزية A1 · العمل والمهن"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "work",
+        "ar": "يعمل",
+        "fr": "travailler",
+        "tags": ["work"],
+        "image": "work"
+      },
+      {
+        "term": "job",
+        "ar": "وظيفة",
+        "fr": "emploi",
+        "tags": ["work"],
+        "image": "job"
+      },
+      {
+        "term": "worker",
+        "ar": "عامل",
+        "fr": "travailleur",
+        "tags": ["work"],
+        "image": "worker"
+      },
+      {
+        "term": "office",
+        "ar": "مكتب",
+        "fr": "bureau",
+        "tags": ["work"],
+        "image": "office"
+      },
+      {
+        "term": "company",
+        "ar": "شركة",
+        "fr": "entreprise",
+        "tags": ["work"],
+        "image": "company"
+      },
+      {
+        "term": "business",
+        "ar": "أعمال",
+        "fr": "affaires",
+        "tags": ["work"],
+        "image": "business"
+      },
+      {
+        "term": "career",
+        "ar": "مسيرة مهنية",
+        "fr": "carrière",
+        "tags": ["work"],
+        "image": "career"
+      },
+      {
+        "term": "meeting",
+        "ar": "اجتماع",
+        "fr": "réunion",
+        "tags": ["work"],
+        "image": "meeting"
+      },
+      {
+        "term": "interview",
+        "ar": "مقابلة",
+        "fr": "entretien",
+        "tags": ["work"],
+        "image": "interview"
+      },
+      {
+        "term": "project",
+        "ar": "مشروع",
+        "fr": "projet",
+        "tags": ["work"],
+        "image": "project"
+      },
+      {
+        "term": "plan",
+        "ar": "خطة",
+        "fr": "plan",
+        "tags": ["work"],
+        "image": "plan"
+      },
+      {
+        "term": "report",
+        "ar": "تقرير",
+        "fr": "rapport",
+        "tags": ["work"],
+        "image": "report"
+      },
+      {
+        "term": "skill",
+        "ar": "مهارة",
+        "fr": "compétence",
+        "tags": ["work"],
+        "image": "skill"
+      },
+      {
+        "term": "success",
+        "ar": "نجاح",
+        "fr": "succès",
+        "tags": ["work"],
+        "image": "success"
+      },
+      {
+        "term": "artist",
+        "ar": "فنان",
+        "fr": "artiste",
+        "tags": ["work"],
+        "image": "artist"
+      },
+      {
+        "term": "writer",
+        "ar": "كاتب",
+        "fr": "écrivain",
+        "tags": ["work"],
+        "image": "writer"
+      },
+      {
+        "term": "scientist",
+        "ar": "عالِم",
+        "fr": "scientifique",
+        "tags": ["work"],
+        "image": "scientist"
+      },
+      {
+        "term": "farmer",
+        "ar": "مزارع",
+        "fr": "agriculteur",
+        "tags": ["work"],
+        "image": "farmer"
+      },
+      {
+        "term": "waiter",
+        "ar": "نادل",
+        "fr": "serveur",
+        "tags": ["work"],
+        "image": "waiter"
+      },
+      {
+        "term": "model",
+        "ar": "عارض أزياء",
+        "fr": "mannequin",
+        "tags": ["work"],
+        "image": "model"
+      },
+      {
+        "term": "design",
+        "ar": "تصميم",
+        "fr": "design",
+        "tags": ["work"],
+        "image": "design"
+      },
+      {
+        "term": "busy",
+        "ar": "مشغول",
+        "fr": "occupé",
+        "tags": ["work"],
+        "image": "busy"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-freetime",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Free time, sport & culture",
+      "fr": "Anglais A1 · Loisirs, sport et culture",
+      "ar": "الإنجليزية A1 · الترفيه والرياضة والثقافة"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "hobby",
+        "ar": "هواية",
+        "fr": "passe-temps",
+        "tags": ["freetime"],
+        "image": "hobby"
+      },
+      {
+        "term": "fun",
+        "ar": "متعة",
+        "fr": "amusement",
+        "tags": ["freetime"],
+        "image": "fun"
+      },
+      {
+        "term": "party",
+        "ar": "حفلة",
+        "fr": "fête",
+        "tags": ["freetime"],
+        "image": "party"
+      },
+      {
+        "term": "festival",
+        "ar": "مهرجان",
+        "fr": "festival",
+        "tags": ["freetime"],
+        "image": "festival"
+      },
+      {
+        "term": "event",
+        "ar": "حدث",
+        "fr": "événement",
+        "tags": ["freetime"],
+        "image": "event"
+      },
+      {
+        "term": "game",
+        "ar": "لعبة",
+        "fr": "jeu",
+        "tags": ["freetime"],
+        "image": "game"
+      },
+      {
+        "term": "play",
+        "ar": "يلعب",
+        "fr": "jouer",
+        "tags": ["freetime"],
+        "image": "play"
+      },
+      {
+        "term": "player",
+        "ar": "لاعب",
+        "fr": "joueur",
+        "tags": ["freetime"],
+        "image": "player"
+      },
+      {
+        "term": "team",
+        "ar": "فريق",
+        "fr": "équipe",
+        "tags": ["freetime"],
+        "image": "team"
+      },
+      {
+        "term": "match",
+        "ar": "مباراة",
+        "fr": "match",
+        "tags": ["freetime"],
+        "image": "match"
+      },
+      {
+        "term": "win",
+        "ar": "يفوز",
+        "fr": "gagner",
+        "tags": ["freetime"],
+        "image": "win"
+      },
+      {
+        "term": "sport",
+        "ar": "رياضة",
+        "fr": "sport",
+        "tags": ["freetime"],
+        "image": "sport"
+      },
+      {
+        "term": "football",
+        "ar": "كرة القدم",
+        "fr": "football",
+        "tags": ["freetime"],
+        "image": "football"
+      },
+      {
+        "term": "tennis",
+        "ar": "تنس",
+        "fr": "tennis",
+        "tags": ["freetime"],
+        "image": "tennis"
+      },
+      {
+        "term": "swimming",
+        "ar": "سباحة",
+        "fr": "natation",
+        "tags": ["freetime"],
+        "image": "swimming"
+      },
+      {
+        "term": "swim",
+        "ar": "يسبح",
+        "fr": "nager",
+        "tags": ["freetime"],
+        "image": "swim"
+      },
+      {
+        "term": "ball",
+        "ar": "كرة",
+        "fr": "ballon",
+        "tags": ["freetime"],
+        "image": "ball"
+      },
+      {
+        "term": "gym",
+        "ar": "نادٍ رياضي",
+        "fr": "salle de sport",
+        "tags": ["freetime"],
+        "image": "gym"
+      },
+      {
+        "term": "pool",
+        "ar": "مسبح",
+        "fr": "piscine",
+        "tags": ["freetime"],
+        "image": "pool"
+      },
+      {
+        "term": "music",
+        "ar": "موسيقى",
+        "fr": "musique",
+        "tags": ["freetime"],
+        "image": "music"
+      },
+      {
+        "term": "song",
+        "ar": "أغنية",
+        "fr": "chanson",
+        "tags": ["freetime"],
+        "image": "song"
+      },
+      {
+        "term": "sing",
+        "ar": "يغني",
+        "fr": "chanter",
+        "tags": ["freetime"],
+        "image": "sing"
+      },
+      {
+        "term": "singer",
+        "ar": "مغنٍّ",
+        "fr": "chanteur",
+        "tags": ["freetime"],
+        "image": "singer"
+      },
+      {
+        "term": "band",
+        "ar": "فرقة موسيقية",
+        "fr": "groupe",
+        "tags": ["freetime"],
+        "image": "band"
+      },
+      {
+        "term": "concert",
+        "ar": "حفلة موسيقية",
+        "fr": "concert",
+        "tags": ["freetime"],
+        "image": "concert"
+      },
+      {
+        "term": "guitar",
+        "ar": "غيتار",
+        "fr": "guitare",
+        "tags": ["freetime"],
+        "image": "guitar"
+      },
+      {
+        "term": "piano",
+        "ar": "بيانو",
+        "fr": "piano",
+        "tags": ["freetime"],
+        "image": "piano"
+      },
+      {
+        "term": "dance",
+        "ar": "يرقص",
+        "fr": "danser",
+        "tags": ["freetime"],
+        "image": "dance"
+      },
+      {
+        "term": "dancer",
+        "ar": "راقص",
+        "fr": "danseur",
+        "tags": ["freetime"],
+        "image": "dancer"
+      },
+      {
+        "term": "dancing",
+        "ar": "رقص",
+        "fr": "danse",
+        "tags": ["freetime"],
+        "image": "dancing"
+      },
+      {
+        "term": "film",
+        "ar": "فيلم",
+        "fr": "film",
+        "tags": ["freetime"],
+        "image": "film"
+      },
+      {
+        "term": "movie",
+        "ar": "فيلم",
+        "fr": "film",
+        "tags": ["freetime"],
+        "image": "movie"
+      },
+      {
+        "term": "actor",
+        "ar": "ممثل",
+        "fr": "acteur",
+        "tags": ["freetime"],
+        "image": "actor"
+      },
+      {
+        "term": "actress",
+        "ar": "ممثلة",
+        "fr": "actrice",
+        "tags": ["freetime"],
+        "image": "actress"
+      },
+      {
+        "term": "action",
+        "ar": "حركة",
+        "fr": "action",
+        "tags": ["freetime"]
+      },
+      {
+        "term": "activity",
+        "ar": "نشاط",
+        "fr": "activité",
+        "tags": ["freetime"],
+        "image": "activity"
+      },
+      {
+        "term": "story",
+        "ar": "قصة",
+        "fr": "histoire",
+        "tags": ["freetime"],
+        "image": "story"
+      },
+      {
+        "term": "art",
+        "ar": "فن",
+        "fr": "art",
+        "tags": ["freetime"],
+        "image": "art"
+      },
+      {
+        "term": "painting",
+        "ar": "لوحة",
+        "fr": "tableau",
+        "tags": ["freetime"],
+        "image": "painting"
+      },
+      {
+        "term": "paint",
+        "ar": "يرسم بالألوان",
+        "fr": "peindre",
+        "tags": ["freetime"],
+        "image": "paint"
+      },
+      {
+        "term": "draw",
+        "ar": "يرسم",
+        "fr": "dessiner",
+        "tags": ["freetime"],
+        "image": "draw"
+      },
+      {
+        "term": "picture",
+        "ar": "صورة",
+        "fr": "image",
+        "tags": ["freetime"],
+        "image": "picture"
+      },
+      {
+        "term": "culture",
+        "ar": "ثقافة",
+        "fr": "culture",
+        "tags": ["freetime"],
+        "image": "culture"
+      },
+      {
+        "term": "interest",
+        "ar": "اهتمام",
+        "fr": "intérêt",
+        "tags": ["freetime"]
+      },
+      {
+        "term": "relax",
+        "ar": "يسترخي",
+        "fr": "se détendre",
+        "tags": ["freetime"],
+        "image": "relax"
+      },
+      {
+        "term": "enjoy",
+        "ar": "يستمتع",
+        "fr": "apprécier",
+        "tags": ["freetime"],
+        "image": "enjoy"
+      },
+      {
+        "term": "sound",
+        "ar": "صوت",
+        "fr": "son",
+        "tags": ["freetime"],
+        "image": "sound"
+      },
+      {
+        "term": "club",
+        "ar": "نادٍ",
+        "fr": "club",
+        "tags": ["freetime"],
+        "image": "club"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-nature",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Nature, weather & animals",
+      "fr": "Anglais A1 · Nature, météo et animaux",
+      "ar": "الإنجليزية A1 · الطبيعة والطقس والحيوانات"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "animal",
+        "ar": "حيوان",
+        "fr": "animal",
+        "tags": ["nature"],
+        "image": "animal"
+      },
+      {
+        "term": "dog",
+        "ar": "كلب",
+        "fr": "chien",
+        "tags": ["nature"],
+        "image": "dog"
+      },
+      {
+        "term": "cat",
+        "ar": "قطة",
+        "fr": "chat",
+        "tags": ["nature"],
+        "image": "cat"
+      },
+      {
+        "term": "bird",
+        "ar": "طائر",
+        "fr": "oiseau",
+        "tags": ["nature"],
+        "image": "bird"
+      },
+      {
+        "term": "horse",
+        "ar": "حصان",
+        "fr": "cheval",
+        "tags": ["nature"],
+        "image": "horse"
+      },
+      {
+        "term": "cow",
+        "ar": "بقرة",
+        "fr": "vache",
+        "tags": ["nature"],
+        "image": "cow"
+      },
+      {
+        "term": "pig",
+        "ar": "خنزير",
+        "fr": "cochon",
+        "tags": ["nature"],
+        "image": "pig"
+      },
+      {
+        "term": "sheep",
+        "ar": "خروف",
+        "fr": "mouton",
+        "tags": ["nature"],
+        "image": "sheep"
+      },
+      {
+        "term": "lion",
+        "ar": "أسد",
+        "fr": "lion",
+        "tags": ["nature"],
+        "image": "lion"
+      },
+      {
+        "term": "elephant",
+        "ar": "فيل",
+        "fr": "éléphant",
+        "tags": ["nature"],
+        "image": "elephant"
+      },
+      {
+        "term": "snake",
+        "ar": "ثعبان",
+        "fr": "serpent",
+        "tags": ["nature"],
+        "image": "snake"
+      },
+      {
+        "term": "mouse",
+        "ar": "فأر",
+        "fr": "souris",
+        "tags": ["nature"],
+        "image": "mouse"
+      },
+      {
+        "term": "farm",
+        "ar": "مزرعة",
+        "fr": "ferme",
+        "tags": ["nature"],
+        "image": "farm"
+      },
+      {
+        "term": "tree",
+        "ar": "شجرة",
+        "fr": "arbre",
+        "tags": ["nature"],
+        "image": "tree"
+      },
+      {
+        "term": "flower",
+        "ar": "زهرة",
+        "fr": "fleur",
+        "tags": ["nature"],
+        "image": "flower"
+      },
+      {
+        "term": "plant",
+        "ar": "نبات",
+        "fr": "plante",
+        "tags": ["nature"],
+        "image": "plant"
+      },
+      {
+        "term": "grow",
+        "ar": "ينمو",
+        "fr": "pousser",
+        "tags": ["nature"],
+        "image": "grow"
+      },
+      {
+        "term": "sea",
+        "ar": "بحر",
+        "fr": "mer",
+        "tags": ["nature"],
+        "image": "sea"
+      },
+      {
+        "term": "beach",
+        "ar": "شاطئ",
+        "fr": "plage",
+        "tags": ["nature"],
+        "image": "beach"
+      },
+      {
+        "term": "river",
+        "ar": "نهر",
+        "fr": "rivière",
+        "tags": ["nature"],
+        "image": "river"
+      },
+      {
+        "term": "mountain",
+        "ar": "جبل",
+        "fr": "montagne",
+        "tags": ["nature"],
+        "image": "mountain"
+      },
+      {
+        "term": "island",
+        "ar": "جزيرة",
+        "fr": "île",
+        "tags": ["nature"],
+        "image": "island"
+      },
+      {
+        "term": "land",
+        "ar": "أرض",
+        "fr": "terre",
+        "tags": ["nature"],
+        "image": "land"
+      },
+      {
+        "term": "fire",
+        "ar": "نار",
+        "fr": "feu",
+        "tags": ["nature"],
+        "image": "fire"
+      },
+      {
+        "term": "ice",
+        "ar": "جليد",
+        "fr": "glace",
+        "tags": ["nature"],
+        "image": "ice"
+      },
+      {
+        "term": "air",
+        "ar": "هواء",
+        "fr": "air",
+        "tags": ["nature"],
+        "image": "air"
+      },
+      {
+        "term": "sun",
+        "ar": "شمس",
+        "fr": "soleil",
+        "tags": ["nature"],
+        "image": "sun"
+      },
+      {
+        "term": "star",
+        "ar": "نجمة",
+        "fr": "étoile",
+        "tags": ["nature"],
+        "image": "star"
+      },
+      {
+        "term": "space",
+        "ar": "فضاء",
+        "fr": "espace",
+        "tags": ["nature"],
+        "image": "space"
+      },
+      {
+        "term": "weather",
+        "ar": "طقس",
+        "fr": "météo",
+        "tags": ["nature"],
+        "image": "weather"
+      },
+      {
+        "term": "rain",
+        "ar": "مطر",
+        "fr": "pluie",
+        "tags": ["nature"],
+        "image": "rain"
+      },
+      {
+        "term": "snow",
+        "ar": "ثلج",
+        "fr": "neige",
+        "tags": ["nature"],
+        "image": "snow"
+      },
+      {
+        "term": "sunny",
+        "ar": "مشمس",
+        "fr": "ensoleillé",
+        "tags": ["nature"],
+        "image": "sunny"
+      },
+      {
+        "term": "hot",
+        "ar": "حار",
+        "fr": "chaud",
+        "tags": ["nature"],
+        "image": "hot"
+      },
+      {
+        "term": "cold",
+        "ar": "بارد",
+        "fr": "froid",
+        "tags": ["nature"],
+        "image": "cold"
+      },
+      {
+        "term": "warm",
+        "ar": "دافئ",
+        "fr": "chaud",
+        "tags": ["nature"],
+        "image": "warm"
+      },
+      {
+        "term": "natural",
+        "ar": "طبيعي",
+        "fr": "naturel",
+        "tags": ["nature"],
+        "image": "natural"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-tech",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Technology & media",
+      "fr": "Anglais A1 · Technologie et médias",
+      "ar": "الإنجليزية A1 · التقنية والإعلام"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "phone",
+        "ar": "هاتف",
+        "fr": "téléphone",
+        "tags": ["tech"],
+        "image": "phone"
+      },
+      {
+        "term": "telephone",
+        "ar": "هاتف",
+        "fr": "téléphone",
+        "tags": ["tech"],
+        "image": "telephone"
+      },
+      {
+        "term": "computer",
+        "ar": "حاسوب",
+        "fr": "ordinateur",
+        "tags": ["tech"],
+        "image": "computer"
+      },
+      {
+        "term": "internet",
+        "ar": "إنترنت",
+        "fr": "internet",
+        "tags": ["tech"],
+        "image": "internet"
+      },
+      {
+        "term": "website",
+        "ar": "موقع إلكتروني",
+        "fr": "site web",
+        "tags": ["tech"],
+        "image": "website"
+      },
+      {
+        "term": "online",
+        "ar": "عبر الإنترنت",
+        "fr": "en ligne",
+        "tags": ["tech"],
+        "image": "online"
+      },
+      {
+        "term": "email",
+        "ar": "بريد إلكتروني",
+        "fr": "e-mail",
+        "tags": ["tech"],
+        "image": "email"
+      },
+      {
+        "term": "message",
+        "ar": "رسالة",
+        "fr": "message",
+        "tags": ["tech"],
+        "image": "message"
+      },
+      {
+        "term": "blog",
+        "ar": "مدونة",
+        "fr": "blog",
+        "tags": ["tech"],
+        "image": "blog"
+      },
+      {
+        "term": "video",
+        "ar": "فيديو",
+        "fr": "vidéo",
+        "tags": ["tech"],
+        "image": "video"
+      },
+      {
+        "term": "photo",
+        "ar": "صورة",
+        "fr": "photo",
+        "tags": ["tech"],
+        "image": "photo"
+      },
+      {
+        "term": "photograph",
+        "ar": "صورة فوتوغرافية",
+        "fr": "photographie",
+        "tags": ["tech"],
+        "image": "photograph"
+      },
+      {
+        "term": "camera",
+        "ar": "كاميرا",
+        "fr": "appareil photo",
+        "tags": ["tech"],
+        "image": "camera"
+      },
+      {
+        "term": "TV",
+        "ar": "تلفاز",
+        "fr": "télé",
+        "tags": ["tech"],
+        "image": "tv"
+      },
+      {
+        "term": "television",
+        "ar": "تلفزيون",
+        "fr": "télévision",
+        "tags": ["tech"],
+        "image": "television"
+      },
+      {
+        "term": "radio",
+        "ar": "راديو",
+        "fr": "radio",
+        "tags": ["tech"],
+        "image": "radio"
+      },
+      {
+        "term": "news",
+        "ar": "أخبار",
+        "fr": "informations",
+        "tags": ["tech"],
+        "image": "news"
+      },
+      {
+        "term": "newspaper",
+        "ar": "جريدة",
+        "fr": "journal",
+        "tags": ["tech"],
+        "image": "newspaper"
+      },
+      {
+        "term": "magazine",
+        "ar": "مجلة",
+        "fr": "magazine",
+        "tags": ["tech"],
+        "image": "magazine"
+      },
+      {
+        "term": "programme",
+        "ar": "برنامج",
+        "fr": "émission",
+        "tags": ["tech"],
+        "image": "programme"
+      },
+      {
+        "term": "information",
+        "ar": "معلومات",
+        "fr": "information",
+        "tags": ["tech"],
+        "image": "information"
+      },
+      {
+        "term": "machine",
+        "ar": "آلة",
+        "fr": "machine",
+        "tags": ["tech"],
+        "image": "machine"
+      },
+      {
+        "term": "call",
+        "ar": "يتصل",
+        "fr": "appeler",
+        "tags": ["tech"],
+        "image": "call"
+      },
+      {
+        "term": "send",
+        "ar": "يرسل",
+        "fr": "envoyer",
+        "tags": ["tech"],
+        "image": "send"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-feelings",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Feelings",
+      "fr": "Anglais A1 · Les sentiments",
+      "ar": "الإنجليزية A1 · المشاعر"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "feeling",
+        "ar": "شعور",
+        "fr": "sentiment",
+        "tags": ["feelings"],
+        "image": "feeling"
+      },
+      {
+        "term": "feel",
+        "ar": "يشعر",
+        "fr": "ressentir",
+        "tags": ["feelings"]
+      },
+      {
+        "term": "happy",
+        "ar": "سعيد",
+        "fr": "heureux",
+        "tags": ["feelings"],
+        "image": "happy"
+      },
+      {
+        "term": "sad",
+        "ar": "حزين",
+        "fr": "triste",
+        "tags": ["feelings"],
+        "image": "sad"
+      },
+      {
+        "term": "angry",
+        "ar": "غاضب",
+        "fr": "en colère",
+        "tags": ["feelings"],
+        "image": "angry"
+      },
+      {
+        "term": "afraid",
+        "ar": "خائف",
+        "fr": "effrayé",
+        "tags": ["feelings"],
+        "image": "afraid"
+      },
+      {
+        "term": "bored",
+        "ar": "ملول",
+        "fr": "qui s’ennuie",
+        "tags": ["feelings"],
+        "image": "bored"
+      },
+      {
+        "term": "boring",
+        "ar": "مملّ",
+        "fr": "ennuyeux",
+        "tags": ["feelings"],
+        "image": "boring"
+      },
+      {
+        "term": "tired",
+        "ar": "متعب",
+        "fr": "fatigué",
+        "tags": ["feelings"],
+        "image": "tired"
+      },
+      {
+        "term": "excited",
+        "ar": "متحمس",
+        "fr": "enthousiaste",
+        "tags": ["feelings"],
+        "image": "excited"
+      },
+      {
+        "term": "exciting",
+        "ar": "مثير",
+        "fr": "passionnant",
+        "tags": ["feelings"],
+        "image": "exciting"
+      },
+      {
+        "term": "interested",
+        "ar": "مهتم",
+        "fr": "intéressé",
+        "tags": ["feelings"],
+        "image": "interested"
+      },
+      {
+        "term": "interesting",
+        "ar": "ممتع",
+        "fr": "intéressant",
+        "tags": ["feelings"],
+        "image": "interesting"
+      },
+      {
+        "term": "love",
+        "ar": "يحب",
+        "fr": "aimer",
+        "tags": ["feelings"],
+        "image": "love"
+      },
+      {
+        "term": "like",
+        "ar": "يعجبه",
+        "fr": "aimer bien",
+        "tags": ["feelings"],
+        "image": "like"
+      },
+      {
+        "term": "hate",
+        "ar": "يكره",
+        "fr": "détester",
+        "tags": ["feelings"],
+        "image": "hate"
+      },
+      {
+        "term": "hope",
+        "ar": "يأمل",
+        "fr": "espérer",
+        "tags": ["feelings"],
+        "image": "hope"
+      },
+      {
+        "term": "prefer",
+        "ar": "يفضّل",
+        "fr": "préférer",
+        "tags": ["feelings"]
+      },
+      {
+        "term": "laugh",
+        "ar": "يضحك",
+        "fr": "rire",
+        "tags": ["feelings"],
+        "image": "laugh"
+      },
+      {
+        "term": "funny",
+        "ar": "مضحك",
+        "fr": "drôle",
+        "tags": ["feelings"],
+        "image": "funny"
+      },
+      {
+        "term": "favourite",
+        "ar": "مفضّل",
+        "fr": "préféré",
+        "tags": ["feelings"],
+        "image": "favourite"
+      },
+      {
+        "term": "wonderful",
+        "ar": "رائع",
+        "fr": "merveilleux",
+        "tags": ["feelings"],
+        "image": "wonderful"
+      },
+      {
+        "term": "amazing",
+        "ar": "مذهل",
+        "fr": "incroyable",
+        "tags": ["feelings"],
+        "image": "amazing"
+      },
+      {
+        "term": "fantastic",
+        "ar": "خيالي",
+        "fr": "fantastique",
+        "tags": ["feelings"],
+        "image": "fantastic"
+      },
+      {
+        "term": "great",
+        "ar": "عظيم",
+        "fr": "génial",
+        "tags": ["feelings"],
+        "image": "great"
+      },
+      {
+        "term": "terrible",
+        "ar": "فظيع",
+        "fr": "terrible",
+        "tags": ["feelings"],
+        "image": "terrible"
+      },
+      {
+        "term": "cool",
+        "ar": "رائع",
+        "fr": "cool",
+        "tags": ["feelings"],
+        "image": "cool"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-describing",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Describing",
+      "fr": "Anglais A1 · Décrire",
+      "ar": "الإنجليزية A1 · الوصف"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "big",
+        "ar": "كبير",
+        "fr": "grand",
+        "tags": ["describing"],
+        "image": "big"
+      },
+      {
+        "term": "small",
+        "ar": "صغير",
+        "fr": "petit",
+        "tags": ["describing"],
+        "image": "small"
+      },
+      {
+        "term": "little",
+        "ar": "صغير",
+        "fr": "petit",
+        "tags": ["describing"],
+        "image": "little"
+      },
+      {
+        "term": "large",
+        "ar": "واسع",
+        "fr": "grand",
+        "tags": ["describing"],
+        "image": "large"
+      },
+      {
+        "term": "long",
+        "ar": "طويل",
+        "fr": "long",
+        "tags": ["describing"],
+        "image": "long"
+      },
+      {
+        "term": "short",
+        "ar": "قصير",
+        "fr": "court",
+        "tags": ["describing"],
+        "image": "short"
+      },
+      {
+        "term": "high",
+        "ar": "مرتفع",
+        "fr": "haut",
+        "tags": ["describing"],
+        "image": "high"
+      },
+      {
+        "term": "old",
+        "ar": "قديم",
+        "fr": "vieux",
+        "tags": ["describing"],
+        "image": "old"
+      },
+      {
+        "term": "new",
+        "ar": "جديد",
+        "fr": "nouveau",
+        "tags": ["describing"],
+        "image": "new"
+      },
+      {
+        "term": "good",
+        "ar": "جيد",
+        "fr": "bon",
+        "tags": ["describing"],
+        "image": "good"
+      },
+      {
+        "term": "bad",
+        "ar": "سيئ",
+        "fr": "mauvais",
+        "tags": ["describing"],
+        "image": "bad"
+      },
+      {
+        "term": "better",
+        "ar": "أفضل",
+        "fr": "meilleur",
+        "tags": ["describing"],
+        "image": "better"
+      },
+      {
+        "term": "best",
+        "ar": "الأفضل",
+        "fr": "le meilleur",
+        "tags": ["describing"],
+        "image": "best"
+      },
+      {
+        "term": "beautiful",
+        "ar": "جميل",
+        "fr": "beau",
+        "tags": ["describing"],
+        "image": "beautiful"
+      },
+      {
+        "term": "pretty",
+        "ar": "جذاب",
+        "fr": "joli",
+        "tags": ["describing"],
+        "image": "pretty"
+      },
+      {
+        "term": "strong",
+        "ar": "قوي",
+        "fr": "fort",
+        "tags": ["describing"],
+        "image": "strong"
+      },
+      {
+        "term": "hard",
+        "ar": "صلب",
+        "fr": "dur",
+        "tags": ["describing"],
+        "image": "hard"
+      },
+      {
+        "term": "full",
+        "ar": "ممتلئ",
+        "fr": "plein",
+        "tags": ["describing"],
+        "image": "full"
+      },
+      {
+        "term": "open",
+        "ar": "مفتوح",
+        "fr": "ouvert",
+        "tags": ["describing"],
+        "image": "open"
+      },
+      {
+        "term": "quick",
+        "ar": "سريع",
+        "fr": "rapide",
+        "tags": ["describing"],
+        "image": "quick"
+      },
+      {
+        "term": "quiet",
+        "ar": "هادئ",
+        "fr": "calme",
+        "tags": ["describing"],
+        "image": "quiet"
+      },
+      {
+        "term": "dark",
+        "ar": "مظلم",
+        "fr": "sombre",
+        "tags": ["describing"],
+        "image": "dark"
+      },
+      {
+        "term": "dangerous",
+        "ar": "خطير",
+        "fr": "dangereux",
+        "tags": ["describing"],
+        "image": "dangerous"
+      },
+      {
+        "term": "important",
+        "ar": "مهم",
+        "fr": "important",
+        "tags": ["describing"],
+        "image": "important"
+      },
+      {
+        "term": "special",
+        "ar": "خاص",
+        "fr": "spécial",
+        "tags": ["describing"],
+        "image": "special"
+      },
+      {
+        "term": "famous",
+        "ar": "مشهور",
+        "fr": "célèbre",
+        "tags": ["describing"],
+        "image": "famous"
+      },
+      {
+        "term": "popular",
+        "ar": "شائع",
+        "fr": "populaire",
+        "tags": ["describing"],
+        "image": "popular"
+      },
+      {
+        "term": "friendly",
+        "ar": "ودود",
+        "fr": "aimable",
+        "tags": ["describing"],
+        "image": "friendly"
+      },
+      {
+        "term": "modern",
+        "ar": "حديث",
+        "fr": "moderne",
+        "tags": ["describing"],
+        "image": "modern"
+      },
+      {
+        "term": "perfect",
+        "ar": "مثالي",
+        "fr": "parfait",
+        "tags": ["describing"],
+        "image": "perfect"
+      },
+      {
+        "term": "real",
+        "ar": "حقيقي",
+        "fr": "réel",
+        "tags": ["describing"],
+        "image": "real"
+      },
+      {
+        "term": "true",
+        "ar": "صحيح",
+        "fr": "vrai",
+        "tags": ["describing"],
+        "image": "true"
+      },
+      {
+        "term": "false",
+        "ar": "خاطئ",
+        "fr": "faux",
+        "tags": ["describing"],
+        "image": "false"
+      },
+      {
+        "term": "same",
+        "ar": "نفس",
+        "fr": "même",
+        "tags": ["describing"],
+        "image": "same"
+      },
+      {
+        "term": "different",
+        "ar": "مختلف",
+        "fr": "différent",
+        "tags": ["describing"],
+        "image": "different"
+      },
+      {
+        "term": "similar",
+        "ar": "مشابه",
+        "fr": "semblable",
+        "tags": ["describing"],
+        "image": "similar"
+      },
+      {
+        "term": "opposite",
+        "ar": "معاكس",
+        "fr": "opposé",
+        "tags": ["describing"],
+        "image": "opposite"
+      },
+      {
+        "term": "possible",
+        "ar": "ممكن",
+        "fr": "possible",
+        "tags": ["describing"],
+        "image": "possible"
+      },
+      {
+        "term": "sure",
+        "ar": "متأكد",
+        "fr": "sûr",
+        "tags": ["describing"],
+        "image": "sure"
+      },
+      {
+        "term": "ready",
+        "ar": "جاهز",
+        "fr": "prêt",
+        "tags": ["describing"],
+        "image": "ready"
+      },
+      {
+        "term": "useful",
+        "ar": "مفيد",
+        "fr": "utile",
+        "tags": ["describing"],
+        "image": "useful"
+      },
+      {
+        "term": "common",
+        "ar": "شائع",
+        "fr": "courant",
+        "tags": ["describing"]
+      },
+      {
+        "term": "local",
+        "ar": "محلي",
+        "fr": "local",
+        "tags": ["describing"],
+        "image": "local"
+      },
+      {
+        "term": "main",
+        "ar": "رئيسي",
+        "fr": "principal",
+        "tags": ["describing"]
+      },
+      {
+        "term": "personal",
+        "ar": "شخصي",
+        "fr": "personnel",
+        "tags": ["describing"]
+      },
+      {
+        "term": "positive",
+        "ar": "إيجابي",
+        "fr": "positif",
+        "tags": ["describing"]
+      },
+      {
+        "term": "negative",
+        "ar": "سلبي",
+        "fr": "négatif",
+        "tags": ["describing"],
+        "image": "negative"
+      },
+      {
+        "term": "complete",
+        "ar": "كامل",
+        "fr": "complet",
+        "tags": ["describing"]
+      },
+      {
+        "term": "extra",
+        "ar": "إضافي",
+        "fr": "supplémentaire",
+        "tags": ["describing"],
+        "image": "extra"
+      },
+      {
+        "term": "only",
+        "ar": "وحيد",
+        "fr": "seul",
+        "tags": ["describing"]
+      },
+      {
+        "term": "other",
+        "ar": "آخر",
+        "fr": "autre",
+        "tags": ["describing"]
+      },
+      {
+        "term": "own",
+        "ar": "خاص به",
+        "fr": "propre",
+        "tags": ["describing"]
+      },
+      {
+        "term": "thing",
+        "ar": "شيء",
+        "fr": "chose",
+        "tags": ["describing"]
+      },
+      {
+        "term": "object",
+        "ar": "غرض",
+        "fr": "objet",
+        "tags": ["describing"]
+      },
+      {
+        "term": "kind",
+        "ar": "نوع",
+        "fr": "sorte",
+        "tags": ["describing"]
+      },
+      {
+        "term": "type",
+        "ar": "صنف",
+        "fr": "type",
+        "tags": ["describing"]
+      }
+    ]
+  },
+  {
+    "id": "en-a1-actions",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Everyday verbs",
+      "fr": "Anglais A1 · Les verbes du quotidien",
+      "ar": "الإنجليزية A1 · أفعال يومية"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "be",
+        "ar": "يكون",
+        "fr": "être",
+        "tags": ["actions"]
+      },
+      {
+        "term": "have",
+        "ar": "يملك",
+        "fr": "avoir",
+        "tags": ["actions"],
+        "image": "have"
+      },
+      {
+        "term": "do",
+        "ar": "يفعل",
+        "fr": "faire",
+        "tags": ["actions"],
+        "image": "do"
+      },
+      {
+        "term": "go",
+        "ar": "يذهب",
+        "fr": "aller",
+        "tags": ["actions"],
+        "image": "go"
+      },
+      {
+        "term": "come",
+        "ar": "يأتي",
+        "fr": "venir",
+        "tags": ["actions"],
+        "image": "come"
+      },
+      {
+        "term": "get",
+        "ar": "يحصل على",
+        "fr": "obtenir",
+        "tags": ["actions"],
+        "image": "get"
+      },
+      {
+        "term": "make",
+        "ar": "يصنع",
+        "fr": "fabriquer",
+        "tags": ["actions"],
+        "image": "make"
+      },
+      {
+        "term": "take",
+        "ar": "يأخذ",
+        "fr": "prendre",
+        "tags": ["actions"],
+        "image": "take"
+      },
+      {
+        "term": "give",
+        "ar": "يعطي",
+        "fr": "donner",
+        "tags": ["actions"],
+        "image": "give"
+      },
+      {
+        "term": "put",
+        "ar": "يضع",
+        "fr": "mettre",
+        "tags": ["actions"],
+        "image": "put"
+      },
+      {
+        "term": "see",
+        "ar": "يرى",
+        "fr": "voir",
+        "tags": ["actions"],
+        "image": "see"
+      },
+      {
+        "term": "look",
+        "ar": "ينظر",
+        "fr": "regarder",
+        "tags": ["actions"],
+        "image": "look"
+      },
+      {
+        "term": "watch",
+        "ar": "يشاهد",
+        "fr": "regarder",
+        "tags": ["actions"],
+        "image": "watch"
+      },
+      {
+        "term": "listen",
+        "ar": "يستمع",
+        "fr": "écouter",
+        "tags": ["actions"],
+        "image": "listen"
+      },
+      {
+        "term": "hear",
+        "ar": "يسمع",
+        "fr": "entendre",
+        "tags": ["actions"],
+        "image": "hear"
+      },
+      {
+        "term": "say",
+        "ar": "يقول",
+        "fr": "dire",
+        "tags": ["actions"],
+        "image": "say"
+      },
+      {
+        "term": "tell",
+        "ar": "يخبر",
+        "fr": "raconter",
+        "tags": ["actions"],
+        "image": "tell"
+      },
+      {
+        "term": "talk",
+        "ar": "يتحدث",
+        "fr": "parler",
+        "tags": ["actions"],
+        "image": "talk"
+      },
+      {
+        "term": "speak",
+        "ar": "يتكلم",
+        "fr": "parler",
+        "tags": ["actions"],
+        "image": "speak"
+      },
+      {
+        "term": "know",
+        "ar": "يعرف",
+        "fr": "savoir",
+        "tags": ["actions"],
+        "image": "know"
+      },
+      {
+        "term": "think",
+        "ar": "يفكر",
+        "fr": "penser",
+        "tags": ["actions"],
+        "image": "think"
+      },
+      {
+        "term": "understand",
+        "ar": "يفهم",
+        "fr": "comprendre",
+        "tags": ["actions"],
+        "image": "understand"
+      },
+      {
+        "term": "remember",
+        "ar": "يتذكر",
+        "fr": "se souvenir",
+        "tags": ["actions"],
+        "image": "remember"
+      },
+      {
+        "term": "forget",
+        "ar": "ينسى",
+        "fr": "oublier",
+        "tags": ["actions"],
+        "image": "forget"
+      },
+      {
+        "term": "want",
+        "ar": "يريد",
+        "fr": "vouloir",
+        "tags": ["actions"],
+        "image": "want"
+      },
+      {
+        "term": "need",
+        "ar": "يحتاج",
+        "fr": "avoir besoin de",
+        "tags": ["actions"],
+        "image": "need"
+      },
+      {
+        "term": "use",
+        "ar": "يستخدم",
+        "fr": "utiliser",
+        "tags": ["actions"],
+        "image": "use"
+      },
+      {
+        "term": "help",
+        "ar": "يساعد",
+        "fr": "aider",
+        "tags": ["actions"],
+        "image": "help"
+      },
+      {
+        "term": "try",
+        "ar": "يحاول",
+        "fr": "essayer",
+        "tags": ["actions"],
+        "image": "try"
+      },
+      {
+        "term": "start",
+        "ar": "يبدأ",
+        "fr": "commencer",
+        "tags": ["actions"],
+        "image": "start"
+      },
+      {
+        "term": "begin",
+        "ar": "يشرع",
+        "fr": "commencer",
+        "tags": ["actions"],
+        "image": "begin"
+      },
+      {
+        "term": "finish",
+        "ar": "ينهي",
+        "fr": "finir",
+        "tags": ["actions"],
+        "image": "finish"
+      },
+      {
+        "term": "stop",
+        "ar": "يتوقف",
+        "fr": "arrêter",
+        "tags": ["actions"],
+        "image": "stop"
+      },
+      {
+        "term": "wait",
+        "ar": "ينتظر",
+        "fr": "attendre",
+        "tags": ["actions"],
+        "image": "wait"
+      },
+      {
+        "term": "stay",
+        "ar": "يبقى",
+        "fr": "rester",
+        "tags": ["actions"]
+      },
+      {
+        "term": "keep",
+        "ar": "يحتفظ",
+        "fr": "garder",
+        "tags": ["actions"],
+        "image": "keep"
+      },
+      {
+        "term": "walk",
+        "ar": "يمشي",
+        "fr": "marcher",
+        "tags": ["actions"],
+        "image": "walk"
+      },
+      {
+        "term": "run",
+        "ar": "يركض",
+        "fr": "courir",
+        "tags": ["actions"],
+        "image": "run"
+      },
+      {
+        "term": "sit",
+        "ar": "يجلس",
+        "fr": "s’asseoir",
+        "tags": ["actions"],
+        "image": "sit"
+      },
+      {
+        "term": "stand",
+        "ar": "يقف",
+        "fr": "être debout",
+        "tags": ["actions"],
+        "image": "stand"
+      },
+      {
+        "term": "close",
+        "ar": "يغلق",
+        "fr": "fermer",
+        "tags": ["actions"],
+        "image": "close"
+      },
+      {
+        "term": "turn",
+        "ar": "يدير",
+        "fr": "tourner",
+        "tags": ["actions"],
+        "image": "turn"
+      },
+      {
+        "term": "move",
+        "ar": "يتحرك",
+        "fr": "bouger",
+        "tags": ["actions"],
+        "image": "move"
+      },
+      {
+        "term": "bring",
+        "ar": "يحضر",
+        "fr": "apporter",
+        "tags": ["actions"],
+        "image": "bring"
+      },
+      {
+        "term": "carry",
+        "ar": "يحمل",
+        "fr": "porter",
+        "tags": ["actions"],
+        "image": "carry"
+      },
+      {
+        "term": "find",
+        "ar": "يجد",
+        "fr": "trouver",
+        "tags": ["actions"],
+        "image": "find"
+      },
+      {
+        "term": "lose",
+        "ar": "يفقد",
+        "fr": "perdre",
+        "tags": ["actions"],
+        "image": "lose"
+      },
+      {
+        "term": "show",
+        "ar": "يُري",
+        "fr": "montrer",
+        "tags": ["actions"],
+        "image": "show"
+      },
+      {
+        "term": "share",
+        "ar": "يشارك",
+        "fr": "partager",
+        "tags": ["actions"],
+        "image": "share"
+      },
+      {
+        "term": "change",
+        "ar": "يغيّر",
+        "fr": "changer",
+        "tags": ["actions"],
+        "image": "change"
+      },
+      {
+        "term": "check",
+        "ar": "يتحقق",
+        "fr": "vérifier",
+        "tags": ["actions"],
+        "image": "check"
+      },
+      {
+        "term": "choose",
+        "ar": "يختار",
+        "fr": "choisir",
+        "tags": ["actions"],
+        "image": "choose"
+      },
+      {
+        "term": "decide",
+        "ar": "يقرر",
+        "fr": "décider",
+        "tags": ["actions"],
+        "image": "decide"
+      },
+      {
+        "term": "guess",
+        "ar": "يخمّن",
+        "fr": "deviner",
+        "tags": ["actions"],
+        "image": "guess"
+      },
+      {
+        "term": "imagine",
+        "ar": "يتخيل",
+        "fr": "imaginer",
+        "tags": ["actions"],
+        "image": "imagine"
+      },
+      {
+        "term": "believe",
+        "ar": "يصدّق",
+        "fr": "croire",
+        "tags": ["actions"],
+        "image": "believe"
+      },
+      {
+        "term": "agree",
+        "ar": "يوافق",
+        "fr": "être d’accord",
+        "tags": ["actions"],
+        "image": "agree"
+      },
+      {
+        "term": "mean",
+        "ar": "يعني",
+        "fr": "signifier",
+        "tags": ["actions"]
+      },
+      {
+        "term": "add",
+        "ar": "يضيف",
+        "fr": "ajouter",
+        "tags": ["actions"],
+        "image": "add"
+      },
+      {
+        "term": "fill",
+        "ar": "يملأ",
+        "fr": "remplir",
+        "tags": ["actions"],
+        "image": "fill"
+      },
+      {
+        "term": "cut",
+        "ar": "يقطع",
+        "fr": "couper",
+        "tags": ["actions"],
+        "image": "cut"
+      },
+      {
+        "term": "break",
+        "ar": "يكسر",
+        "fr": "casser",
+        "tags": ["actions"],
+        "image": "break"
+      },
+      {
+        "term": "build",
+        "ar": "يبني",
+        "fr": "construire",
+        "tags": ["actions"],
+        "image": "build"
+      },
+      {
+        "term": "create",
+        "ar": "يُنشئ",
+        "fr": "créer",
+        "tags": ["actions"],
+        "image": "create"
+      },
+      {
+        "term": "follow",
+        "ar": "يتبع",
+        "fr": "suivre",
+        "tags": ["actions"],
+        "image": "follow"
+      },
+      {
+        "term": "join",
+        "ar": "ينضم",
+        "fr": "rejoindre",
+        "tags": ["actions"],
+        "image": "join"
+      },
+      {
+        "term": "include",
+        "ar": "يتضمن",
+        "fr": "inclure",
+        "tags": ["actions"]
+      },
+      {
+        "term": "improve",
+        "ar": "يحسّن",
+        "fr": "améliorer",
+        "tags": ["actions"],
+        "image": "improve"
+      },
+      {
+        "term": "happen",
+        "ar": "يحدث",
+        "fr": "arriver",
+        "tags": ["actions"],
+        "image": "happen"
+      },
+      {
+        "term": "become",
+        "ar": "يصبح",
+        "fr": "devenir",
+        "tags": ["actions"]
+      },
+      {
+        "term": "let",
+        "ar": "يدع",
+        "fr": "laisser",
+        "tags": ["actions"]
+      },
+      {
+        "term": "lie",
+        "ar": "يستلقي",
+        "fr": "être allongé",
+        "tags": ["actions"],
+        "image": "lie"
+      },
+      {
+        "term": "miss",
+        "ar": "يفتقد",
+        "fr": "manquer",
+        "tags": ["actions"],
+        "image": "miss"
+      },
+      {
+        "term": "fall",
+        "ar": "يسقط",
+        "fr": "tomber",
+        "tags": ["actions"],
+        "image": "fall"
+      },
+      {
+        "term": "climb",
+        "ar": "يتسلق",
+        "fr": "grimper",
+        "tags": ["actions"],
+        "image": "climb"
+      },
+      {
+        "term": "return",
+        "ar": "يعود",
+        "fr": "revenir",
+        "tags": ["actions"]
+      },
+      {
+        "term": "prepare",
+        "ar": "يحضّر",
+        "fr": "préparer",
+        "tags": ["actions"],
+        "image": "prepare"
+      }
+    ]
+  },
+  {
+    "id": "en-a1-smallwords",
+    "version": 1,
+    "sourceLang": "en",
+    "translations": ["ar", "fr"],
+    "level": "A1",
+    "title": {
+      "en": "English A1 · Small words",
+      "fr": "Anglais A1 · Les petits mots",
+      "ar": "الإنجليزية A1 · كلمات صغيرة"
+    },
+    "description": {
+      "en": "Official A1 words, with pictures.",
+      "fr": "Mots officiels du niveau A1, avec images.",
+      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    },
+    "cards": [
+      {
+        "term": "a",
+        "ar": "أداة نكرة",
+        "fr": "un, une",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "an",
+        "ar": "أداة نكرة",
+        "fr": "un, une",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "the",
+        "ar": "ال",
+        "fr": "le, la, les",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "this",
+        "ar": "هذا",
+        "fr": "ce, cette",
+        "tags": ["smallwords"],
+        "image": "this"
+      },
+      {
+        "term": "that",
+        "ar": "ذلك",
+        "fr": "ce … -là",
+        "tags": ["smallwords"],
+        "image": "that"
+      },
+      {
+        "term": "my",
+        "ar": "ـي",
+        "fr": "mon, ma",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "your",
+        "ar": "ـك",
+        "fr": "ton, ta",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "his",
+        "ar": "ـه",
+        "fr": "son, sa (à lui)",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "her",
+        "ar": "ـها",
+        "fr": "son, sa (à elle)",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "its",
+        "ar": "ـه",
+        "fr": "son, sa",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "our",
+        "ar": "ـنا",
+        "fr": "notre",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "their",
+        "ar": "ـهم",
+        "fr": "leur",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "I",
+        "ar": "أنا",
+        "fr": "je",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "you",
+        "ar": "أنت",
+        "fr": "tu",
+        "tags": ["smallwords"],
+        "image": "you"
+      },
+      {
+        "term": "he",
+        "ar": "هو",
+        "fr": "il",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "she",
+        "ar": "هي",
+        "fr": "elle",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "it",
+        "ar": "هو، هي",
+        "fr": "il, elle",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "we",
+        "ar": "نحن",
+        "fr": "nous",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "they",
+        "ar": "هم",
+        "fr": "ils, elles",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "me",
+        "ar": "ـني",
+        "fr": "me, moi",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "him",
+        "ar": "ـه",
+        "fr": "le, lui",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "us",
+        "ar": "ـنا",
+        "fr": "nous",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "them",
+        "ar": "ـهم",
+        "fr": "les, eux",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "yourself",
+        "ar": "نفسك",
+        "fr": "toi-même",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "and",
+        "ar": "و",
+        "fr": "et",
+        "tags": ["smallwords"],
+        "image": "and"
+      },
+      {
+        "term": "or",
+        "ar": "أو",
+        "fr": "ou",
+        "tags": ["smallwords"],
+        "image": "or"
+      },
+      {
+        "term": "but",
+        "ar": "لكن",
+        "fr": "mais",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "because",
+        "ar": "لأن",
+        "fr": "parce que",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "if",
+        "ar": "إذا",
+        "fr": "si",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "than",
+        "ar": "من",
+        "fr": "que",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "so",
+        "ar": "لذلك",
+        "fr": "donc",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "not",
+        "ar": "ليس",
+        "fr": "ne … pas",
+        "tags": ["smallwords"],
+        "image": "not"
+      },
+      {
+        "term": "very",
+        "ar": "جدًا",
+        "fr": "très",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "too",
+        "ar": "أكثر من اللازم",
+        "fr": "trop",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "also",
+        "ar": "أيضًا",
+        "fr": "aussi",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "really",
+        "ar": "حقًا",
+        "fr": "vraiment",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "quite",
+        "ar": "إلى حد ما",
+        "fr": "assez",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "just",
+        "ar": "فقط",
+        "fr": "juste",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "still",
+        "ar": "لا يزال",
+        "fr": "encore",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "even",
+        "ar": "حتى",
+        "fr": "même",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "again",
+        "ar": "مرة أخرى",
+        "fr": "encore",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "together",
+        "ar": "معًا",
+        "fr": "ensemble",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "maybe",
+        "ar": "ربما",
+        "fr": "peut-être",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "probably",
+        "ar": "على الأرجح",
+        "fr": "probablement",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "however",
+        "ar": "ومع ذلك",
+        "fr": "cependant",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "well",
+        "ar": "جيدًا",
+        "fr": "bien",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "else",
+        "ar": "آخر",
+        "fr": "d’autre",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "ever",
+        "ar": "في أي وقت",
+        "fr": "déjà",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "quickly",
+        "ar": "بسرعة",
+        "fr": "rapidement",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "what",
+        "ar": "ماذا",
+        "fr": "quoi",
+        "tags": ["smallwords"],
+        "image": "what"
+      },
+      {
+        "term": "who",
+        "ar": "مَن",
+        "fr": "qui",
+        "tags": ["smallwords"],
+        "image": "who"
+      },
+      {
+        "term": "which",
+        "ar": "أيّ",
+        "fr": "lequel",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "where",
+        "ar": "أين",
+        "fr": "où",
+        "tags": ["smallwords"],
+        "image": "where"
+      },
+      {
+        "term": "when",
+        "ar": "متى",
+        "fr": "quand",
+        "tags": ["smallwords"],
+        "image": "when"
+      },
+      {
+        "term": "why",
+        "ar": "لماذا",
+        "fr": "pourquoi",
+        "tags": ["smallwords"],
+        "image": "why"
+      },
+      {
+        "term": "how",
+        "ar": "كيف",
+        "fr": "comment",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "in",
+        "ar": "في",
+        "fr": "dans",
+        "tags": ["smallwords"],
+        "image": "in"
+      },
+      {
+        "term": "on",
+        "ar": "على",
+        "fr": "sur",
+        "tags": ["smallwords"],
+        "image": "on"
+      },
+      {
+        "term": "at",
+        "ar": "عند",
+        "fr": "à",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "to",
+        "ar": "إلى",
+        "fr": "à",
+        "tags": ["smallwords"],
+        "image": "to"
+      },
+      {
+        "term": "from",
+        "ar": "من",
+        "fr": "de",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "of",
+        "ar": "مِن",
+        "fr": "de",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "with",
+        "ar": "مع",
+        "fr": "avec",
+        "tags": ["smallwords"],
+        "image": "with"
+      },
+      {
+        "term": "without",
+        "ar": "بدون",
+        "fr": "sans",
+        "tags": ["smallwords"],
+        "image": "without"
+      },
+      {
+        "term": "for",
+        "ar": "لـ",
+        "fr": "pour",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "about",
+        "ar": "عن",
+        "fr": "à propos de",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "by",
+        "ar": "بواسطة",
+        "fr": "par",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "as",
+        "ar": "كـ",
+        "fr": "comme",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "like",
+        "ar": "مثل",
+        "fr": "comme",
+        "tags": ["smallwords"],
+        "notes": "similar"
+      },
+      {
+        "term": "into",
+        "ar": "إلى داخل",
+        "fr": "dans",
+        "tags": ["smallwords"],
+        "image": "into"
+      },
+      {
+        "term": "through",
+        "ar": "عبر",
+        "fr": "à travers",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "across",
+        "ar": "عبر",
+        "fr": "de l’autre côté",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "around",
+        "ar": "حول",
+        "fr": "autour de",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "over",
+        "ar": "فوق",
+        "fr": "au-dessus de",
+        "tags": ["smallwords"],
+        "image": "over"
+      },
+      {
+        "term": "under",
+        "ar": "تحت",
+        "fr": "sous",
+        "tags": ["smallwords"],
+        "image": "under"
+      },
+      {
+        "term": "above",
+        "ar": "أعلى من",
+        "fr": "au-dessus",
+        "tags": ["smallwords"],
+        "image": "above"
+      },
+      {
+        "term": "below",
+        "ar": "أسفل من",
+        "fr": "en dessous",
+        "tags": ["smallwords"],
+        "image": "below"
+      },
+      {
+        "term": "behind",
+        "ar": "خلف",
+        "fr": "derrière",
+        "tags": ["smallwords"],
+        "image": "behind"
+      },
+      {
+        "term": "between",
+        "ar": "بين",
+        "fr": "entre",
+        "tags": ["smallwords"],
+        "image": "between"
+      },
+      {
+        "term": "because of",
+        "ar": "بسبب",
+        "fr": "à cause de",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "off",
+        "ar": "مطفأ",
+        "fr": "éteint",
+        "tags": ["smallwords"],
+        "image": "off"
+      },
+      {
+        "term": "out",
+        "ar": "خارجًا",
+        "fr": "dehors",
+        "tags": ["smallwords"],
+        "image": "out"
+      },
+      {
+        "term": "all",
+        "ar": "كل",
+        "fr": "tout",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "some",
+        "ar": "بعض",
+        "fr": "quelques",
+        "tags": ["smallwords"],
+        "image": "some"
+      },
+      {
+        "term": "any",
+        "ar": "أي",
+        "fr": "n’importe quel",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "many",
+        "ar": "كثير من",
+        "fr": "beaucoup de",
+        "tags": ["smallwords"],
+        "image": "many"
+      },
+      {
+        "term": "much",
+        "ar": "كثيرًا",
+        "fr": "beaucoup",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "more",
+        "ar": "أكثر",
+        "fr": "plus",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "most",
+        "ar": "معظم",
+        "fr": "la plupart",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "few",
+        "ar": "قليل من",
+        "fr": "peu de",
+        "tags": ["smallwords"],
+        "image": "few"
+      },
+      {
+        "term": "enough",
+        "ar": "كافٍ",
+        "fr": "assez",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "every",
+        "ar": "كل",
+        "fr": "chaque",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "each",
+        "ar": "كلّ واحد",
+        "fr": "chacun",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "both",
+        "ar": "كلاهما",
+        "fr": "les deux",
+        "tags": ["smallwords"],
+        "image": "both"
+      },
+      {
+        "term": "another",
+        "ar": "آخر",
+        "fr": "un autre",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "lot",
+        "ar": "الكثير",
+        "fr": "beaucoup",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "someone",
+        "ar": "شخص ما",
+        "fr": "quelqu’un",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "somebody",
+        "ar": "أحدهم",
+        "fr": "quelqu’un",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "something",
+        "ar": "شيء ما",
+        "fr": "quelque chose",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "anyone",
+        "ar": "أي شخص",
+        "fr": "n’importe qui",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "anything",
+        "ar": "أي شيء",
+        "fr": "n’importe quoi",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "everyone",
+        "ar": "الجميع",
+        "fr": "tout le monde",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "everybody",
+        "ar": "كل الناس",
+        "fr": "tout le monde",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "everything",
+        "ar": "كل شيء",
+        "fr": "tout",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "no one",
+        "ar": "لا أحد",
+        "fr": "personne",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "nobody",
+        "ar": "لا أحد",
+        "fr": "personne",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "nothing",
+        "ar": "لا شيء",
+        "fr": "rien",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "can",
+        "ar": "يستطيع",
+        "fr": "pouvoir",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "cannot",
+        "ar": "لا يستطيع",
+        "fr": "ne pas pouvoir",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "could",
+        "ar": "يمكن",
+        "fr": "pourrait",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "will",
+        "ar": "سوف",
+        "fr": "va (futur)",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "would",
+        "ar": "كان سـ",
+        "fr": "-rait (conditionnel)",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "should",
+        "ar": "ينبغي",
+        "fr": "devrait",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "must",
+        "ar": "يجب",
+        "fr": "devoir",
+        "tags": ["smallwords"]
+      },
+      {
+        "term": "have to",
+        "ar": "يتعيّن عليه",
+        "fr": "devoir",
+        "tags": ["smallwords"]
+      }
+    ]
+  }
+]

@@ -42,10 +42,10 @@ describe('Onboarding', () => {
     await fireEvent.press(screen.getByTestId('onboarding-finish'));
 
     expect(await screen.findByTestId('screen-deck')).toBeOnTheScreen();
-    expect(screen.getByTestId('deck-title')).toHaveTextContent('100 essential English words');
+    expect(screen.getByTestId('deck-title')).toHaveTextContent('English A1 · Greetings');
     expect(screen.getByTestId('study-deck')).toBeEnabled();
     expect(getSetting(mockDb, 'dailyGoal')).toBe(25);
-    expect(listDecks(mockDb)[0]).toMatchObject({ targetLang: 'fr', cardCount: 100 });
+    expect(listDecks(mockDb)[0]).toMatchObject({ targetLang: 'fr', cardCount: 21 });
   });
 
   it('can go back a page, or finish without a deck', async () => {

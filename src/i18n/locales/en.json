@@ -435,7 +435,7 @@
   "starter": {
     "title": "Starter decks",
     "browse": "Browse starter decks",
-    "intro": "Ready-made English decks to start right away. Pick the language of the translations.",
+    "intro": "The official English A1 words, one deck per topic, with pictures. Pick the language of the translations.",
     "translateInto": "Translations in",
     "wordCount_one": "{{count}} word",
     "wordCount_other": "{{count}} words",
@@ -512,7 +512,7 @@
     "setupTitle": "Your setup",
     "translations": "Translations of the starter words in",
     "goalHint": "You can change it any time in Settings.",
-    "starterTitle": "Start with 100 essential words?",
+    "starterTitle": "Start with your first English words?",
     "addStarter": "Add this deck",
     "noStarter": "Not now",
     "replay": "Show the introduction again"

@@ -11,6 +11,33 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Starter decks: the English A1 words with pictures — 🟨 (waiting for on-device test)
+- The user's decisions:
+  - The gallery becomes the starter decks, one deck per topic.
+  - All 902 words go in, even the ones without a picture.
+  - The old starter decks (100 essential words, everyday verbs, travel phrases) are replaced. Decks users already added are not touched.
+  - The pictures are bundled in the app, shrunk.
+- Done:
+  - 20 starter decks "English A1 · <topic>" (EN/FR/AR titles), translations into Arabic or French, 902 cards, 744 with a picture.
+  - The words and translations come from WordNest Studio (`curriculum/en/A1.csv`). The DE/FR/AR translations of all 902 words were added there and committed in the studio.
+  - `node scripts/build-starter-decks.js` builds three things:
+    - `src/features/starter/data/en-a1.json`;
+    - `assets/starter/*.webp` (192 px, 3.6 MB in total; the gallery PNGs were 26 MB);
+    - `src/features/starter/images.ts` (picture id → `require`).
+  - The input gallery stays in `assets/gallery/` and is not committed: it is the studio's output.
+  - Pictures: after a starter deck is added (from the Starter screen or the intro), `attachStarterImages` copies each bundled picture into `card-images/` and sets `imageUri`, like a picture the user picked. The deck opens at once and the pictures arrive a moment later. `imageUri` is not synced, as before.
+  - Homonym labels become a note: "second (time)" → term "second" with the note "time".
+  - `expo-asset` was added with `npx expo install`, from registry.npmjs.org. Its config plugin was added to app.json.
+  - The intro and Starter screen texts were updated (EN/FR/AR).
+  - Pictures: Microsoft Fluent Emoji 3D, MIT. The license sits in `assets/starter/`.
+- Intended test changes:
+  - The starter tests use the A1 decks: Greetings (21 words) instead of 100 essential words, and Everyday verbs / Travel instead of the old ids.
+  - The minimum deck size went from 30 to 20, because topic decks start at 21.
+- Tests added:
+  - 20 decks and 902 words; every picture id is bundled, and at least 744 words have a picture; homonym notes.
+  - `attachImages.test.ts`: pictures are copied into `card-images/` as `.webp`, words without a picture are left alone, and a second run does nothing.
+- Checks: typecheck, lint, check:colors, prettier and 1095/1095 tests are green. `expo export --platform android` bundles the 744 pictures.
+
 ## 2026-11-05 — Decks tab: filter by language pair — 🟨 (waiting for on-device test)
 - Done:
   - On My decks, a row of chips sits under the daily goal: **All**, plus one chip per language pair the user learns (source → target, e.g. "English → French"). The pair with the most decks comes first. Tapping a chip shows only that pair's decks.

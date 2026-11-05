@@ -9,6 +9,7 @@ import { completeOnboarding, skipOnboarding } from '@/features/onboarding/reposi
 import { LanguageSettings } from '@/features/settings/components/LanguageSettings';
 import { useSetting } from '@/features/settings/hooks';
 import { DAILY_GOAL_RANGE } from '@/features/settings/repository';
+import { attachStarterImages } from '@/features/starter/attachImages';
 import { localized, STARTER_DECKS, type StarterTarget } from '@/features/starter/decks';
 import { now } from '@/lib/time';
 import { makeStyles } from '@/theme';
@@ -54,6 +55,11 @@ export default function OnboardingScreen() {
       { dailyGoal: goal, starter: addStarter ? target : null, uiLanguage: i18n.language },
       now(),
     );
+    if (deck) {
+      void attachStarterImages(db, deck.id, starter)
+        .then((attached) => attached > 0 && notifyChanged('cards'))
+        .catch(() => undefined);
+    }
     leave(deck?.id);
   };
 

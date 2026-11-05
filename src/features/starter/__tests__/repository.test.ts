@@ -6,7 +6,7 @@ import { createTestDb, fixedNow } from '@/test-utils';
 import { STARTER_DECKS } from '../decks';
 import { addedStarterIds, addStarterDeck } from '../repository';
 
-const verbs = STARTER_DECKS.find((deck) => deck.id === 'everyday-verbs')!;
+const verbs = STARTER_DECKS.find((deck) => deck.id === 'en-a1-actions')!;
 
 describe('addStarterDeck', () => {
   it('creates the deck in the UI language with every word, translation and tag', () => {
@@ -15,8 +15,8 @@ describe('addStarterDeck', () => {
     expect(deck).toMatchObject({ name: verbs.title.fr, sourceLang: 'en', targetLang: 'ar' });
     expect(imported).toBe(verbs.cards.length);
     const cards = listCards(db, deck.id);
-    expect(cards.find((card) => card.term === 'eat')?.translation).toBe('يأكل');
-    expect(getDeckTags(db, deck.id).map((tag) => tag.name)).toEqual(['verbs']);
+    expect(cards.find((card) => card.term === 'go')?.translation).toBe('يذهب');
+    expect(getDeckTags(db, deck.id).map((tag) => tag.name)).toEqual(['actions']);
   });
 
   it('adding the same starter deck again creates a numbered copy', () => {
@@ -31,6 +31,6 @@ describe('addStarterDeck', () => {
     const db = createTestDb();
     expect(addedStarterIds(db, STARTER_DECKS).size).toBe(0);
     addStarterDeck(db, verbs, 'fr', 'ar', fixedNow());
-    expect([...addedStarterIds(db, STARTER_DECKS)]).toEqual(['everyday-verbs']);
+    expect([...addedStarterIds(db, STARTER_DECKS)]).toEqual(['en-a1-actions']);
   });
 });

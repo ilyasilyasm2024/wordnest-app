@@ -47,6 +47,13 @@ export async function pickCardImage(source: ImageSource): Promise<PickResult> {
   return { status: 'picked', uri: destination.uri };
 }
 
+/** Copies a local picture (e.g. a bundled asset) into the card pictures folder; returns its URI. */
+export async function copyIntoCardImages(uri: string, extension: string): Promise<string> {
+  const destination = new File(imagesDirectory(), `${newId()}.${extension}`);
+  await new File(uri).copy(destination);
+  return destination.uri;
+}
+
 /** Deletes a stored card picture (ignores missing files). */
 export function deleteCardImage(uri: string | null | undefined): void {
   if (!uri) return;
