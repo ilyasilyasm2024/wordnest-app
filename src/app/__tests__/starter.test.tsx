@@ -42,6 +42,23 @@ describe('Starter decks', () => {
     expect(screen.getByTestId('study-count')).toHaveTextContent('7 cards to study'); // new words per session
   });
 
+  it('can translate into German', async () => {
+    await renderRouter(appRoutes, { initialUrl: '/starter' });
+    await fireEvent.press(await screen.findByTestId('starter-target-de'));
+    expect(screen.getByTestId('starter-target-de')).toBeSelected();
+    expect(screen.getByTestId('starter-en-a1-greetings-preview')).toHaveTextContent(
+      /hello → Hallo/,
+    );
+    await fireEvent.press(screen.getByTestId('starter-en-a1-greetings-add'));
+
+    await screen.findByTestId('deck-title');
+    const [deck] = listDecks(mockDb);
+    expect(deck).toMatchObject({ sourceLang: 'en', targetLang: 'de' });
+    expect(listCards(mockDb, deck.id).find((card) => card.term === 'thank you')?.translation).toBe(
+      'Danke',
+    );
+  });
+
   it('shows which decks are already added and offers a copy', async () => {
     await renderRouter(appRoutes, { initialUrl: '/starter' });
     await fireEvent.press(await screen.findByTestId('starter-en-a1-actions-add'));

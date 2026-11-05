@@ -12,7 +12,7 @@ import { addedStarterIds, addStarterDeck } from '@/features/starter/repository';
 import { now } from '@/lib/time';
 import { makeStyles } from '@/theme';
 
-const TARGETS: StarterTarget[] = ['ar', 'fr'];
+const TARGETS: StarterTarget[] = ['ar', 'fr', 'de'];
 const PREVIEW_WORDS = 6;
 
 /** Ready-made decks: pick the translation language and add one in a tap. */

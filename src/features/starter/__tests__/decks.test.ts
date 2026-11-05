@@ -19,12 +19,13 @@ describe.each(STARTER_DECKS.map((deck) => [deck.id, deck] as const))(
       for (const lang of deck.translations) expect(DECK_LANGUAGES).toContain(lang);
     });
 
-    it('has at least 20 cards with a term and both translations', () => {
+    it('has at least 20 cards with a term and every translation (Arabic, French, German)', () => {
       expect(deck.cards.length).toBeGreaterThanOrEqual(20);
       for (const card of deck.cards) {
         expect(card.term.trim()).not.toBe('');
         expect(card.ar.trim()).not.toBe('');
         expect(card.fr.trim()).not.toBe('');
+        expect(card.de.trim()).not.toBe('');
         expect(card.tags.length).toBeGreaterThan(0);
         for (const tag of card.tags) expect(tag.trim()).not.toBe('');
       }

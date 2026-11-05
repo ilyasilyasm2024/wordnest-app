@@ -3,7 +3,7 @@
     "id": "en-a1-greetings",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Greetings",
@@ -19,6 +19,7 @@
       {
         "term": "hello",
         "ar": "مرحبًا",
+        "de": "Hallo",
         "fr": "Bonjour",
         "tags": ["greetings"],
         "image": "hello"
@@ -26,6 +27,7 @@
       {
         "term": "hi",
         "ar": "أهلًا",
+        "de": "Hi",
         "fr": "Salut",
         "tags": ["greetings"],
         "image": "hi"
@@ -33,6 +35,7 @@
       {
         "term": "hey",
         "ar": "مهلًا",
+        "de": "Hey",
         "fr": "Hé",
         "tags": ["greetings"],
         "image": "hey"
@@ -40,6 +43,7 @@
       {
         "term": "bye",
         "ar": "إلى اللقاء",
+        "de": "Tschüss",
         "fr": "Salut",
         "tags": ["greetings"],
         "image": "bye"
@@ -47,6 +51,7 @@
       {
         "term": "goodbye",
         "ar": "مع السلامة",
+        "de": "Tschüss",
         "fr": "Au revoir",
         "tags": ["greetings"],
         "image": "goodbye"
@@ -54,6 +59,7 @@
       {
         "term": "thank you",
         "ar": "شكرًا",
+        "de": "Danke",
         "fr": "Merci",
         "tags": ["greetings"],
         "image": "thank-you"
@@ -61,6 +67,7 @@
       {
         "term": "thanks",
         "ar": "شكرًا",
+        "de": "Danke",
         "fr": "Merci",
         "tags": ["greetings"],
         "image": "thanks"
@@ -68,6 +75,7 @@
       {
         "term": "please",
         "ar": "من فضلك",
+        "de": "Bitte",
         "fr": "S’il te plaît",
         "tags": ["greetings"],
         "image": "please"
@@ -75,6 +83,7 @@
       {
         "term": "sorry",
         "ar": "آسف",
+        "de": "Entschuldigung",
         "fr": "Pardon",
         "tags": ["greetings"],
         "image": "sorry"
@@ -82,6 +91,7 @@
       {
         "term": "welcome",
         "ar": "أهلًا وسهلًا",
+        "de": "Willkommen",
         "fr": "Bienvenue",
         "tags": ["greetings"],
         "image": "welcome"
@@ -89,6 +99,7 @@
       {
         "term": "yes",
         "ar": "نعم",
+        "de": "Ja",
         "fr": "Oui",
         "tags": ["greetings"],
         "image": "yes"
@@ -96,6 +107,7 @@
       {
         "term": "no",
         "ar": "لا",
+        "de": "Nein",
         "fr": "Non",
         "tags": ["greetings"],
         "image": "no"
@@ -103,6 +115,7 @@
       {
         "term": "yeah",
         "ar": "أجل",
+        "de": "Ja",
         "fr": "Ouais",
         "tags": ["greetings"],
         "image": "yeah"
@@ -110,6 +123,7 @@
       {
         "term": "OK",
         "ar": "حسنًا",
+        "de": "Okay",
         "fr": "D’accord",
         "tags": ["greetings"],
         "image": "ok"
@@ -117,6 +131,7 @@
       {
         "term": "oh",
         "ar": "آه",
+        "de": "Oh",
         "fr": "Oh",
         "tags": ["greetings"],
         "image": "oh"
@@ -124,6 +139,7 @@
       {
         "term": "name",
         "ar": "اسم",
+        "de": "Name",
         "fr": "nom",
         "tags": ["greetings"],
         "image": "name"
@@ -131,6 +147,7 @@
       {
         "term": "meet",
         "ar": "يقابل",
+        "de": "treffen",
         "fr": "rencontrer",
         "tags": ["greetings"],
         "image": "meet"
@@ -138,6 +155,7 @@
       {
         "term": "introduce",
         "ar": "يقدّم",
+        "de": "vorstellen",
         "fr": "présenter",
         "tags": ["greetings"],
         "image": "introduce"
@@ -145,6 +163,7 @@
       {
         "term": "nice",
         "ar": "لطيف",
+        "de": "nett",
         "fr": "sympa",
         "tags": ["greetings"],
         "image": "nice"
@@ -152,6 +171,7 @@
       {
         "term": "fine",
         "ar": "بخير",
+        "de": "gut",
         "fr": "bien",
         "tags": ["greetings"],
         "image": "fine"
@@ -159,6 +179,7 @@
       {
         "term": "dear",
         "ar": "عزيز",
+        "de": "lieb",
         "fr": "cher",
         "tags": ["greetings"],
         "image": "dear"
@@ -169,7 +190,7 @@
     "id": "en-a1-people",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · People & family",
@@ -185,6 +206,7 @@
       {
         "term": "family",
         "ar": "عائلة",
+        "de": "Familie",
         "fr": "famille",
         "tags": ["people"],
         "image": "family"
@@ -192,6 +214,7 @@
       {
         "term": "mother",
         "ar": "أم",
+        "de": "Mutter",
         "fr": "mère",
         "tags": ["people"],
         "image": "mother"
@@ -199,6 +222,7 @@
       {
         "term": "father",
         "ar": "أب",
+        "de": "Vater",
         "fr": "père",
         "tags": ["people"],
         "image": "father"
@@ -206,6 +230,7 @@
       {
         "term": "mum",
         "ar": "ماما",
+        "de": "Mama",
         "fr": "maman",
         "tags": ["people"],
         "image": "mum"
@@ -213,6 +238,7 @@
       {
         "term": "dad",
         "ar": "بابا",
+        "de": "Papa",
         "fr": "papa",
         "tags": ["people"],
         "image": "dad"
@@ -220,36 +246,42 @@
       {
         "term": "parent",
         "ar": "والد",
+        "de": "Elternteil",
         "fr": "parent",
         "tags": ["people"]
       },
       {
         "term": "brother",
         "ar": "أخ",
+        "de": "Bruder",
         "fr": "frère",
         "tags": ["people"]
       },
       {
         "term": "sister",
         "ar": "أخت",
+        "de": "Schwester",
         "fr": "sœur",
         "tags": ["people"]
       },
       {
         "term": "son",
         "ar": "ابن",
+        "de": "Sohn",
         "fr": "fils",
         "tags": ["people"]
       },
       {
         "term": "daughter",
         "ar": "ابنة",
+        "de": "Tochter",
         "fr": "fille",
         "tags": ["people"]
       },
       {
         "term": "baby",
         "ar": "طفل رضيع",
+        "de": "Baby",
         "fr": "bébé",
         "tags": ["people"],
         "image": "baby"
@@ -257,6 +289,7 @@
       {
         "term": "child",
         "ar": "طفل",
+        "de": "Kind",
         "fr": "enfant",
         "tags": ["people"],
         "image": "child"
@@ -264,6 +297,7 @@
       {
         "term": "boy",
         "ar": "ولد",
+        "de": "Junge",
         "fr": "garçon",
         "tags": ["people"],
         "image": "boy"
@@ -271,6 +305,7 @@
       {
         "term": "girl",
         "ar": "بنت",
+        "de": "Mädchen",
         "fr": "fille",
         "tags": ["people"],
         "image": "girl"
@@ -278,6 +313,7 @@
       {
         "term": "man",
         "ar": "رجل",
+        "de": "Mann",
         "fr": "homme",
         "tags": ["people"],
         "image": "man"
@@ -285,6 +321,7 @@
       {
         "term": "woman",
         "ar": "امرأة",
+        "de": "Frau",
         "fr": "femme",
         "tags": ["people"],
         "image": "woman"
@@ -292,6 +329,7 @@
       {
         "term": "people",
         "ar": "ناس",
+        "de": "Leute",
         "fr": "gens",
         "tags": ["people"],
         "image": "people"
@@ -299,6 +337,7 @@
       {
         "term": "person",
         "ar": "شخص",
+        "de": "Person",
         "fr": "personne",
         "tags": ["people"],
         "image": "person"
@@ -306,6 +345,7 @@
       {
         "term": "husband",
         "ar": "زوج",
+        "de": "Ehemann",
         "fr": "mari",
         "tags": ["people"],
         "image": "husband"
@@ -313,6 +353,7 @@
       {
         "term": "wife",
         "ar": "زوجة",
+        "de": "Ehefrau",
         "fr": "femme",
         "tags": ["people"],
         "image": "wife"
@@ -320,6 +361,7 @@
       {
         "term": "grandmother",
         "ar": "جدة",
+        "de": "Großmutter",
         "fr": "grand-mère",
         "tags": ["people"],
         "image": "grandmother"
@@ -327,6 +369,7 @@
       {
         "term": "grandfather",
         "ar": "جد",
+        "de": "Großvater",
         "fr": "grand-père",
         "tags": ["people"],
         "image": "grandfather"
@@ -334,6 +377,7 @@
       {
         "term": "grandparent",
         "ar": "جد أو جدة",
+        "de": "Großelternteil",
         "fr": "grand-parent",
         "tags": ["people"],
         "image": "grandparent"
@@ -341,24 +385,28 @@
       {
         "term": "aunt",
         "ar": "عمة",
+        "de": "Tante",
         "fr": "tante",
         "tags": ["people"]
       },
       {
         "term": "uncle",
         "ar": "عم",
+        "de": "Onkel",
         "fr": "oncle",
         "tags": ["people"]
       },
       {
         "term": "cousin",
         "ar": "ابن العم",
+        "de": "Cousin",
         "fr": "cousin",
         "tags": ["people"]
       },
       {
         "term": "friend",
         "ar": "صديق",
+        "de": "Freund",
         "fr": "ami",
         "tags": ["people"],
         "image": "friend"
@@ -366,6 +414,7 @@
       {
         "term": "boyfriend",
         "ar": "حبيب",
+        "de": "fester Freund",
         "fr": "petit ami",
         "tags": ["people"],
         "image": "boyfriend"
@@ -373,6 +422,7 @@
       {
         "term": "girlfriend",
         "ar": "حبيبة",
+        "de": "feste Freundin",
         "fr": "petite amie",
         "tags": ["people"],
         "image": "girlfriend"
@@ -380,6 +430,7 @@
       {
         "term": "partner",
         "ar": "شريك",
+        "de": "Partner",
         "fr": "partenaire",
         "tags": ["people"],
         "image": "partner"
@@ -387,6 +438,7 @@
       {
         "term": "neighbour",
         "ar": "جار",
+        "de": "Nachbar",
         "fr": "voisin",
         "tags": ["people"],
         "image": "neighbour"
@@ -394,18 +446,21 @@
       {
         "term": "teenager",
         "ar": "مراهق",
+        "de": "Teenager",
         "fr": "adolescent",
         "tags": ["people"]
       },
       {
         "term": "adult",
         "ar": "بالغ",
+        "de": "Erwachsener",
         "fr": "adulte",
         "tags": ["people"]
       },
       {
         "term": "group",
         "ar": "مجموعة",
+        "de": "Gruppe",
         "fr": "groupe",
         "tags": ["people"],
         "image": "group"
@@ -413,6 +468,7 @@
       {
         "term": "member",
         "ar": "عضو",
+        "de": "Mitglied",
         "fr": "membre",
         "tags": ["people"],
         "image": "member"
@@ -420,6 +476,7 @@
       {
         "term": "age",
         "ar": "عمر",
+        "de": "Alter",
         "fr": "âge",
         "tags": ["people"],
         "image": "age"
@@ -427,6 +484,7 @@
       {
         "term": "birthday",
         "ar": "عيد ميلاد",
+        "de": "Geburtstag",
         "fr": "anniversaire",
         "tags": ["people"],
         "image": "birthday"
@@ -434,6 +492,7 @@
       {
         "term": "life",
         "ar": "حياة",
+        "de": "Leben",
         "fr": "vie",
         "tags": ["people"],
         "image": "life"
@@ -441,6 +500,7 @@
       {
         "term": "married",
         "ar": "متزوج",
+        "de": "verheiratet",
         "fr": "marié",
         "tags": ["people"],
         "image": "married"
@@ -448,6 +508,7 @@
       {
         "term": "young",
         "ar": "شاب",
+        "de": "jung",
         "fr": "jeune",
         "tags": ["people"],
         "image": "young"
@@ -455,6 +516,7 @@
       {
         "term": "born",
         "ar": "مولود",
+        "de": "geboren",
         "fr": "né",
         "tags": ["people"],
         "image": "born"
@@ -462,6 +524,7 @@
       {
         "term": "die",
         "ar": "يموت",
+        "de": "sterben",
         "fr": "mourir",
         "tags": ["people"],
         "image": "die"
@@ -472,7 +535,7 @@
     "id": "en-a1-numbers",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Numbers",
@@ -488,6 +551,7 @@
       {
         "term": "one",
         "ar": "واحد",
+        "de": "eins",
         "fr": "un",
         "tags": ["numbers"],
         "image": "one"
@@ -495,6 +559,7 @@
       {
         "term": "two",
         "ar": "اثنان",
+        "de": "zwei",
         "fr": "deux",
         "tags": ["numbers"],
         "image": "two"
@@ -502,6 +567,7 @@
       {
         "term": "three",
         "ar": "ثلاثة",
+        "de": "drei",
         "fr": "trois",
         "tags": ["numbers"],
         "image": "three"
@@ -509,6 +575,7 @@
       {
         "term": "four",
         "ar": "أربعة",
+        "de": "vier",
         "fr": "quatre",
         "tags": ["numbers"],
         "image": "four"
@@ -516,6 +583,7 @@
       {
         "term": "five",
         "ar": "خمسة",
+        "de": "fünf",
         "fr": "cinq",
         "tags": ["numbers"],
         "image": "five"
@@ -523,6 +591,7 @@
       {
         "term": "six",
         "ar": "ستة",
+        "de": "sechs",
         "fr": "six",
         "tags": ["numbers"],
         "image": "six"
@@ -530,6 +599,7 @@
       {
         "term": "seven",
         "ar": "سبعة",
+        "de": "sieben",
         "fr": "sept",
         "tags": ["numbers"],
         "image": "seven"
@@ -537,6 +607,7 @@
       {
         "term": "eight",
         "ar": "ثمانية",
+        "de": "acht",
         "fr": "huit",
         "tags": ["numbers"],
         "image": "eight"
@@ -544,6 +615,7 @@
       {
         "term": "nine",
         "ar": "تسعة",
+        "de": "neun",
         "fr": "neuf",
         "tags": ["numbers"],
         "image": "nine"
@@ -551,6 +623,7 @@
       {
         "term": "ten",
         "ar": "عشرة",
+        "de": "zehn",
         "fr": "dix",
         "tags": ["numbers"],
         "image": "ten"
@@ -558,6 +631,7 @@
       {
         "term": "eleven",
         "ar": "أحد عشر",
+        "de": "elf",
         "fr": "onze",
         "tags": ["numbers"],
         "image": "eleven"
@@ -565,6 +639,7 @@
       {
         "term": "twelve",
         "ar": "اثنا عشر",
+        "de": "zwölf",
         "fr": "douze",
         "tags": ["numbers"],
         "image": "twelve"
@@ -572,6 +647,7 @@
       {
         "term": "thirteen",
         "ar": "ثلاثة عشر",
+        "de": "dreizehn",
         "fr": "treize",
         "tags": ["numbers"],
         "image": "thirteen"
@@ -579,6 +655,7 @@
       {
         "term": "fourteen",
         "ar": "أربعة عشر",
+        "de": "vierzehn",
         "fr": "quatorze",
         "tags": ["numbers"],
         "image": "fourteen"
@@ -586,6 +663,7 @@
       {
         "term": "fifteen",
         "ar": "خمسة عشر",
+        "de": "fünfzehn",
         "fr": "quinze",
         "tags": ["numbers"],
         "image": "fifteen"
@@ -593,6 +671,7 @@
       {
         "term": "sixteen",
         "ar": "ستة عشر",
+        "de": "sechzehn",
         "fr": "seize",
         "tags": ["numbers"],
         "image": "sixteen"
@@ -600,6 +679,7 @@
       {
         "term": "seventeen",
         "ar": "سبعة عشر",
+        "de": "siebzehn",
         "fr": "dix-sept",
         "tags": ["numbers"],
         "image": "seventeen"
@@ -607,6 +687,7 @@
       {
         "term": "eighteen",
         "ar": "ثمانية عشر",
+        "de": "achtzehn",
         "fr": "dix-huit",
         "tags": ["numbers"],
         "image": "eighteen"
@@ -614,6 +695,7 @@
       {
         "term": "nineteen",
         "ar": "تسعة عشر",
+        "de": "neunzehn",
         "fr": "dix-neuf",
         "tags": ["numbers"],
         "image": "nineteen"
@@ -621,6 +703,7 @@
       {
         "term": "twenty",
         "ar": "عشرون",
+        "de": "zwanzig",
         "fr": "vingt",
         "tags": ["numbers"],
         "image": "twenty"
@@ -628,6 +711,7 @@
       {
         "term": "thirty",
         "ar": "ثلاثون",
+        "de": "dreißig",
         "fr": "trente",
         "tags": ["numbers"],
         "image": "thirty"
@@ -635,6 +719,7 @@
       {
         "term": "forty",
         "ar": "أربعون",
+        "de": "vierzig",
         "fr": "quarante",
         "tags": ["numbers"],
         "image": "forty"
@@ -642,6 +727,7 @@
       {
         "term": "fifty",
         "ar": "خمسون",
+        "de": "fünfzig",
         "fr": "cinquante",
         "tags": ["numbers"],
         "image": "fifty"
@@ -649,6 +735,7 @@
       {
         "term": "sixty",
         "ar": "ستون",
+        "de": "sechzig",
         "fr": "soixante",
         "tags": ["numbers"],
         "image": "sixty"
@@ -656,6 +743,7 @@
       {
         "term": "seventy",
         "ar": "سبعون",
+        "de": "siebzig",
         "fr": "soixante-dix",
         "tags": ["numbers"],
         "image": "seventy"
@@ -663,6 +751,7 @@
       {
         "term": "eighty",
         "ar": "ثمانون",
+        "de": "achtzig",
         "fr": "quatre-vingts",
         "tags": ["numbers"],
         "image": "eighty"
@@ -670,6 +759,7 @@
       {
         "term": "ninety",
         "ar": "تسعون",
+        "de": "neunzig",
         "fr": "quatre-vingt-dix",
         "tags": ["numbers"],
         "image": "ninety"
@@ -677,6 +767,7 @@
       {
         "term": "hundred",
         "ar": "مئة",
+        "de": "hundert",
         "fr": "cent",
         "tags": ["numbers"],
         "image": "hundred"
@@ -684,6 +775,7 @@
       {
         "term": "thousand",
         "ar": "ألف",
+        "de": "tausend",
         "fr": "mille",
         "tags": ["numbers"],
         "image": "thousand"
@@ -691,12 +783,14 @@
       {
         "term": "million",
         "ar": "مليون",
+        "de": "Million",
         "fr": "million",
         "tags": ["numbers"]
       },
       {
         "term": "first",
         "ar": "أول",
+        "de": "erste",
         "fr": "premier",
         "tags": ["numbers"],
         "image": "first"
@@ -704,6 +798,7 @@
       {
         "term": "second",
         "ar": "ثانٍ",
+        "de": "zweite",
         "fr": "deuxième",
         "tags": ["numbers"],
         "image": "second"
@@ -711,6 +806,7 @@
       {
         "term": "third",
         "ar": "ثالث",
+        "de": "dritte",
         "fr": "troisième",
         "tags": ["numbers"],
         "image": "third"
@@ -718,6 +814,7 @@
       {
         "term": "fourth",
         "ar": "رابع",
+        "de": "vierte",
         "fr": "quatrième",
         "tags": ["numbers"],
         "image": "fourth"
@@ -725,6 +822,7 @@
       {
         "term": "fifth",
         "ar": "خامس",
+        "de": "fünfte",
         "fr": "cinquième",
         "tags": ["numbers"],
         "image": "fifth"
@@ -732,6 +830,7 @@
       {
         "term": "number",
         "ar": "رقم",
+        "de": "Zahl",
         "fr": "nombre",
         "tags": ["numbers"],
         "image": "number"
@@ -739,6 +838,7 @@
       {
         "term": "half",
         "ar": "نصف",
+        "de": "Hälfte",
         "fr": "moitié",
         "tags": ["numbers"],
         "image": "half"
@@ -746,12 +846,14 @@
       {
         "term": "quarter",
         "ar": "ربع",
+        "de": "Viertel",
         "fr": "quart",
         "tags": ["numbers"]
       },
       {
         "term": "part",
         "ar": "جزء",
+        "de": "Teil",
         "fr": "partie",
         "tags": ["numbers"],
         "image": "part"
@@ -759,6 +861,7 @@
       {
         "term": "piece",
         "ar": "قطعة",
+        "de": "Stück",
         "fr": "morceau",
         "tags": ["numbers"],
         "image": "piece"
@@ -766,6 +869,7 @@
       {
         "term": "pair",
         "ar": "زوج",
+        "de": "Paar",
         "fr": "paire",
         "tags": ["numbers"],
         "image": "pair"
@@ -773,6 +877,7 @@
       {
         "term": "metre",
         "ar": "متر",
+        "de": "Meter",
         "fr": "mètre",
         "tags": ["numbers"],
         "image": "metre"
@@ -783,7 +888,7 @@
     "id": "en-a1-time",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Time & calendar",
@@ -799,6 +904,7 @@
       {
         "term": "time",
         "ar": "وقت",
+        "de": "Zeit",
         "fr": "temps",
         "tags": ["time"],
         "image": "time"
@@ -806,6 +912,7 @@
       {
         "term": "clock",
         "ar": "ساعة حائط",
+        "de": "Uhr",
         "fr": "horloge",
         "tags": ["time"],
         "image": "clock"
@@ -813,6 +920,7 @@
       {
         "term": "o’clock",
         "ar": "الساعة",
+        "de": "Uhr",
         "fr": "heure(s)",
         "tags": ["time"],
         "image": "oclock"
@@ -820,6 +928,7 @@
       {
         "term": "hour",
         "ar": "ساعة",
+        "de": "Stunde",
         "fr": "heure",
         "tags": ["time"],
         "image": "hour"
@@ -827,6 +936,7 @@
       {
         "term": "minute",
         "ar": "دقيقة",
+        "de": "Minute",
         "fr": "minute",
         "tags": ["time"],
         "image": "minute"
@@ -834,6 +944,7 @@
       {
         "term": "second",
         "ar": "ثانية",
+        "de": "Sekunde",
         "fr": "seconde",
         "tags": ["time"],
         "notes": "time",
@@ -842,6 +953,7 @@
       {
         "term": "moment",
         "ar": "لحظة",
+        "de": "Moment",
         "fr": "moment",
         "tags": ["time"],
         "image": "moment"
@@ -849,6 +961,7 @@
       {
         "term": "day",
         "ar": "يوم",
+        "de": "Tag",
         "fr": "jour",
         "tags": ["time"],
         "image": "day"
@@ -856,6 +969,7 @@
       {
         "term": "week",
         "ar": "أسبوع",
+        "de": "Woche",
         "fr": "semaine",
         "tags": ["time"],
         "image": "week"
@@ -863,6 +977,7 @@
       {
         "term": "weekend",
         "ar": "عطلة نهاية الأسبوع",
+        "de": "Wochenende",
         "fr": "week-end",
         "tags": ["time"],
         "image": "weekend"
@@ -870,6 +985,7 @@
       {
         "term": "month",
         "ar": "شهر",
+        "de": "Monat",
         "fr": "mois",
         "tags": ["time"],
         "image": "month"
@@ -877,6 +993,7 @@
       {
         "term": "year",
         "ar": "سنة",
+        "de": "Jahr",
         "fr": "année",
         "tags": ["time"],
         "image": "year"
@@ -884,6 +1001,7 @@
       {
         "term": "century",
         "ar": "قرن",
+        "de": "Jahrhundert",
         "fr": "siècle",
         "tags": ["time"],
         "image": "century"
@@ -891,6 +1009,7 @@
       {
         "term": "morning",
         "ar": "صباح",
+        "de": "Morgen",
         "fr": "matin",
         "tags": ["time"],
         "image": "morning"
@@ -898,6 +1017,7 @@
       {
         "term": "afternoon",
         "ar": "بعد الظهر",
+        "de": "Nachmittag",
         "fr": "après-midi",
         "tags": ["time"],
         "image": "afternoon"
@@ -905,6 +1025,7 @@
       {
         "term": "evening",
         "ar": "مساء",
+        "de": "Abend",
         "fr": "soir",
         "tags": ["time"],
         "image": "evening"
@@ -912,6 +1033,7 @@
       {
         "term": "night",
         "ar": "ليل",
+        "de": "Nacht",
         "fr": "nuit",
         "tags": ["time"],
         "image": "night"
@@ -919,6 +1041,7 @@
       {
         "term": "midnight",
         "ar": "منتصف الليل",
+        "de": "Mitternacht",
         "fr": "minuit",
         "tags": ["time"],
         "image": "midnight"
@@ -926,6 +1049,7 @@
       {
         "term": "today",
         "ar": "اليوم",
+        "de": "heute",
         "fr": "aujourd’hui",
         "tags": ["time"],
         "image": "today"
@@ -933,6 +1057,7 @@
       {
         "term": "tomorrow",
         "ar": "غدًا",
+        "de": "morgen",
         "fr": "demain",
         "tags": ["time"],
         "image": "tomorrow"
@@ -940,6 +1065,7 @@
       {
         "term": "tonight",
         "ar": "الليلة",
+        "de": "heute Abend",
         "fr": "ce soir",
         "tags": ["time"],
         "image": "tonight"
@@ -947,6 +1073,7 @@
       {
         "term": "yesterday",
         "ar": "أمس",
+        "de": "gestern",
         "fr": "hier",
         "tags": ["time"],
         "image": "yesterday"
@@ -954,6 +1081,7 @@
       {
         "term": "now",
         "ar": "الآن",
+        "de": "jetzt",
         "fr": "maintenant",
         "tags": ["time"],
         "image": "now"
@@ -961,6 +1089,7 @@
       {
         "term": "soon",
         "ar": "قريبًا",
+        "de": "bald",
         "fr": "bientôt",
         "tags": ["time"],
         "image": "soon"
@@ -968,6 +1097,7 @@
       {
         "term": "later",
         "ar": "لاحقًا",
+        "de": "später",
         "fr": "plus tard",
         "tags": ["time"],
         "image": "later"
@@ -975,12 +1105,14 @@
       {
         "term": "then",
         "ar": "ثم",
+        "de": "dann",
         "fr": "puis",
         "tags": ["time"]
       },
       {
         "term": "ago",
         "ar": "منذ",
+        "de": "vor",
         "fr": "il y a",
         "tags": ["time"],
         "image": "ago"
@@ -988,6 +1120,7 @@
       {
         "term": "always",
         "ar": "دائمًا",
+        "de": "immer",
         "fr": "toujours",
         "tags": ["time"],
         "image": "always"
@@ -995,6 +1128,7 @@
       {
         "term": "usually",
         "ar": "عادةً",
+        "de": "normalerweise",
         "fr": "d’habitude",
         "tags": ["time"],
         "image": "usually"
@@ -1002,6 +1136,7 @@
       {
         "term": "often",
         "ar": "غالبًا",
+        "de": "oft",
         "fr": "souvent",
         "tags": ["time"],
         "image": "often"
@@ -1009,6 +1144,7 @@
       {
         "term": "sometimes",
         "ar": "أحيانًا",
+        "de": "manchmal",
         "fr": "parfois",
         "tags": ["time"],
         "image": "sometimes"
@@ -1016,6 +1152,7 @@
       {
         "term": "never",
         "ar": "أبدًا",
+        "de": "nie",
         "fr": "jamais",
         "tags": ["time"],
         "image": "never"
@@ -1023,6 +1160,7 @@
       {
         "term": "once",
         "ar": "مرة واحدة",
+        "de": "einmal",
         "fr": "une fois",
         "tags": ["time"],
         "image": "once"
@@ -1030,6 +1168,7 @@
       {
         "term": "twice",
         "ar": "مرتان",
+        "de": "zweimal",
         "fr": "deux fois",
         "tags": ["time"],
         "image": "twice"
@@ -1037,6 +1176,7 @@
       {
         "term": "early",
         "ar": "مبكرًا",
+        "de": "früh",
         "fr": "tôt",
         "tags": ["time"],
         "image": "early"
@@ -1044,6 +1184,7 @@
       {
         "term": "late",
         "ar": "متأخرًا",
+        "de": "spät",
         "fr": "tard",
         "tags": ["time"],
         "image": "late"
@@ -1051,6 +1192,7 @@
       {
         "term": "Monday",
         "ar": "الاثنين",
+        "de": "Montag",
         "fr": "lundi",
         "tags": ["time"],
         "image": "monday"
@@ -1058,6 +1200,7 @@
       {
         "term": "Tuesday",
         "ar": "الثلاثاء",
+        "de": "Dienstag",
         "fr": "mardi",
         "tags": ["time"],
         "image": "tuesday"
@@ -1065,6 +1208,7 @@
       {
         "term": "Wednesday",
         "ar": "الأربعاء",
+        "de": "Mittwoch",
         "fr": "mercredi",
         "tags": ["time"],
         "image": "wednesday"
@@ -1072,6 +1216,7 @@
       {
         "term": "Thursday",
         "ar": "الخميس",
+        "de": "Donnerstag",
         "fr": "jeudi",
         "tags": ["time"],
         "image": "thursday"
@@ -1079,6 +1224,7 @@
       {
         "term": "Friday",
         "ar": "الجمعة",
+        "de": "Freitag",
         "fr": "vendredi",
         "tags": ["time"],
         "image": "friday"
@@ -1086,6 +1232,7 @@
       {
         "term": "Saturday",
         "ar": "السبت",
+        "de": "Samstag",
         "fr": "samedi",
         "tags": ["time"],
         "image": "saturday"
@@ -1093,6 +1240,7 @@
       {
         "term": "Sunday",
         "ar": "الأحد",
+        "de": "Sonntag",
         "fr": "dimanche",
         "tags": ["time"],
         "image": "sunday"
@@ -1100,6 +1248,7 @@
       {
         "term": "January",
         "ar": "يناير",
+        "de": "Januar",
         "fr": "janvier",
         "tags": ["time"],
         "image": "january"
@@ -1107,6 +1256,7 @@
       {
         "term": "February",
         "ar": "فبراير",
+        "de": "Februar",
         "fr": "février",
         "tags": ["time"],
         "image": "february"
@@ -1114,6 +1264,7 @@
       {
         "term": "March",
         "ar": "مارس",
+        "de": "März",
         "fr": "mars",
         "tags": ["time"],
         "image": "march"
@@ -1121,6 +1272,7 @@
       {
         "term": "April",
         "ar": "أبريل",
+        "de": "April",
         "fr": "avril",
         "tags": ["time"],
         "image": "april"
@@ -1128,6 +1280,7 @@
       {
         "term": "May",
         "ar": "مايو",
+        "de": "Mai",
         "fr": "mai",
         "tags": ["time"],
         "image": "may"
@@ -1135,6 +1288,7 @@
       {
         "term": "June",
         "ar": "يونيو",
+        "de": "Juni",
         "fr": "juin",
         "tags": ["time"],
         "image": "june"
@@ -1142,6 +1296,7 @@
       {
         "term": "July",
         "ar": "يوليو",
+        "de": "Juli",
         "fr": "juillet",
         "tags": ["time"],
         "image": "july"
@@ -1149,6 +1304,7 @@
       {
         "term": "August",
         "ar": "أغسطس",
+        "de": "August",
         "fr": "août",
         "tags": ["time"],
         "image": "august"
@@ -1156,6 +1312,7 @@
       {
         "term": "September",
         "ar": "سبتمبر",
+        "de": "September",
         "fr": "septembre",
         "tags": ["time"],
         "image": "september"
@@ -1163,6 +1320,7 @@
       {
         "term": "October",
         "ar": "أكتوبر",
+        "de": "Oktober",
         "fr": "octobre",
         "tags": ["time"],
         "image": "october"
@@ -1170,6 +1328,7 @@
       {
         "term": "November",
         "ar": "نوفمبر",
+        "de": "November",
         "fr": "novembre",
         "tags": ["time"],
         "image": "november"
@@ -1177,6 +1336,7 @@
       {
         "term": "December",
         "ar": "ديسمبر",
+        "de": "Dezember",
         "fr": "décembre",
         "tags": ["time"],
         "image": "december"
@@ -1184,6 +1344,7 @@
       {
         "term": "spring",
         "ar": "ربيع",
+        "de": "Frühling",
         "fr": "printemps",
         "tags": ["time"],
         "image": "spring"
@@ -1191,6 +1352,7 @@
       {
         "term": "summer",
         "ar": "صيف",
+        "de": "Sommer",
         "fr": "été",
         "tags": ["time"],
         "image": "summer"
@@ -1198,6 +1360,7 @@
       {
         "term": "autumn",
         "ar": "خريف",
+        "de": "Herbst",
         "fr": "automne",
         "tags": ["time"],
         "image": "autumn"
@@ -1205,6 +1368,7 @@
       {
         "term": "winter",
         "ar": "شتاء",
+        "de": "Winter",
         "fr": "hiver",
         "tags": ["time"],
         "image": "winter"
@@ -1212,6 +1376,7 @@
       {
         "term": "date",
         "ar": "تاريخ",
+        "de": "Datum",
         "fr": "date",
         "tags": ["time"],
         "image": "date"
@@ -1219,18 +1384,21 @@
       {
         "term": "beginning",
         "ar": "بداية",
+        "de": "Anfang",
         "fr": "début",
         "tags": ["time"]
       },
       {
         "term": "end",
         "ar": "نهاية",
+        "de": "Ende",
         "fr": "fin",
         "tags": ["time"]
       },
       {
         "term": "future",
         "ar": "مستقبل",
+        "de": "Zukunft",
         "fr": "avenir",
         "tags": ["time"],
         "image": "future"
@@ -1238,6 +1406,7 @@
       {
         "term": "past",
         "ar": "ماضٍ",
+        "de": "Vergangenheit",
         "fr": "passé",
         "tags": ["time"],
         "image": "past"
@@ -1245,24 +1414,28 @@
       {
         "term": "present",
         "ar": "حاضر",
+        "de": "Gegenwart",
         "fr": "présent",
         "tags": ["time"]
       },
       {
         "term": "period",
         "ar": "فترة",
+        "de": "Zeitraum",
         "fr": "période",
         "tags": ["time"]
       },
       {
         "term": "routine",
         "ar": "روتين",
+        "de": "Alltag",
         "fr": "routine",
         "tags": ["time"]
       },
       {
         "term": "last",
         "ar": "أخير",
+        "de": "letzte",
         "fr": "dernier",
         "tags": ["time"],
         "image": "last"
@@ -1270,6 +1443,7 @@
       {
         "term": "next",
         "ar": "تالٍ",
+        "de": "nächste",
         "fr": "prochain",
         "tags": ["time"],
         "image": "next"
@@ -1277,30 +1451,35 @@
       {
         "term": "final",
         "ar": "نهائي",
+        "de": "letzte",
         "fr": "final",
         "tags": ["time"]
       },
       {
         "term": "until",
         "ar": "حتى",
+        "de": "bis",
         "fr": "jusqu’à",
         "tags": ["time"]
       },
       {
         "term": "during",
         "ar": "خلال",
+        "de": "während",
         "fr": "pendant",
         "tags": ["time"]
       },
       {
         "term": "before",
         "ar": "قبل",
+        "de": "vor",
         "fr": "avant",
         "tags": ["time"]
       },
       {
         "term": "after",
         "ar": "بعد",
+        "de": "nach",
         "fr": "après",
         "tags": ["time"]
       }
@@ -1310,7 +1489,7 @@
     "id": "en-a1-food",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Food & drink",
@@ -1326,6 +1505,7 @@
       {
         "term": "food",
         "ar": "طعام",
+        "de": "Essen",
         "fr": "nourriture",
         "tags": ["food"],
         "image": "food"
@@ -1333,6 +1513,7 @@
       {
         "term": "apple",
         "ar": "تفاحة",
+        "de": "Apfel",
         "fr": "pomme",
         "tags": ["food"],
         "image": "apple"
@@ -1340,6 +1521,7 @@
       {
         "term": "banana",
         "ar": "موزة",
+        "de": "Banane",
         "fr": "banane",
         "tags": ["food"],
         "image": "banana"
@@ -1347,6 +1529,7 @@
       {
         "term": "orange",
         "ar": "برتقالة",
+        "de": "Orange",
         "fr": "orange",
         "tags": ["food"],
         "image": "orange"
@@ -1354,6 +1537,7 @@
       {
         "term": "tomato",
         "ar": "طماطم",
+        "de": "Tomate",
         "fr": "tomate",
         "tags": ["food"],
         "image": "tomato"
@@ -1361,6 +1545,7 @@
       {
         "term": "potato",
         "ar": "بطاطس",
+        "de": "Kartoffel",
         "fr": "pomme de terre",
         "tags": ["food"],
         "image": "potato"
@@ -1368,6 +1553,7 @@
       {
         "term": "carrot",
         "ar": "جزرة",
+        "de": "Karotte",
         "fr": "carotte",
         "tags": ["food"],
         "image": "carrot"
@@ -1375,6 +1561,7 @@
       {
         "term": "onion",
         "ar": "بصل",
+        "de": "Zwiebel",
         "fr": "oignon",
         "tags": ["food"],
         "image": "onion"
@@ -1382,6 +1569,7 @@
       {
         "term": "vegetable",
         "ar": "خضار",
+        "de": "Gemüse",
         "fr": "légume",
         "tags": ["food"],
         "image": "vegetable"
@@ -1389,6 +1577,7 @@
       {
         "term": "fruit",
         "ar": "فاكهة",
+        "de": "Obst",
         "fr": "fruit",
         "tags": ["food"],
         "image": "fruit"
@@ -1396,6 +1585,7 @@
       {
         "term": "bread",
         "ar": "خبز",
+        "de": "Brot",
         "fr": "pain",
         "tags": ["food"],
         "image": "bread"
@@ -1403,6 +1593,7 @@
       {
         "term": "butter",
         "ar": "زبدة",
+        "de": "Butter",
         "fr": "beurre",
         "tags": ["food"],
         "image": "butter"
@@ -1410,6 +1601,7 @@
       {
         "term": "cheese",
         "ar": "جبن",
+        "de": "Käse",
         "fr": "fromage",
         "tags": ["food"],
         "image": "cheese"
@@ -1417,6 +1609,7 @@
       {
         "term": "egg",
         "ar": "بيضة",
+        "de": "Ei",
         "fr": "œuf",
         "tags": ["food"],
         "image": "egg"
@@ -1424,6 +1617,7 @@
       {
         "term": "milk",
         "ar": "حليب",
+        "de": "Milch",
         "fr": "lait",
         "tags": ["food"],
         "image": "milk"
@@ -1431,6 +1625,7 @@
       {
         "term": "meat",
         "ar": "لحم",
+        "de": "Fleisch",
         "fr": "viande",
         "tags": ["food"],
         "image": "meat"
@@ -1438,6 +1633,7 @@
       {
         "term": "chicken",
         "ar": "دجاج",
+        "de": "Hähnchen",
         "fr": "poulet",
         "tags": ["food"],
         "image": "chicken"
@@ -1445,6 +1641,7 @@
       {
         "term": "fish",
         "ar": "سمك",
+        "de": "Fisch",
         "fr": "poisson",
         "tags": ["food"],
         "image": "fish"
@@ -1452,6 +1649,7 @@
       {
         "term": "rice",
         "ar": "أرز",
+        "de": "Reis",
         "fr": "riz",
         "tags": ["food"],
         "image": "rice"
@@ -1459,6 +1657,7 @@
       {
         "term": "pizza",
         "ar": "بيتزا",
+        "de": "Pizza",
         "fr": "pizza",
         "tags": ["food"],
         "image": "pizza"
@@ -1466,6 +1665,7 @@
       {
         "term": "sandwich",
         "ar": "شطيرة",
+        "de": "Sandwich",
         "fr": "sandwich",
         "tags": ["food"],
         "image": "sandwich"
@@ -1473,6 +1673,7 @@
       {
         "term": "salad",
         "ar": "سلطة",
+        "de": "Salat",
         "fr": "salade",
         "tags": ["food"],
         "image": "salad"
@@ -1480,6 +1681,7 @@
       {
         "term": "soup",
         "ar": "حساء",
+        "de": "Suppe",
         "fr": "soupe",
         "tags": ["food"],
         "image": "soup"
@@ -1487,6 +1689,7 @@
       {
         "term": "cake",
         "ar": "كعكة",
+        "de": "Kuchen",
         "fr": "gâteau",
         "tags": ["food"],
         "image": "cake"
@@ -1494,6 +1697,7 @@
       {
         "term": "chocolate",
         "ar": "شوكولاتة",
+        "de": "Schokolade",
         "fr": "chocolat",
         "tags": ["food"],
         "image": "chocolate"
@@ -1501,6 +1705,7 @@
       {
         "term": "ice cream",
         "ar": "مثلجات",
+        "de": "Eis",
         "fr": "glace",
         "tags": ["food"],
         "image": "ice-cream"
@@ -1508,6 +1713,7 @@
       {
         "term": "cream",
         "ar": "قشدة",
+        "de": "Sahne",
         "fr": "crème",
         "tags": ["food"],
         "image": "cream"
@@ -1515,6 +1721,7 @@
       {
         "term": "sugar",
         "ar": "سكر",
+        "de": "Zucker",
         "fr": "sucre",
         "tags": ["food"],
         "image": "sugar"
@@ -1522,6 +1729,7 @@
       {
         "term": "salt",
         "ar": "ملح",
+        "de": "Salz",
         "fr": "sel",
         "tags": ["food"],
         "image": "salt"
@@ -1529,6 +1737,7 @@
       {
         "term": "pepper",
         "ar": "فلفل",
+        "de": "Pfeffer",
         "fr": "poivre",
         "tags": ["food"],
         "image": "pepper"
@@ -1536,6 +1745,7 @@
       {
         "term": "water",
         "ar": "ماء",
+        "de": "Wasser",
         "fr": "eau",
         "tags": ["food"],
         "image": "water"
@@ -1543,6 +1753,7 @@
       {
         "term": "juice",
         "ar": "عصير",
+        "de": "Saft",
         "fr": "jus",
         "tags": ["food"],
         "image": "juice"
@@ -1550,6 +1761,7 @@
       {
         "term": "coffee",
         "ar": "قهوة",
+        "de": "Kaffee",
         "fr": "café",
         "tags": ["food"],
         "image": "coffee"
@@ -1557,6 +1769,7 @@
       {
         "term": "tea",
         "ar": "شاي",
+        "de": "Tee",
         "fr": "thé",
         "tags": ["food"],
         "image": "tea"
@@ -1564,6 +1777,7 @@
       {
         "term": "beer",
         "ar": "جعة",
+        "de": "Bier",
         "fr": "bière",
         "tags": ["food"],
         "image": "beer"
@@ -1571,6 +1785,7 @@
       {
         "term": "wine",
         "ar": "نبيذ",
+        "de": "Wein",
         "fr": "vin",
         "tags": ["food"],
         "image": "wine"
@@ -1578,6 +1793,7 @@
       {
         "term": "drink",
         "ar": "مشروب",
+        "de": "Getränk",
         "fr": "boisson",
         "tags": ["food"],
         "image": "drink"
@@ -1585,6 +1801,7 @@
       {
         "term": "breakfast",
         "ar": "فطور",
+        "de": "Frühstück",
         "fr": "petit-déjeuner",
         "tags": ["food"],
         "image": "breakfast"
@@ -1592,6 +1809,7 @@
       {
         "term": "lunch",
         "ar": "غداء",
+        "de": "Mittagessen",
         "fr": "déjeuner",
         "tags": ["food"],
         "image": "lunch"
@@ -1599,6 +1817,7 @@
       {
         "term": "dinner",
         "ar": "عشاء",
+        "de": "Abendessen",
         "fr": "dîner",
         "tags": ["food"],
         "image": "dinner"
@@ -1606,6 +1825,7 @@
       {
         "term": "meal",
         "ar": "وجبة",
+        "de": "Mahlzeit",
         "fr": "repas",
         "tags": ["food"],
         "image": "meal"
@@ -1613,6 +1833,7 @@
       {
         "term": "menu",
         "ar": "قائمة الطعام",
+        "de": "Speisekarte",
         "fr": "menu",
         "tags": ["food"],
         "image": "menu"
@@ -1620,6 +1841,7 @@
       {
         "term": "order",
         "ar": "يطلب",
+        "de": "bestellen",
         "fr": "commander",
         "tags": ["food"],
         "image": "order"
@@ -1627,6 +1849,7 @@
       {
         "term": "dish",
         "ar": "طبق",
+        "de": "Gericht",
         "fr": "plat",
         "tags": ["food"],
         "image": "dish"
@@ -1634,6 +1857,7 @@
       {
         "term": "cup",
         "ar": "فنجان",
+        "de": "Tasse",
         "fr": "tasse",
         "tags": ["food"],
         "image": "cup"
@@ -1641,6 +1865,7 @@
       {
         "term": "glass",
         "ar": "كأس",
+        "de": "Glas",
         "fr": "verre",
         "tags": ["food"],
         "image": "glass"
@@ -1648,6 +1873,7 @@
       {
         "term": "bottle",
         "ar": "زجاجة",
+        "de": "Flasche",
         "fr": "bouteille",
         "tags": ["food"],
         "image": "bottle"
@@ -1655,6 +1881,7 @@
       {
         "term": "diet",
         "ar": "نظام غذائي",
+        "de": "Ernährung",
         "fr": "régime",
         "tags": ["food"],
         "image": "diet"
@@ -1662,6 +1889,7 @@
       {
         "term": "cooking",
         "ar": "طبخ",
+        "de": "Kochen",
         "fr": "cuisine",
         "tags": ["food"],
         "image": "cooking"
@@ -1669,6 +1897,7 @@
       {
         "term": "cook",
         "ar": "يطبخ",
+        "de": "kochen",
         "fr": "cuisiner",
         "tags": ["food"],
         "image": "cook"
@@ -1676,6 +1905,7 @@
       {
         "term": "eat",
         "ar": "يأكل",
+        "de": "essen",
         "fr": "manger",
         "tags": ["food"],
         "image": "eat"
@@ -1683,6 +1913,7 @@
       {
         "term": "hungry",
         "ar": "جائع",
+        "de": "hungrig",
         "fr": "affamé",
         "tags": ["food"],
         "image": "hungry"
@@ -1690,6 +1921,7 @@
       {
         "term": "thirsty",
         "ar": "عطشان",
+        "de": "durstig",
         "fr": "assoiffé",
         "tags": ["food"],
         "image": "thirsty"
@@ -1697,6 +1929,7 @@
       {
         "term": "delicious",
         "ar": "لذيذ",
+        "de": "lecker",
         "fr": "délicieux",
         "tags": ["food"],
         "image": "delicious"
@@ -1707,7 +1940,7 @@
     "id": "en-a1-travel",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Travel & transport",
@@ -1723,6 +1956,7 @@
       {
         "term": "travel",
         "ar": "يسافر",
+        "de": "reisen",
         "fr": "voyager",
         "tags": ["travel"],
         "image": "travel"
@@ -1730,6 +1964,7 @@
       {
         "term": "trip",
         "ar": "رحلة قصيرة",
+        "de": "Ausflug",
         "fr": "excursion",
         "tags": ["travel"],
         "image": "trip"
@@ -1737,6 +1972,7 @@
       {
         "term": "journey",
         "ar": "رحلة",
+        "de": "Reise",
         "fr": "voyage",
         "tags": ["travel"],
         "image": "journey"
@@ -1744,6 +1980,7 @@
       {
         "term": "holiday",
         "ar": "عطلة",
+        "de": "Urlaub",
         "fr": "vacances",
         "tags": ["travel"],
         "image": "holiday"
@@ -1751,6 +1988,7 @@
       {
         "term": "vacation",
         "ar": "إجازة",
+        "de": "Ferien",
         "fr": "vacances",
         "tags": ["travel"],
         "image": "vacation"
@@ -1758,6 +1996,7 @@
       {
         "term": "tourist",
         "ar": "سائح",
+        "de": "Tourist",
         "fr": "touriste",
         "tags": ["travel"],
         "image": "tourist"
@@ -1765,6 +2004,7 @@
       {
         "term": "visitor",
         "ar": "زائر",
+        "de": "Besucher",
         "fr": "visiteur",
         "tags": ["travel"],
         "image": "visitor"
@@ -1772,6 +2012,7 @@
       {
         "term": "passport",
         "ar": "جواز سفر",
+        "de": "Reisepass",
         "fr": "passeport",
         "tags": ["travel"],
         "image": "passport"
@@ -1779,6 +2020,7 @@
       {
         "term": "ticket",
         "ar": "تذكرة",
+        "de": "Fahrkarte",
         "fr": "billet",
         "tags": ["travel"],
         "image": "ticket"
@@ -1786,6 +2028,7 @@
       {
         "term": "map",
         "ar": "خريطة",
+        "de": "Karte",
         "fr": "carte",
         "tags": ["travel"],
         "image": "map"
@@ -1793,6 +2036,7 @@
       {
         "term": "airport",
         "ar": "مطار",
+        "de": "Flughafen",
         "fr": "aéroport",
         "tags": ["travel"],
         "image": "airport"
@@ -1800,6 +2044,7 @@
       {
         "term": "plane",
         "ar": "طائرة",
+        "de": "Flugzeug",
         "fr": "avion",
         "tags": ["travel"],
         "image": "plane"
@@ -1807,6 +2052,7 @@
       {
         "term": "flight",
         "ar": "رحلة جوية",
+        "de": "Flug",
         "fr": "vol",
         "tags": ["travel"],
         "image": "flight"
@@ -1814,6 +2060,7 @@
       {
         "term": "fly",
         "ar": "يطير",
+        "de": "fliegen",
         "fr": "voler",
         "tags": ["travel"],
         "image": "fly"
@@ -1821,6 +2068,7 @@
       {
         "term": "train",
         "ar": "قطار",
+        "de": "Zug",
         "fr": "train",
         "tags": ["travel"],
         "image": "train"
@@ -1828,6 +2076,7 @@
       {
         "term": "station",
         "ar": "محطة",
+        "de": "Bahnhof",
         "fr": "gare",
         "tags": ["travel"],
         "image": "station"
@@ -1835,6 +2084,7 @@
       {
         "term": "bus",
         "ar": "حافلة",
+        "de": "Bus",
         "fr": "bus",
         "tags": ["travel"],
         "image": "bus"
@@ -1842,6 +2092,7 @@
       {
         "term": "taxi",
         "ar": "سيارة أجرة",
+        "de": "Taxi",
         "fr": "taxi",
         "tags": ["travel"],
         "image": "taxi"
@@ -1849,6 +2100,7 @@
       {
         "term": "car",
         "ar": "سيارة",
+        "de": "Auto",
         "fr": "voiture",
         "tags": ["travel"],
         "image": "car"
@@ -1856,6 +2108,7 @@
       {
         "term": "driver",
         "ar": "سائق",
+        "de": "Fahrer",
         "fr": "conducteur",
         "tags": ["travel"],
         "image": "driver"
@@ -1863,6 +2116,7 @@
       {
         "term": "drive",
         "ar": "يقود",
+        "de": "fahren",
         "fr": "conduire",
         "tags": ["travel"],
         "image": "drive"
@@ -1870,6 +2124,7 @@
       {
         "term": "bicycle",
         "ar": "دراجة هوائية",
+        "de": "Fahrrad",
         "fr": "bicyclette",
         "tags": ["travel"],
         "image": "bicycle"
@@ -1877,6 +2132,7 @@
       {
         "term": "bike",
         "ar": "دراجة",
+        "de": "Rad",
         "fr": "vélo",
         "tags": ["travel"],
         "image": "bike"
@@ -1884,6 +2140,7 @@
       {
         "term": "ride",
         "ar": "يركب",
+        "de": "fahren",
         "fr": "faire du vélo",
         "tags": ["travel"],
         "image": "ride"
@@ -1891,6 +2148,7 @@
       {
         "term": "boat",
         "ar": "قارب",
+        "de": "Boot",
         "fr": "bateau",
         "tags": ["travel"],
         "image": "boat"
@@ -1898,6 +2156,7 @@
       {
         "term": "traffic",
         "ar": "حركة المرور",
+        "de": "Verkehr",
         "fr": "circulation",
         "tags": ["travel"],
         "image": "traffic"
@@ -1905,6 +2164,7 @@
       {
         "term": "hotel",
         "ar": "فندق",
+        "de": "Hotel",
         "fr": "hôtel",
         "tags": ["travel"],
         "image": "hotel"
@@ -1912,6 +2172,7 @@
       {
         "term": "country",
         "ar": "بلد",
+        "de": "Land",
         "fr": "pays",
         "tags": ["travel"],
         "image": "country"
@@ -1919,6 +2180,7 @@
       {
         "term": "world",
         "ar": "عالم",
+        "de": "Welt",
         "fr": "monde",
         "tags": ["travel"],
         "image": "world"
@@ -1926,6 +2188,7 @@
       {
         "term": "kilometre",
         "ar": "كيلومتر",
+        "de": "Kilometer",
         "fr": "kilomètre",
         "tags": ["travel"],
         "image": "kilometre"
@@ -1933,12 +2196,14 @@
       {
         "term": "mile",
         "ar": "ميل",
+        "de": "Meile",
         "fr": "mile",
         "tags": ["travel"]
       },
       {
         "term": "arrive",
         "ar": "يصل",
+        "de": "ankommen",
         "fr": "arriver",
         "tags": ["travel"],
         "image": "arrive"
@@ -1946,6 +2211,7 @@
       {
         "term": "leave",
         "ar": "يغادر",
+        "de": "abfahren",
         "fr": "partir",
         "tags": ["travel"],
         "image": "leave"
@@ -1953,6 +2219,7 @@
       {
         "term": "visit",
         "ar": "يزور",
+        "de": "besuchen",
         "fr": "visiter",
         "tags": ["travel"],
         "image": "visit"
@@ -1960,6 +2227,7 @@
       {
         "term": "fast",
         "ar": "سريع",
+        "de": "schnell",
         "fr": "rapide",
         "tags": ["travel"],
         "image": "fast"
@@ -1967,6 +2235,7 @@
       {
         "term": "slow",
         "ar": "بطيء",
+        "de": "langsam",
         "fr": "lent",
         "tags": ["travel"],
         "image": "slow"
@@ -1977,7 +2246,7 @@
     "id": "en-a1-city",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · City & places",
@@ -1993,6 +2262,7 @@
       {
         "term": "city",
         "ar": "مدينة",
+        "de": "Stadt",
         "fr": "ville",
         "tags": ["city"],
         "image": "city"
@@ -2000,6 +2270,7 @@
       {
         "term": "town",
         "ar": "بلدة",
+        "de": "Kleinstadt",
         "fr": "petite ville",
         "tags": ["city"],
         "image": "town"
@@ -2007,6 +2278,7 @@
       {
         "term": "village",
         "ar": "قرية",
+        "de": "Dorf",
         "fr": "village",
         "tags": ["city"],
         "image": "village"
@@ -2014,6 +2286,7 @@
       {
         "term": "capital",
         "ar": "عاصمة",
+        "de": "Hauptstadt",
         "fr": "capitale",
         "tags": ["city"],
         "image": "capital"
@@ -2021,6 +2294,7 @@
       {
         "term": "street",
         "ar": "شارع",
+        "de": "Straße",
         "fr": "rue",
         "tags": ["city"],
         "image": "street"
@@ -2028,6 +2302,7 @@
       {
         "term": "road",
         "ar": "طريق",
+        "de": "Landstraße",
         "fr": "route",
         "tags": ["city"],
         "image": "road"
@@ -2035,6 +2310,7 @@
       {
         "term": "way",
         "ar": "طريق",
+        "de": "Weg",
         "fr": "chemin",
         "tags": ["city"],
         "image": "way"
@@ -2042,6 +2318,7 @@
       {
         "term": "place",
         "ar": "مكان",
+        "de": "Ort",
         "fr": "endroit",
         "tags": ["city"],
         "image": "place"
@@ -2049,6 +2326,7 @@
       {
         "term": "area",
         "ar": "منطقة",
+        "de": "Gegend",
         "fr": "quartier",
         "tags": ["city"],
         "image": "area"
@@ -2056,6 +2334,7 @@
       {
         "term": "centre",
         "ar": "مركز",
+        "de": "Zentrum",
         "fr": "centre",
         "tags": ["city"],
         "image": "centre"
@@ -2063,6 +2342,7 @@
       {
         "term": "building",
         "ar": "مبنى",
+        "de": "Gebäude",
         "fr": "bâtiment",
         "tags": ["city"],
         "image": "building"
@@ -2070,6 +2350,7 @@
       {
         "term": "bank",
         "ar": "مصرف",
+        "de": "Bank",
         "fr": "banque",
         "tags": ["city"],
         "image": "bank"
@@ -2077,6 +2358,7 @@
       {
         "term": "bar",
         "ar": "حانة",
+        "de": "Bar",
         "fr": "bar",
         "tags": ["city"],
         "image": "bar"
@@ -2084,6 +2366,7 @@
       {
         "term": "cafe",
         "ar": "مقهى",
+        "de": "Café",
         "fr": "café",
         "tags": ["city"],
         "image": "cafe"
@@ -2091,6 +2374,7 @@
       {
         "term": "restaurant",
         "ar": "مطعم",
+        "de": "Restaurant",
         "fr": "restaurant",
         "tags": ["city"],
         "image": "restaurant"
@@ -2098,6 +2382,7 @@
       {
         "term": "cinema",
         "ar": "سينما",
+        "de": "Kino",
         "fr": "cinéma",
         "tags": ["city"],
         "image": "cinema"
@@ -2105,6 +2390,7 @@
       {
         "term": "theatre",
         "ar": "مسرح",
+        "de": "Theater",
         "fr": "théâtre",
         "tags": ["city"],
         "image": "theatre"
@@ -2112,6 +2398,7 @@
       {
         "term": "museum",
         "ar": "متحف",
+        "de": "Museum",
         "fr": "musée",
         "tags": ["city"],
         "image": "museum"
@@ -2119,6 +2406,7 @@
       {
         "term": "library",
         "ar": "مكتبة",
+        "de": "Bibliothek",
         "fr": "bibliothèque",
         "tags": ["city"],
         "image": "library"
@@ -2126,6 +2414,7 @@
       {
         "term": "park",
         "ar": "حديقة عامة",
+        "de": "Park",
         "fr": "parc",
         "tags": ["city"],
         "image": "park"
@@ -2133,6 +2422,7 @@
       {
         "term": "police",
         "ar": "شرطة",
+        "de": "Polizei",
         "fr": "police",
         "tags": ["city"],
         "image": "police"
@@ -2140,6 +2430,7 @@
       {
         "term": "post",
         "ar": "بريد",
+        "de": "Post",
         "fr": "poste",
         "tags": ["city"],
         "image": "post"
@@ -2147,6 +2438,7 @@
       {
         "term": "north",
         "ar": "شمال",
+        "de": "Norden",
         "fr": "nord",
         "tags": ["city"],
         "image": "north"
@@ -2154,6 +2446,7 @@
       {
         "term": "south",
         "ar": "جنوب",
+        "de": "Süden",
         "fr": "sud",
         "tags": ["city"],
         "image": "south"
@@ -2161,6 +2454,7 @@
       {
         "term": "east",
         "ar": "شرق",
+        "de": "Osten",
         "fr": "est",
         "tags": ["city"],
         "image": "east"
@@ -2168,6 +2462,7 @@
       {
         "term": "west",
         "ar": "غرب",
+        "de": "Westen",
         "fr": "ouest",
         "tags": ["city"],
         "image": "west"
@@ -2175,6 +2470,7 @@
       {
         "term": "left",
         "ar": "يسار",
+        "de": "links",
         "fr": "gauche",
         "tags": ["city"],
         "image": "left"
@@ -2182,6 +2478,7 @@
       {
         "term": "right",
         "ar": "يمين",
+        "de": "rechts",
         "fr": "droite",
         "tags": ["city"],
         "image": "right"
@@ -2189,6 +2486,7 @@
       {
         "term": "front",
         "ar": "أمام",
+        "de": "Vorderseite",
         "fr": "devant",
         "tags": ["city"],
         "image": "front"
@@ -2196,6 +2494,7 @@
       {
         "term": "here",
         "ar": "هنا",
+        "de": "hier",
         "fr": "ici",
         "tags": ["city"],
         "image": "here"
@@ -2203,6 +2502,7 @@
       {
         "term": "there",
         "ar": "هناك",
+        "de": "dort",
         "fr": "là-bas",
         "tags": ["city"],
         "image": "there"
@@ -2210,6 +2510,7 @@
       {
         "term": "far",
         "ar": "بعيد",
+        "de": "weit",
         "fr": "loin",
         "tags": ["city"],
         "image": "far"
@@ -2217,6 +2518,7 @@
       {
         "term": "near",
         "ar": "قريب",
+        "de": "nah",
         "fr": "près",
         "tags": ["city"],
         "image": "near"
@@ -2224,6 +2526,7 @@
       {
         "term": "next to",
         "ar": "بجانب",
+        "de": "neben",
         "fr": "à côté de",
         "tags": ["city"],
         "image": "next-to"
@@ -2231,6 +2534,7 @@
       {
         "term": "outside",
         "ar": "خارج",
+        "de": "draußen",
         "fr": "dehors",
         "tags": ["city"],
         "image": "outside"
@@ -2238,6 +2542,7 @@
       {
         "term": "up",
         "ar": "أعلى",
+        "de": "hoch",
         "fr": "en haut",
         "tags": ["city"],
         "image": "up"
@@ -2245,6 +2550,7 @@
       {
         "term": "down",
         "ar": "أسفل",
+        "de": "runter",
         "fr": "en bas",
         "tags": ["city"],
         "image": "down"
@@ -2252,6 +2558,7 @@
       {
         "term": "away",
         "ar": "بعيدًا",
+        "de": "weg",
         "fr": "loin",
         "tags": ["city"],
         "image": "away"
@@ -2262,7 +2569,7 @@
     "id": "en-a1-home",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Home",
@@ -2278,6 +2585,7 @@
       {
         "term": "home",
         "ar": "منزل",
+        "de": "Zuhause",
         "fr": "maison",
         "tags": ["home"],
         "image": "home"
@@ -2285,6 +2593,7 @@
       {
         "term": "house",
         "ar": "بيت",
+        "de": "Haus",
         "fr": "maison",
         "tags": ["home"],
         "image": "house"
@@ -2292,6 +2601,7 @@
       {
         "term": "flat",
         "ar": "شقة",
+        "de": "Wohnung",
         "fr": "appartement",
         "tags": ["home"],
         "image": "flat"
@@ -2299,6 +2609,7 @@
       {
         "term": "apartment",
         "ar": "شقة",
+        "de": "Apartment",
         "fr": "appartement",
         "tags": ["home"],
         "image": "apartment"
@@ -2306,6 +2617,7 @@
       {
         "term": "address",
         "ar": "عنوان",
+        "de": "Adresse",
         "fr": "adresse",
         "tags": ["home"],
         "image": "address"
@@ -2313,6 +2625,7 @@
       {
         "term": "room",
         "ar": "غرفة",
+        "de": "Zimmer",
         "fr": "pièce",
         "tags": ["home"],
         "image": "room"
@@ -2320,6 +2633,7 @@
       {
         "term": "bedroom",
         "ar": "غرفة النوم",
+        "de": "Schlafzimmer",
         "fr": "chambre",
         "tags": ["home"],
         "image": "bedroom"
@@ -2327,6 +2641,7 @@
       {
         "term": "bathroom",
         "ar": "حمّام",
+        "de": "Badezimmer",
         "fr": "salle de bain",
         "tags": ["home"],
         "image": "bathroom"
@@ -2334,6 +2649,7 @@
       {
         "term": "kitchen",
         "ar": "مطبخ",
+        "de": "Küche",
         "fr": "cuisine",
         "tags": ["home"],
         "image": "kitchen"
@@ -2341,6 +2657,7 @@
       {
         "term": "garden",
         "ar": "حديقة",
+        "de": "Garten",
         "fr": "jardin",
         "tags": ["home"],
         "image": "garden"
@@ -2348,6 +2665,7 @@
       {
         "term": "door",
         "ar": "باب",
+        "de": "Tür",
         "fr": "porte",
         "tags": ["home"],
         "image": "door"
@@ -2355,6 +2673,7 @@
       {
         "term": "window",
         "ar": "نافذة",
+        "de": "Fenster",
         "fr": "fenêtre",
         "tags": ["home"],
         "image": "window"
@@ -2362,6 +2681,7 @@
       {
         "term": "wall",
         "ar": "جدار",
+        "de": "Wand",
         "fr": "mur",
         "tags": ["home"],
         "image": "wall"
@@ -2369,12 +2689,14 @@
       {
         "term": "floor",
         "ar": "أرضية",
+        "de": "Boden",
         "fr": "sol",
         "tags": ["home"]
       },
       {
         "term": "table",
         "ar": "طاولة",
+        "de": "Tisch",
         "fr": "table",
         "tags": ["home"],
         "image": "table"
@@ -2382,6 +2704,7 @@
       {
         "term": "chair",
         "ar": "كرسي",
+        "de": "Stuhl",
         "fr": "chaise",
         "tags": ["home"],
         "image": "chair"
@@ -2389,6 +2712,7 @@
       {
         "term": "bed",
         "ar": "سرير",
+        "de": "Bett",
         "fr": "lit",
         "tags": ["home"],
         "image": "bed"
@@ -2396,6 +2720,7 @@
       {
         "term": "bath",
         "ar": "حوض الاستحمام",
+        "de": "Badewanne",
         "fr": "baignoire",
         "tags": ["home"],
         "image": "bath"
@@ -2403,6 +2728,7 @@
       {
         "term": "shower",
         "ar": "دُش",
+        "de": "Dusche",
         "fr": "douche",
         "tags": ["home"],
         "image": "shower"
@@ -2410,6 +2736,7 @@
       {
         "term": "toilet",
         "ar": "مرحاض",
+        "de": "Toilette",
         "fr": "toilettes",
         "tags": ["home"],
         "image": "toilet"
@@ -2417,6 +2744,7 @@
       {
         "term": "key",
         "ar": "مفتاح",
+        "de": "Schlüssel",
         "fr": "clé",
         "tags": ["home"],
         "image": "key"
@@ -2424,6 +2752,7 @@
       {
         "term": "light",
         "ar": "ضوء",
+        "de": "Licht",
         "fr": "lumière",
         "tags": ["home"],
         "image": "light"
@@ -2431,6 +2760,7 @@
       {
         "term": "box",
         "ar": "صندوق",
+        "de": "Kiste",
         "fr": "boîte",
         "tags": ["home"],
         "image": "box"
@@ -2438,6 +2768,7 @@
       {
         "term": "upstairs",
         "ar": "في الطابق العلوي",
+        "de": "oben",
         "fr": "en haut",
         "tags": ["home"],
         "image": "upstairs"
@@ -2445,6 +2776,7 @@
       {
         "term": "downstairs",
         "ar": "في الطابق السفلي",
+        "de": "unten",
         "fr": "en bas",
         "tags": ["home"],
         "image": "downstairs"
@@ -2452,6 +2784,7 @@
       {
         "term": "live",
         "ar": "يسكن",
+        "de": "wohnen",
         "fr": "habiter",
         "tags": ["home"],
         "image": "live"
@@ -2459,6 +2792,7 @@
       {
         "term": "sleep",
         "ar": "ينام",
+        "de": "schlafen",
         "fr": "dormir",
         "tags": ["home"],
         "image": "sleep"
@@ -2466,6 +2800,7 @@
       {
         "term": "wake",
         "ar": "يستيقظ",
+        "de": "aufwachen",
         "fr": "se réveiller",
         "tags": ["home"],
         "image": "wake"
@@ -2473,6 +2808,7 @@
       {
         "term": "wash",
         "ar": "يغسل",
+        "de": "waschen",
         "fr": "laver",
         "tags": ["home"],
         "image": "wash"
@@ -2480,6 +2816,7 @@
       {
         "term": "clean",
         "ar": "نظيف",
+        "de": "sauber",
         "fr": "propre",
         "tags": ["home"],
         "image": "clean"
@@ -2487,6 +2824,7 @@
       {
         "term": "dirty",
         "ar": "متسخ",
+        "de": "schmutzig",
         "fr": "sale",
         "tags": ["home"],
         "image": "dirty"
@@ -2497,7 +2835,7 @@
     "id": "en-a1-body",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Body & health",
@@ -2513,6 +2851,7 @@
       {
         "term": "body",
         "ar": "جسم",
+        "de": "Körper",
         "fr": "corps",
         "tags": ["body"],
         "image": "body"
@@ -2520,6 +2859,7 @@
       {
         "term": "head",
         "ar": "رأس",
+        "de": "Kopf",
         "fr": "tête",
         "tags": ["body"],
         "image": "head"
@@ -2527,6 +2867,7 @@
       {
         "term": "face",
         "ar": "وجه",
+        "de": "Gesicht",
         "fr": "visage",
         "tags": ["body"],
         "image": "face"
@@ -2534,6 +2875,7 @@
       {
         "term": "eye",
         "ar": "عين",
+        "de": "Auge",
         "fr": "œil",
         "tags": ["body"],
         "image": "eye"
@@ -2541,6 +2883,7 @@
       {
         "term": "ear",
         "ar": "أذن",
+        "de": "Ohr",
         "fr": "oreille",
         "tags": ["body"],
         "image": "ear"
@@ -2548,6 +2891,7 @@
       {
         "term": "nose",
         "ar": "أنف",
+        "de": "Nase",
         "fr": "nez",
         "tags": ["body"],
         "image": "nose"
@@ -2555,6 +2899,7 @@
       {
         "term": "mouth",
         "ar": "فم",
+        "de": "Mund",
         "fr": "bouche",
         "tags": ["body"],
         "image": "mouth"
@@ -2562,6 +2907,7 @@
       {
         "term": "tooth",
         "ar": "سن",
+        "de": "Zahn",
         "fr": "dent",
         "tags": ["body"],
         "image": "tooth"
@@ -2569,6 +2915,7 @@
       {
         "term": "hair",
         "ar": "شعر",
+        "de": "Haare",
         "fr": "cheveux",
         "tags": ["body"],
         "image": "hair"
@@ -2576,6 +2923,7 @@
       {
         "term": "arm",
         "ar": "ذراع",
+        "de": "Arm",
         "fr": "bras",
         "tags": ["body"],
         "image": "arm"
@@ -2583,6 +2931,7 @@
       {
         "term": "hand",
         "ar": "يد",
+        "de": "Hand",
         "fr": "main",
         "tags": ["body"],
         "image": "hand"
@@ -2590,6 +2939,7 @@
       {
         "term": "leg",
         "ar": "ساق",
+        "de": "Bein",
         "fr": "jambe",
         "tags": ["body"],
         "image": "leg"
@@ -2597,6 +2947,7 @@
       {
         "term": "foot",
         "ar": "قدم",
+        "de": "Fuß",
         "fr": "pied",
         "tags": ["body"],
         "image": "foot"
@@ -2604,6 +2955,7 @@
       {
         "term": "back",
         "ar": "ظهر",
+        "de": "Rücken",
         "fr": "dos",
         "tags": ["body"],
         "image": "back"
@@ -2611,6 +2963,7 @@
       {
         "term": "health",
         "ar": "صحة",
+        "de": "Gesundheit",
         "fr": "santé",
         "tags": ["body"],
         "image": "health"
@@ -2618,6 +2971,7 @@
       {
         "term": "healthy",
         "ar": "صحي",
+        "de": "gesund",
         "fr": "en bonne santé",
         "tags": ["body"],
         "image": "healthy"
@@ -2625,6 +2979,7 @@
       {
         "term": "sick",
         "ar": "مريض",
+        "de": "krank",
         "fr": "malade",
         "tags": ["body"],
         "image": "sick"
@@ -2632,6 +2987,7 @@
       {
         "term": "doctor",
         "ar": "طبيب",
+        "de": "Arzt",
         "fr": "médecin",
         "tags": ["body"],
         "image": "doctor"
@@ -2639,6 +2995,7 @@
       {
         "term": "nurse",
         "ar": "ممرض",
+        "de": "Krankenpfleger",
         "fr": "infirmier",
         "tags": ["body"],
         "image": "nurse"
@@ -2646,6 +3003,7 @@
       {
         "term": "hospital",
         "ar": "مستشفى",
+        "de": "Krankenhaus",
         "fr": "hôpital",
         "tags": ["body"],
         "image": "hospital"
@@ -2653,6 +3011,7 @@
       {
         "term": "fat",
         "ar": "سمين",
+        "de": "dick",
         "fr": "gros",
         "tags": ["body"],
         "image": "fat"
@@ -2660,6 +3019,7 @@
       {
         "term": "tall",
         "ar": "طويل",
+        "de": "groß",
         "fr": "grand",
         "tags": ["body"],
         "image": "tall"
@@ -2670,7 +3030,7 @@
     "id": "en-a1-clothes",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Clothes & colours",
@@ -2686,6 +3046,7 @@
       {
         "term": "clothes",
         "ar": "ملابس",
+        "de": "Kleidung",
         "fr": "vêtements",
         "tags": ["clothes"],
         "image": "clothes"
@@ -2693,6 +3054,7 @@
       {
         "term": "shirt",
         "ar": "قميص",
+        "de": "Hemd",
         "fr": "chemise",
         "tags": ["clothes"],
         "image": "shirt"
@@ -2700,6 +3062,7 @@
       {
         "term": "T-shirt",
         "ar": "قميص قصير الأكمام",
+        "de": "T-Shirt",
         "fr": "tee-shirt",
         "tags": ["clothes"],
         "image": "t-shirt"
@@ -2707,6 +3070,7 @@
       {
         "term": "trousers",
         "ar": "بنطال",
+        "de": "Hose",
         "fr": "pantalon",
         "tags": ["clothes"],
         "image": "trousers"
@@ -2714,6 +3078,7 @@
       {
         "term": "jeans",
         "ar": "جينز",
+        "de": "Jeans",
         "fr": "jean",
         "tags": ["clothes"],
         "image": "jeans"
@@ -2721,6 +3086,7 @@
       {
         "term": "dress",
         "ar": "فستان",
+        "de": "Kleid",
         "fr": "robe",
         "tags": ["clothes"],
         "image": "dress"
@@ -2728,6 +3094,7 @@
       {
         "term": "skirt",
         "ar": "تنورة",
+        "de": "Rock",
         "fr": "jupe",
         "tags": ["clothes"],
         "image": "skirt"
@@ -2735,6 +3102,7 @@
       {
         "term": "sweater",
         "ar": "كنزة",
+        "de": "Pullover",
         "fr": "pull",
         "tags": ["clothes"],
         "image": "sweater"
@@ -2742,6 +3110,7 @@
       {
         "term": "jacket",
         "ar": "سترة",
+        "de": "Jacke",
         "fr": "veste",
         "tags": ["clothes"],
         "image": "jacket"
@@ -2749,6 +3118,7 @@
       {
         "term": "coat",
         "ar": "معطف",
+        "de": "Mantel",
         "fr": "manteau",
         "tags": ["clothes"],
         "image": "coat"
@@ -2756,6 +3126,7 @@
       {
         "term": "hat",
         "ar": "قبعة",
+        "de": "Hut",
         "fr": "chapeau",
         "tags": ["clothes"],
         "image": "hat"
@@ -2763,6 +3134,7 @@
       {
         "term": "shoe",
         "ar": "حذاء",
+        "de": "Schuh",
         "fr": "chaussure",
         "tags": ["clothes"],
         "image": "shoe"
@@ -2770,6 +3142,7 @@
       {
         "term": "boot",
         "ar": "جزمة",
+        "de": "Stiefel",
         "fr": "botte",
         "tags": ["clothes"],
         "image": "boot"
@@ -2777,6 +3150,7 @@
       {
         "term": "umbrella",
         "ar": "مظلة",
+        "de": "Regenschirm",
         "fr": "parapluie",
         "tags": ["clothes"],
         "image": "umbrella"
@@ -2784,6 +3158,7 @@
       {
         "term": "style",
         "ar": "أسلوب",
+        "de": "Stil",
         "fr": "style",
         "tags": ["clothes"],
         "image": "style"
@@ -2791,6 +3166,7 @@
       {
         "term": "wear",
         "ar": "يرتدي",
+        "de": "tragen",
         "fr": "porter",
         "tags": ["clothes"],
         "image": "wear"
@@ -2798,6 +3174,7 @@
       {
         "term": "colour",
         "ar": "لون",
+        "de": "Farbe",
         "fr": "couleur",
         "tags": ["clothes"],
         "image": "colour"
@@ -2805,6 +3182,7 @@
       {
         "term": "red",
         "ar": "أحمر",
+        "de": "rot",
         "fr": "rouge",
         "tags": ["clothes"],
         "image": "red"
@@ -2812,6 +3190,7 @@
       {
         "term": "blue",
         "ar": "أزرق",
+        "de": "blau",
         "fr": "bleu",
         "tags": ["clothes"],
         "image": "blue"
@@ -2819,6 +3198,7 @@
       {
         "term": "green",
         "ar": "أخضر",
+        "de": "grün",
         "fr": "vert",
         "tags": ["clothes"],
         "image": "green"
@@ -2826,6 +3206,7 @@
       {
         "term": "yellow",
         "ar": "أصفر",
+        "de": "gelb",
         "fr": "jaune",
         "tags": ["clothes"],
         "image": "yellow"
@@ -2833,6 +3214,7 @@
       {
         "term": "black",
         "ar": "أسود",
+        "de": "schwarz",
         "fr": "noir",
         "tags": ["clothes"],
         "image": "black"
@@ -2840,6 +3222,7 @@
       {
         "term": "white",
         "ar": "أبيض",
+        "de": "weiß",
         "fr": "blanc",
         "tags": ["clothes"],
         "image": "white"
@@ -2847,6 +3230,7 @@
       {
         "term": "brown",
         "ar": "بني",
+        "de": "braun",
         "fr": "marron",
         "tags": ["clothes"],
         "image": "brown"
@@ -2854,6 +3238,7 @@
       {
         "term": "grey",
         "ar": "رمادي",
+        "de": "grau",
         "fr": "gris",
         "tags": ["clothes"],
         "image": "grey"
@@ -2861,6 +3246,7 @@
       {
         "term": "pink",
         "ar": "وردي",
+        "de": "rosa",
         "fr": "rose",
         "tags": ["clothes"],
         "image": "pink"
@@ -2868,6 +3254,7 @@
       {
         "term": "purple",
         "ar": "بنفسجي",
+        "de": "lila",
         "fr": "violet",
         "tags": ["clothes"],
         "image": "purple"
@@ -2875,6 +3262,7 @@
       {
         "term": "blonde",
         "ar": "أشقر",
+        "de": "blond",
         "fr": "blond",
         "tags": ["clothes"],
         "image": "blonde"
@@ -2885,7 +3273,7 @@
     "id": "en-a1-shopping",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Shopping & money",
@@ -2901,6 +3289,7 @@
       {
         "term": "shop",
         "ar": "متجر",
+        "de": "Geschäft",
         "fr": "magasin",
         "tags": ["shopping"],
         "image": "shop"
@@ -2908,6 +3297,7 @@
       {
         "term": "shopping",
         "ar": "تسوق",
+        "de": "Einkaufen",
         "fr": "courses",
         "tags": ["shopping"],
         "image": "shopping"
@@ -2915,6 +3305,7 @@
       {
         "term": "supermarket",
         "ar": "سوبرماركت",
+        "de": "Supermarkt",
         "fr": "supermarché",
         "tags": ["shopping"],
         "image": "supermarket"
@@ -2922,6 +3313,7 @@
       {
         "term": "market",
         "ar": "سوق",
+        "de": "Markt",
         "fr": "marché",
         "tags": ["shopping"],
         "image": "market"
@@ -2929,6 +3321,7 @@
       {
         "term": "customer",
         "ar": "زبون",
+        "de": "Kunde",
         "fr": "client",
         "tags": ["shopping"],
         "image": "customer"
@@ -2936,6 +3329,7 @@
       {
         "term": "product",
         "ar": "منتج",
+        "de": "Produkt",
         "fr": "produit",
         "tags": ["shopping"],
         "image": "product"
@@ -2943,6 +3337,7 @@
       {
         "term": "price",
         "ar": "سعر",
+        "de": "Preis",
         "fr": "prix",
         "tags": ["shopping"],
         "image": "price"
@@ -2950,6 +3345,7 @@
       {
         "term": "cost",
         "ar": "يكلّف",
+        "de": "kosten",
         "fr": "coûter",
         "tags": ["shopping"],
         "image": "cost"
@@ -2957,6 +3353,7 @@
       {
         "term": "bill",
         "ar": "فاتورة",
+        "de": "Rechnung",
         "fr": "addition",
         "tags": ["shopping"],
         "image": "bill"
@@ -2964,6 +3361,7 @@
       {
         "term": "card",
         "ar": "بطاقة",
+        "de": "Karte",
         "fr": "carte",
         "tags": ["shopping"],
         "image": "card"
@@ -2971,6 +3369,7 @@
       {
         "term": "bag",
         "ar": "حقيبة",
+        "de": "Tasche",
         "fr": "sac",
         "tags": ["shopping"],
         "image": "bag"
@@ -2978,6 +3377,7 @@
       {
         "term": "money",
         "ar": "مال",
+        "de": "Geld",
         "fr": "argent",
         "tags": ["shopping"],
         "image": "money"
@@ -2985,6 +3385,7 @@
       {
         "term": "cent",
         "ar": "سنت",
+        "de": "Cent",
         "fr": "centime",
         "tags": ["shopping"],
         "image": "cent"
@@ -2992,6 +3393,7 @@
       {
         "term": "euro",
         "ar": "يورو",
+        "de": "Euro",
         "fr": "euro",
         "tags": ["shopping"],
         "image": "euro"
@@ -2999,6 +3401,7 @@
       {
         "term": "dollar",
         "ar": "دولار",
+        "de": "Dollar",
         "fr": "dollar",
         "tags": ["shopping"],
         "image": "dollar"
@@ -3006,6 +3409,7 @@
       {
         "term": "pound",
         "ar": "جنيه",
+        "de": "Pfund",
         "fr": "livre",
         "tags": ["shopping"],
         "image": "pound"
@@ -3013,6 +3417,7 @@
       {
         "term": "buy",
         "ar": "يشتري",
+        "de": "kaufen",
         "fr": "acheter",
         "tags": ["shopping"],
         "image": "buy"
@@ -3020,6 +3425,7 @@
       {
         "term": "sell",
         "ar": "يبيع",
+        "de": "verkaufen",
         "fr": "vendre",
         "tags": ["shopping"],
         "image": "sell"
@@ -3027,6 +3433,7 @@
       {
         "term": "pay",
         "ar": "يدفع",
+        "de": "bezahlen",
         "fr": "payer",
         "tags": ["shopping"],
         "image": "pay"
@@ -3034,6 +3441,7 @@
       {
         "term": "spend",
         "ar": "ينفق",
+        "de": "ausgeben",
         "fr": "dépenser",
         "tags": ["shopping"],
         "image": "spend"
@@ -3041,6 +3449,7 @@
       {
         "term": "cheap",
         "ar": "رخيص",
+        "de": "billig",
         "fr": "bon marché",
         "tags": ["shopping"],
         "image": "cheap"
@@ -3048,6 +3457,7 @@
       {
         "term": "expensive",
         "ar": "غالٍ",
+        "de": "teuer",
         "fr": "cher",
         "tags": ["shopping"],
         "image": "expensive"
@@ -3055,6 +3465,7 @@
       {
         "term": "free",
         "ar": "مجاني",
+        "de": "kostenlos",
         "fr": "gratuit",
         "tags": ["shopping"],
         "image": "free"
@@ -3062,6 +3473,7 @@
       {
         "term": "rich",
         "ar": "غني",
+        "de": "reich",
         "fr": "riche",
         "tags": ["shopping"],
         "image": "rich"
@@ -3069,6 +3481,7 @@
       {
         "term": "poor",
         "ar": "فقير",
+        "de": "arm",
         "fr": "pauvre",
         "tags": ["shopping"],
         "image": "poor"
@@ -3079,7 +3492,7 @@
     "id": "en-a1-school",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · School & learning",
@@ -3095,6 +3508,7 @@
       {
         "term": "school",
         "ar": "مدرسة",
+        "de": "Schule",
         "fr": "école",
         "tags": ["school"],
         "image": "school"
@@ -3102,6 +3516,7 @@
       {
         "term": "class",
         "ar": "صف",
+        "de": "Klasse",
         "fr": "classe",
         "tags": ["school"],
         "image": "class"
@@ -3109,6 +3524,7 @@
       {
         "term": "classroom",
         "ar": "قاعة الدرس",
+        "de": "Klassenzimmer",
         "fr": "salle de classe",
         "tags": ["school"],
         "image": "classroom"
@@ -3116,6 +3532,7 @@
       {
         "term": "teacher",
         "ar": "معلم",
+        "de": "Lehrer",
         "fr": "professeur",
         "tags": ["school"],
         "image": "teacher"
@@ -3123,6 +3540,7 @@
       {
         "term": "student",
         "ar": "طالب",
+        "de": "Schüler",
         "fr": "élève",
         "tags": ["school"],
         "image": "student"
@@ -3130,6 +3548,7 @@
       {
         "term": "lesson",
         "ar": "درس",
+        "de": "Unterrichtsstunde",
         "fr": "leçon",
         "tags": ["school"],
         "image": "lesson"
@@ -3137,6 +3556,7 @@
       {
         "term": "course",
         "ar": "دورة",
+        "de": "Kurs",
         "fr": "cours",
         "tags": ["school"],
         "image": "course"
@@ -3144,6 +3564,7 @@
       {
         "term": "college",
         "ar": "كلية",
+        "de": "Hochschule",
         "fr": "établissement d’enseignement supérieur",
         "tags": ["school"],
         "image": "college"
@@ -3151,6 +3572,7 @@
       {
         "term": "university",
         "ar": "جامعة",
+        "de": "Universität",
         "fr": "université",
         "tags": ["school"],
         "image": "university"
@@ -3158,6 +3580,7 @@
       {
         "term": "homework",
         "ar": "واجب منزلي",
+        "de": "Hausaufgaben",
         "fr": "devoirs",
         "tags": ["school"],
         "image": "homework"
@@ -3165,6 +3588,7 @@
       {
         "term": "exam",
         "ar": "امتحان",
+        "de": "Prüfung",
         "fr": "examen",
         "tags": ["school"],
         "image": "exam"
@@ -3172,6 +3596,7 @@
       {
         "term": "test",
         "ar": "اختبار",
+        "de": "Test",
         "fr": "test",
         "tags": ["school"],
         "image": "test"
@@ -3179,6 +3604,7 @@
       {
         "term": "exercise",
         "ar": "تمرين",
+        "de": "Übung",
         "fr": "exercice",
         "tags": ["school"],
         "image": "exercise"
@@ -3186,12 +3612,14 @@
       {
         "term": "practice",
         "ar": "ممارسة",
+        "de": "Übung",
         "fr": "entraînement",
         "tags": ["school"]
       },
       {
         "term": "book",
         "ar": "كتاب",
+        "de": "Buch",
         "fr": "livre",
         "tags": ["school"],
         "image": "book"
@@ -3199,6 +3627,7 @@
       {
         "term": "dictionary",
         "ar": "قاموس",
+        "de": "Wörterbuch",
         "fr": "dictionnaire",
         "tags": ["school"],
         "image": "dictionary"
@@ -3206,6 +3635,7 @@
       {
         "term": "pen",
         "ar": "قلم",
+        "de": "Kugelschreiber",
         "fr": "stylo",
         "tags": ["school"],
         "image": "pen"
@@ -3213,6 +3643,7 @@
       {
         "term": "pencil",
         "ar": "قلم رصاص",
+        "de": "Bleistift",
         "fr": "crayon",
         "tags": ["school"],
         "image": "pencil"
@@ -3220,6 +3651,7 @@
       {
         "term": "paper",
         "ar": "ورق",
+        "de": "Papier",
         "fr": "papier",
         "tags": ["school"],
         "image": "paper"
@@ -3227,6 +3659,7 @@
       {
         "term": "desk",
         "ar": "مكتب",
+        "de": "Schreibtisch",
         "fr": "bureau",
         "tags": ["school"],
         "image": "desk"
@@ -3234,6 +3667,7 @@
       {
         "term": "page",
         "ar": "صفحة",
+        "de": "Seite",
         "fr": "page",
         "tags": ["school"],
         "image": "page"
@@ -3241,6 +3675,7 @@
       {
         "term": "note",
         "ar": "ملاحظة",
+        "de": "Notiz",
         "fr": "note",
         "tags": ["school"],
         "image": "note"
@@ -3248,6 +3683,7 @@
       {
         "term": "list",
         "ar": "قائمة",
+        "de": "Liste",
         "fr": "liste",
         "tags": ["school"],
         "image": "list"
@@ -3255,6 +3691,7 @@
       {
         "term": "word",
         "ar": "كلمة",
+        "de": "Wort",
         "fr": "mot",
         "tags": ["school"],
         "image": "word"
@@ -3262,30 +3699,35 @@
       {
         "term": "sentence",
         "ar": "جملة",
+        "de": "Satz",
         "fr": "phrase",
         "tags": ["school"]
       },
       {
         "term": "phrase",
         "ar": "عبارة",
+        "de": "Ausdruck",
         "fr": "expression",
         "tags": ["school"]
       },
       {
         "term": "paragraph",
         "ar": "فقرة",
+        "de": "Absatz",
         "fr": "paragraphe",
         "tags": ["school"]
       },
       {
         "term": "text",
         "ar": "نص",
+        "de": "Text",
         "fr": "texte",
         "tags": ["school"]
       },
       {
         "term": "letter",
         "ar": "رسالة",
+        "de": "Brief",
         "fr": "lettre",
         "tags": ["school"],
         "image": "letter"
@@ -3293,24 +3735,28 @@
       {
         "term": "title",
         "ar": "عنوان",
+        "de": "Titel",
         "fr": "titre",
         "tags": ["school"]
       },
       {
         "term": "topic",
         "ar": "موضوع",
+        "de": "Thema",
         "fr": "sujet",
         "tags": ["school"]
       },
       {
         "term": "subject",
         "ar": "مادة دراسية",
+        "de": "Fach",
         "fr": "matière",
         "tags": ["school"]
       },
       {
         "term": "language",
         "ar": "لغة",
+        "de": "Sprache",
         "fr": "langue",
         "tags": ["school"],
         "image": "language"
@@ -3318,12 +3764,14 @@
       {
         "term": "spelling",
         "ar": "تهجئة",
+        "de": "Rechtschreibung",
         "fr": "orthographe",
         "tags": ["school"]
       },
       {
         "term": "reading",
         "ar": "قراءة",
+        "de": "Lesen",
         "fr": "lecture",
         "tags": ["school"],
         "image": "reading"
@@ -3331,6 +3779,7 @@
       {
         "term": "writing",
         "ar": "كتابة",
+        "de": "Schreiben",
         "fr": "écriture",
         "tags": ["school"],
         "image": "writing"
@@ -3338,6 +3787,7 @@
       {
         "term": "reader",
         "ar": "قارئ",
+        "de": "Leser",
         "fr": "lecteur",
         "tags": ["school"],
         "image": "reader"
@@ -3345,6 +3795,7 @@
       {
         "term": "question",
         "ar": "سؤال",
+        "de": "Frage",
         "fr": "question",
         "tags": ["school"],
         "image": "question"
@@ -3352,6 +3803,7 @@
       {
         "term": "answer",
         "ar": "جواب",
+        "de": "Antwort",
         "fr": "réponse",
         "tags": ["school"],
         "image": "answer"
@@ -3359,12 +3811,14 @@
       {
         "term": "example",
         "ar": "مثال",
+        "de": "Beispiel",
         "fr": "exemple",
         "tags": ["school"]
       },
       {
         "term": "mistake",
         "ar": "خطأ",
+        "de": "Fehler",
         "fr": "erreur",
         "tags": ["school"],
         "image": "mistake"
@@ -3372,6 +3826,7 @@
       {
         "term": "meaning",
         "ar": "معنى",
+        "de": "Bedeutung",
         "fr": "sens",
         "tags": ["school"],
         "image": "meaning"
@@ -3379,6 +3834,7 @@
       {
         "term": "idea",
         "ar": "فكرة",
+        "de": "Idee",
         "fr": "idée",
         "tags": ["school"],
         "image": "idea"
@@ -3386,12 +3842,14 @@
       {
         "term": "fact",
         "ar": "حقيقة",
+        "de": "Tatsache",
         "fr": "fait",
         "tags": ["school"]
       },
       {
         "term": "opinion",
         "ar": "رأي",
+        "de": "Meinung",
         "fr": "opinion",
         "tags": ["school"],
         "image": "opinion"
@@ -3399,30 +3857,35 @@
       {
         "term": "reason",
         "ar": "سبب",
+        "de": "Grund",
         "fr": "raison",
         "tags": ["school"]
       },
       {
         "term": "result",
         "ar": "نتيجة",
+        "de": "Ergebnis",
         "fr": "résultat",
         "tags": ["school"]
       },
       {
         "term": "point",
         "ar": "نقطة",
+        "de": "Punkt",
         "fr": "point",
         "tags": ["school"]
       },
       {
         "term": "rule",
         "ar": "قاعدة",
+        "de": "Regel",
         "fr": "règle",
         "tags": ["school"]
       },
       {
         "term": "chart",
         "ar": "رسم بياني",
+        "de": "Diagramm",
         "fr": "graphique",
         "tags": ["school"],
         "image": "chart"
@@ -3430,30 +3893,35 @@
       {
         "term": "line",
         "ar": "سطر",
+        "de": "Linie",
         "fr": "ligne",
         "tags": ["school"]
       },
       {
         "term": "section",
         "ar": "قسم",
+        "de": "Abschnitt",
         "fr": "section",
         "tags": ["school"]
       },
       {
         "term": "statement",
         "ar": "عبارة",
+        "de": "Aussage",
         "fr": "déclaration",
         "tags": ["school"]
       },
       {
         "term": "description",
         "ar": "وصف",
+        "de": "Beschreibung",
         "fr": "description",
         "tags": ["school"]
       },
       {
         "term": "dialogue",
         "ar": "حوار",
+        "de": "Dialog",
         "fr": "dialogue",
         "tags": ["school"],
         "image": "dialogue"
@@ -3461,6 +3929,7 @@
       {
         "term": "detail",
         "ar": "تفصيل",
+        "de": "Detail",
         "fr": "détail",
         "tags": ["school"],
         "image": "detail"
@@ -3468,12 +3937,14 @@
       {
         "term": "difference",
         "ar": "فرق",
+        "de": "Unterschied",
         "fr": "différence",
         "tags": ["school"]
       },
       {
         "term": "conversation",
         "ar": "محادثة",
+        "de": "Gespräch",
         "fr": "conversation",
         "tags": ["school"],
         "image": "conversation"
@@ -3481,6 +3952,7 @@
       {
         "term": "advice",
         "ar": "نصيحة",
+        "de": "Rat",
         "fr": "conseil",
         "tags": ["school"],
         "image": "advice"
@@ -3488,6 +3960,7 @@
       {
         "term": "article",
         "ar": "مقال",
+        "de": "Artikel",
         "fr": "article",
         "tags": ["school"],
         "image": "article"
@@ -3495,6 +3968,7 @@
       {
         "term": "science",
         "ar": "علم",
+        "de": "Wissenschaft",
         "fr": "science",
         "tags": ["school"],
         "image": "science"
@@ -3502,6 +3976,7 @@
       {
         "term": "history",
         "ar": "تاريخ",
+        "de": "Geschichte",
         "fr": "histoire",
         "tags": ["school"],
         "image": "history"
@@ -3509,6 +3984,7 @@
       {
         "term": "geography",
         "ar": "جغرافيا",
+        "de": "Erdkunde",
         "fr": "géographie",
         "tags": ["school"],
         "image": "geography"
@@ -3516,6 +3992,7 @@
       {
         "term": "study",
         "ar": "يدرس",
+        "de": "lernen",
         "fr": "étudier",
         "tags": ["school"],
         "image": "study"
@@ -3523,6 +4000,7 @@
       {
         "term": "learn",
         "ar": "يتعلم",
+        "de": "lernen",
         "fr": "apprendre",
         "tags": ["school"],
         "image": "learn"
@@ -3530,6 +4008,7 @@
       {
         "term": "teach",
         "ar": "يعلّم",
+        "de": "unterrichten",
         "fr": "enseigner",
         "tags": ["school"],
         "image": "teach"
@@ -3537,6 +4016,7 @@
       {
         "term": "read",
         "ar": "يقرأ",
+        "de": "lesen",
         "fr": "lire",
         "tags": ["school"],
         "image": "read"
@@ -3544,6 +4024,7 @@
       {
         "term": "write",
         "ar": "يكتب",
+        "de": "schreiben",
         "fr": "écrire",
         "tags": ["school"],
         "image": "write"
@@ -3551,12 +4032,14 @@
       {
         "term": "spell",
         "ar": "يتهجى",
+        "de": "buchstabieren",
         "fr": "épeler",
         "tags": ["school"]
       },
       {
         "term": "explain",
         "ar": "يشرح",
+        "de": "erklären",
         "fr": "expliquer",
         "tags": ["school"],
         "image": "explain"
@@ -3564,6 +4047,7 @@
       {
         "term": "repeat",
         "ar": "يكرر",
+        "de": "wiederholen",
         "fr": "répéter",
         "tags": ["school"],
         "image": "repeat"
@@ -3571,12 +4055,14 @@
       {
         "term": "describe",
         "ar": "يصف",
+        "de": "beschreiben",
         "fr": "décrire",
         "tags": ["school"]
       },
       {
         "term": "compare",
         "ar": "يقارن",
+        "de": "vergleichen",
         "fr": "comparer",
         "tags": ["school"],
         "image": "compare"
@@ -3584,6 +4070,7 @@
       {
         "term": "discuss",
         "ar": "يناقش",
+        "de": "diskutieren",
         "fr": "discuter",
         "tags": ["school"],
         "image": "discuss"
@@ -3591,6 +4078,7 @@
       {
         "term": "ask",
         "ar": "يسأل",
+        "de": "fragen",
         "fr": "demander",
         "tags": ["school"],
         "image": "ask"
@@ -3598,6 +4086,7 @@
       {
         "term": "correct",
         "ar": "صحيح",
+        "de": "richtig",
         "fr": "correct",
         "tags": ["school"],
         "image": "correct"
@@ -3605,6 +4094,7 @@
       {
         "term": "wrong",
         "ar": "خاطئ",
+        "de": "falsch",
         "fr": "faux",
         "tags": ["school"],
         "image": "wrong"
@@ -3612,6 +4102,7 @@
       {
         "term": "easy",
         "ar": "سهل",
+        "de": "leicht",
         "fr": "facile",
         "tags": ["school"],
         "image": "easy"
@@ -3619,6 +4110,7 @@
       {
         "term": "difficult",
         "ar": "صعب",
+        "de": "schwierig",
         "fr": "difficile",
         "tags": ["school"],
         "image": "difficult"
@@ -3626,6 +4118,7 @@
       {
         "term": "practise",
         "ar": "يتدرب",
+        "de": "üben",
         "fr": "s’entraîner",
         "tags": ["school"],
         "image": "practise"
@@ -3633,12 +4126,14 @@
       {
         "term": "form",
         "ar": "استمارة",
+        "de": "Formular",
         "fr": "formulaire",
         "tags": ["school"]
       },
       {
         "term": "problem",
         "ar": "مشكلة",
+        "de": "Problem",
         "fr": "problème",
         "tags": ["school"],
         "image": "problem"
@@ -3646,6 +4141,7 @@
       {
         "term": "situation",
         "ar": "موقف",
+        "de": "Situation",
         "fr": "situation",
         "tags": ["school"]
       }
@@ -3655,7 +4151,7 @@
     "id": "en-a1-work",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Work & jobs",
@@ -3671,6 +4167,7 @@
       {
         "term": "work",
         "ar": "يعمل",
+        "de": "arbeiten",
         "fr": "travailler",
         "tags": ["work"],
         "image": "work"
@@ -3678,6 +4175,7 @@
       {
         "term": "job",
         "ar": "وظيفة",
+        "de": "Job",
         "fr": "emploi",
         "tags": ["work"],
         "image": "job"
@@ -3685,6 +4183,7 @@
       {
         "term": "worker",
         "ar": "عامل",
+        "de": "Arbeiter",
         "fr": "travailleur",
         "tags": ["work"],
         "image": "worker"
@@ -3692,6 +4191,7 @@
       {
         "term": "office",
         "ar": "مكتب",
+        "de": "Büro",
         "fr": "bureau",
         "tags": ["work"],
         "image": "office"
@@ -3699,6 +4199,7 @@
       {
         "term": "company",
         "ar": "شركة",
+        "de": "Firma",
         "fr": "entreprise",
         "tags": ["work"],
         "image": "company"
@@ -3706,6 +4207,7 @@
       {
         "term": "business",
         "ar": "أعمال",
+        "de": "Geschäft",
         "fr": "affaires",
         "tags": ["work"],
         "image": "business"
@@ -3713,6 +4215,7 @@
       {
         "term": "career",
         "ar": "مسيرة مهنية",
+        "de": "Karriere",
         "fr": "carrière",
         "tags": ["work"],
         "image": "career"
@@ -3720,6 +4223,7 @@
       {
         "term": "meeting",
         "ar": "اجتماع",
+        "de": "Besprechung",
         "fr": "réunion",
         "tags": ["work"],
         "image": "meeting"
@@ -3727,6 +4231,7 @@
       {
         "term": "interview",
         "ar": "مقابلة",
+        "de": "Vorstellungsgespräch",
         "fr": "entretien",
         "tags": ["work"],
         "image": "interview"
@@ -3734,6 +4239,7 @@
       {
         "term": "project",
         "ar": "مشروع",
+        "de": "Projekt",
         "fr": "projet",
         "tags": ["work"],
         "image": "project"
@@ -3741,6 +4247,7 @@
       {
         "term": "plan",
         "ar": "خطة",
+        "de": "Plan",
         "fr": "plan",
         "tags": ["work"],
         "image": "plan"
@@ -3748,6 +4255,7 @@
       {
         "term": "report",
         "ar": "تقرير",
+        "de": "Bericht",
         "fr": "rapport",
         "tags": ["work"],
         "image": "report"
@@ -3755,6 +4263,7 @@
       {
         "term": "skill",
         "ar": "مهارة",
+        "de": "Fähigkeit",
         "fr": "compétence",
         "tags": ["work"],
         "image": "skill"
@@ -3762,6 +4271,7 @@
       {
         "term": "success",
         "ar": "نجاح",
+        "de": "Erfolg",
         "fr": "succès",
         "tags": ["work"],
         "image": "success"
@@ -3769,6 +4279,7 @@
       {
         "term": "artist",
         "ar": "فنان",
+        "de": "Künstler",
         "fr": "artiste",
         "tags": ["work"],
         "image": "artist"
@@ -3776,6 +4287,7 @@
       {
         "term": "writer",
         "ar": "كاتب",
+        "de": "Schriftsteller",
         "fr": "écrivain",
         "tags": ["work"],
         "image": "writer"
@@ -3783,6 +4295,7 @@
       {
         "term": "scientist",
         "ar": "عالِم",
+        "de": "Wissenschaftler",
         "fr": "scientifique",
         "tags": ["work"],
         "image": "scientist"
@@ -3790,6 +4303,7 @@
       {
         "term": "farmer",
         "ar": "مزارع",
+        "de": "Bauer",
         "fr": "agriculteur",
         "tags": ["work"],
         "image": "farmer"
@@ -3797,6 +4311,7 @@
       {
         "term": "waiter",
         "ar": "نادل",
+        "de": "Kellner",
         "fr": "serveur",
         "tags": ["work"],
         "image": "waiter"
@@ -3804,6 +4319,7 @@
       {
         "term": "model",
         "ar": "عارض أزياء",
+        "de": "Model",
         "fr": "mannequin",
         "tags": ["work"],
         "image": "model"
@@ -3811,6 +4327,7 @@
       {
         "term": "design",
         "ar": "تصميم",
+        "de": "Design",
         "fr": "design",
         "tags": ["work"],
         "image": "design"
@@ -3818,6 +4335,7 @@
       {
         "term": "busy",
         "ar": "مشغول",
+        "de": "beschäftigt",
         "fr": "occupé",
         "tags": ["work"],
         "image": "busy"
@@ -3828,7 +4346,7 @@
     "id": "en-a1-freetime",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Free time, sport & culture",
@@ -3844,6 +4362,7 @@
       {
         "term": "hobby",
         "ar": "هواية",
+        "de": "Hobby",
         "fr": "passe-temps",
         "tags": ["freetime"],
         "image": "hobby"
@@ -3851,6 +4370,7 @@
       {
         "term": "fun",
         "ar": "متعة",
+        "de": "Spaß",
         "fr": "amusement",
         "tags": ["freetime"],
         "image": "fun"
@@ -3858,6 +4378,7 @@
       {
         "term": "party",
         "ar": "حفلة",
+        "de": "Party",
         "fr": "fête",
         "tags": ["freetime"],
         "image": "party"
@@ -3865,6 +4386,7 @@
       {
         "term": "festival",
         "ar": "مهرجان",
+        "de": "Festival",
         "fr": "festival",
         "tags": ["freetime"],
         "image": "festival"
@@ -3872,6 +4394,7 @@
       {
         "term": "event",
         "ar": "حدث",
+        "de": "Veranstaltung",
         "fr": "événement",
         "tags": ["freetime"],
         "image": "event"
@@ -3879,6 +4402,7 @@
       {
         "term": "game",
         "ar": "لعبة",
+        "de": "Spiel",
         "fr": "jeu",
         "tags": ["freetime"],
         "image": "game"
@@ -3886,6 +4410,7 @@
       {
         "term": "play",
         "ar": "يلعب",
+        "de": "spielen",
         "fr": "jouer",
         "tags": ["freetime"],
         "image": "play"
@@ -3893,6 +4418,7 @@
       {
         "term": "player",
         "ar": "لاعب",
+        "de": "Spieler",
         "fr": "joueur",
         "tags": ["freetime"],
         "image": "player"
@@ -3900,6 +4426,7 @@
       {
         "term": "team",
         "ar": "فريق",
+        "de": "Mannschaft",
         "fr": "équipe",
         "tags": ["freetime"],
         "image": "team"
@@ -3907,6 +4434,7 @@
       {
         "term": "match",
         "ar": "مباراة",
+        "de": "Spiel",
         "fr": "match",
         "tags": ["freetime"],
         "image": "match"
@@ -3914,6 +4442,7 @@
       {
         "term": "win",
         "ar": "يفوز",
+        "de": "gewinnen",
         "fr": "gagner",
         "tags": ["freetime"],
         "image": "win"
@@ -3921,6 +4450,7 @@
       {
         "term": "sport",
         "ar": "رياضة",
+        "de": "Sport",
         "fr": "sport",
         "tags": ["freetime"],
         "image": "sport"
@@ -3928,6 +4458,7 @@
       {
         "term": "football",
         "ar": "كرة القدم",
+        "de": "Fußball",
         "fr": "football",
         "tags": ["freetime"],
         "image": "football"
@@ -3935,6 +4466,7 @@
       {
         "term": "tennis",
         "ar": "تنس",
+        "de": "Tennis",
         "fr": "tennis",
         "tags": ["freetime"],
         "image": "tennis"
@@ -3942,6 +4474,7 @@
       {
         "term": "swimming",
         "ar": "سباحة",
+        "de": "Schwimmen",
         "fr": "natation",
         "tags": ["freetime"],
         "image": "swimming"
@@ -3949,6 +4482,7 @@
       {
         "term": "swim",
         "ar": "يسبح",
+        "de": "schwimmen",
         "fr": "nager",
         "tags": ["freetime"],
         "image": "swim"
@@ -3956,6 +4490,7 @@
       {
         "term": "ball",
         "ar": "كرة",
+        "de": "Ball",
         "fr": "ballon",
         "tags": ["freetime"],
         "image": "ball"
@@ -3963,6 +4498,7 @@
       {
         "term": "gym",
         "ar": "نادٍ رياضي",
+        "de": "Fitnessstudio",
         "fr": "salle de sport",
         "tags": ["freetime"],
         "image": "gym"
@@ -3970,6 +4506,7 @@
       {
         "term": "pool",
         "ar": "مسبح",
+        "de": "Schwimmbad",
         "fr": "piscine",
         "tags": ["freetime"],
         "image": "pool"
@@ -3977,6 +4514,7 @@
       {
         "term": "music",
         "ar": "موسيقى",
+        "de": "Musik",
         "fr": "musique",
         "tags": ["freetime"],
         "image": "music"
@@ -3984,6 +4522,7 @@
       {
         "term": "song",
         "ar": "أغنية",
+        "de": "Lied",
         "fr": "chanson",
         "tags": ["freetime"],
         "image": "song"
@@ -3991,6 +4530,7 @@
       {
         "term": "sing",
         "ar": "يغني",
+        "de": "singen",
         "fr": "chanter",
         "tags": ["freetime"],
         "image": "sing"
@@ -3998,6 +4538,7 @@
       {
         "term": "singer",
         "ar": "مغنٍّ",
+        "de": "Sänger",
         "fr": "chanteur",
         "tags": ["freetime"],
         "image": "singer"
@@ -4005,6 +4546,7 @@
       {
         "term": "band",
         "ar": "فرقة موسيقية",
+        "de": "Band",
         "fr": "groupe",
         "tags": ["freetime"],
         "image": "band"
@@ -4012,6 +4554,7 @@
       {
         "term": "concert",
         "ar": "حفلة موسيقية",
+        "de": "Konzert",
         "fr": "concert",
         "tags": ["freetime"],
         "image": "concert"
@@ -4019,6 +4562,7 @@
       {
         "term": "guitar",
         "ar": "غيتار",
+        "de": "Gitarre",
         "fr": "guitare",
         "tags": ["freetime"],
         "image": "guitar"
@@ -4026,6 +4570,7 @@
       {
         "term": "piano",
         "ar": "بيانو",
+        "de": "Klavier",
         "fr": "piano",
         "tags": ["freetime"],
         "image": "piano"
@@ -4033,6 +4578,7 @@
       {
         "term": "dance",
         "ar": "يرقص",
+        "de": "tanzen",
         "fr": "danser",
         "tags": ["freetime"],
         "image": "dance"
@@ -4040,6 +4586,7 @@
       {
         "term": "dancer",
         "ar": "راقص",
+        "de": "Tänzer",
         "fr": "danseur",
         "tags": ["freetime"],
         "image": "dancer"
@@ -4047,6 +4594,7 @@
       {
         "term": "dancing",
         "ar": "رقص",
+        "de": "Tanzen",
         "fr": "danse",
         "tags": ["freetime"],
         "image": "dancing"
@@ -4054,6 +4602,7 @@
       {
         "term": "film",
         "ar": "فيلم",
+        "de": "Film",
         "fr": "film",
         "tags": ["freetime"],
         "image": "film"
@@ -4061,6 +4610,7 @@
       {
         "term": "movie",
         "ar": "فيلم",
+        "de": "Film",
         "fr": "film",
         "tags": ["freetime"],
         "image": "movie"
@@ -4068,6 +4618,7 @@
       {
         "term": "actor",
         "ar": "ممثل",
+        "de": "Schauspieler",
         "fr": "acteur",
         "tags": ["freetime"],
         "image": "actor"
@@ -4075,6 +4626,7 @@
       {
         "term": "actress",
         "ar": "ممثلة",
+        "de": "Schauspielerin",
         "fr": "actrice",
         "tags": ["freetime"],
         "image": "actress"
@@ -4082,12 +4634,14 @@
       {
         "term": "action",
         "ar": "حركة",
+        "de": "Handlung",
         "fr": "action",
         "tags": ["freetime"]
       },
       {
         "term": "activity",
         "ar": "نشاط",
+        "de": "Aktivität",
         "fr": "activité",
         "tags": ["freetime"],
         "image": "activity"
@@ -4095,6 +4649,7 @@
       {
         "term": "story",
         "ar": "قصة",
+        "de": "Geschichte",
         "fr": "histoire",
         "tags": ["freetime"],
         "image": "story"
@@ -4102,6 +4657,7 @@
       {
         "term": "art",
         "ar": "فن",
+        "de": "Kunst",
         "fr": "art",
         "tags": ["freetime"],
         "image": "art"
@@ -4109,6 +4665,7 @@
       {
         "term": "painting",
         "ar": "لوحة",
+        "de": "Gemälde",
         "fr": "tableau",
         "tags": ["freetime"],
         "image": "painting"
@@ -4116,6 +4673,7 @@
       {
         "term": "paint",
         "ar": "يرسم بالألوان",
+        "de": "malen",
         "fr": "peindre",
         "tags": ["freetime"],
         "image": "paint"
@@ -4123,6 +4681,7 @@
       {
         "term": "draw",
         "ar": "يرسم",
+        "de": "zeichnen",
         "fr": "dessiner",
         "tags": ["freetime"],
         "image": "draw"
@@ -4130,6 +4689,7 @@
       {
         "term": "picture",
         "ar": "صورة",
+        "de": "Bild",
         "fr": "image",
         "tags": ["freetime"],
         "image": "picture"
@@ -4137,6 +4697,7 @@
       {
         "term": "culture",
         "ar": "ثقافة",
+        "de": "Kultur",
         "fr": "culture",
         "tags": ["freetime"],
         "image": "culture"
@@ -4144,12 +4705,14 @@
       {
         "term": "interest",
         "ar": "اهتمام",
+        "de": "Interesse",
         "fr": "intérêt",
         "tags": ["freetime"]
       },
       {
         "term": "relax",
         "ar": "يسترخي",
+        "de": "sich entspannen",
         "fr": "se détendre",
         "tags": ["freetime"],
         "image": "relax"
@@ -4157,6 +4720,7 @@
       {
         "term": "enjoy",
         "ar": "يستمتع",
+        "de": "genießen",
         "fr": "apprécier",
         "tags": ["freetime"],
         "image": "enjoy"
@@ -4164,6 +4728,7 @@
       {
         "term": "sound",
         "ar": "صوت",
+        "de": "Klang",
         "fr": "son",
         "tags": ["freetime"],
         "image": "sound"
@@ -4171,6 +4736,7 @@
       {
         "term": "club",
         "ar": "نادٍ",
+        "de": "Verein",
         "fr": "club",
         "tags": ["freetime"],
         "image": "club"
@@ -4181,7 +4747,7 @@
     "id": "en-a1-nature",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Nature, weather & animals",
@@ -4197,6 +4763,7 @@
       {
         "term": "animal",
         "ar": "حيوان",
+        "de": "Tier",
         "fr": "animal",
         "tags": ["nature"],
         "image": "animal"
@@ -4204,6 +4771,7 @@
       {
         "term": "dog",
         "ar": "كلب",
+        "de": "Hund",
         "fr": "chien",
         "tags": ["nature"],
         "image": "dog"
@@ -4211,6 +4779,7 @@
       {
         "term": "cat",
         "ar": "قطة",
+        "de": "Katze",
         "fr": "chat",
         "tags": ["nature"],
         "image": "cat"
@@ -4218,6 +4787,7 @@
       {
         "term": "bird",
         "ar": "طائر",
+        "de": "Vogel",
         "fr": "oiseau",
         "tags": ["nature"],
         "image": "bird"
@@ -4225,6 +4795,7 @@
       {
         "term": "horse",
         "ar": "حصان",
+        "de": "Pferd",
         "fr": "cheval",
         "tags": ["nature"],
         "image": "horse"
@@ -4232,6 +4803,7 @@
       {
         "term": "cow",
         "ar": "بقرة",
+        "de": "Kuh",
         "fr": "vache",
         "tags": ["nature"],
         "image": "cow"
@@ -4239,6 +4811,7 @@
       {
         "term": "pig",
         "ar": "خنزير",
+        "de": "Schwein",
         "fr": "cochon",
         "tags": ["nature"],
         "image": "pig"
@@ -4246,6 +4819,7 @@
       {
         "term": "sheep",
         "ar": "خروف",
+        "de": "Schaf",
         "fr": "mouton",
         "tags": ["nature"],
         "image": "sheep"
@@ -4253,6 +4827,7 @@
       {
         "term": "lion",
         "ar": "أسد",
+        "de": "Löwe",
         "fr": "lion",
         "tags": ["nature"],
         "image": "lion"
@@ -4260,6 +4835,7 @@
       {
         "term": "elephant",
         "ar": "فيل",
+        "de": "Elefant",
         "fr": "éléphant",
         "tags": ["nature"],
         "image": "elephant"
@@ -4267,6 +4843,7 @@
       {
         "term": "snake",
         "ar": "ثعبان",
+        "de": "Schlange",
         "fr": "serpent",
         "tags": ["nature"],
         "image": "snake"
@@ -4274,6 +4851,7 @@
       {
         "term": "mouse",
         "ar": "فأر",
+        "de": "Maus",
         "fr": "souris",
         "tags": ["nature"],
         "image": "mouse"
@@ -4281,6 +4859,7 @@
       {
         "term": "farm",
         "ar": "مزرعة",
+        "de": "Bauernhof",
         "fr": "ferme",
         "tags": ["nature"],
         "image": "farm"
@@ -4288,6 +4867,7 @@
       {
         "term": "tree",
         "ar": "شجرة",
+        "de": "Baum",
         "fr": "arbre",
         "tags": ["nature"],
         "image": "tree"
@@ -4295,6 +4875,7 @@
       {
         "term": "flower",
         "ar": "زهرة",
+        "de": "Blume",
         "fr": "fleur",
         "tags": ["nature"],
         "image": "flower"
@@ -4302,6 +4883,7 @@
       {
         "term": "plant",
         "ar": "نبات",
+        "de": "Pflanze",
         "fr": "plante",
         "tags": ["nature"],
         "image": "plant"
@@ -4309,6 +4891,7 @@
       {
         "term": "grow",
         "ar": "ينمو",
+        "de": "wachsen",
         "fr": "pousser",
         "tags": ["nature"],
         "image": "grow"
@@ -4316,6 +4899,7 @@
       {
         "term": "sea",
         "ar": "بحر",
+        "de": "Meer",
         "fr": "mer",
         "tags": ["nature"],
         "image": "sea"
@@ -4323,6 +4907,7 @@
       {
         "term": "beach",
         "ar": "شاطئ",
+        "de": "Strand",
         "fr": "plage",
         "tags": ["nature"],
         "image": "beach"
@@ -4330,6 +4915,7 @@
       {
         "term": "river",
         "ar": "نهر",
+        "de": "Fluss",
         "fr": "rivière",
         "tags": ["nature"],
         "image": "river"
@@ -4337,6 +4923,7 @@
       {
         "term": "mountain",
         "ar": "جبل",
+        "de": "Berg",
         "fr": "montagne",
         "tags": ["nature"],
         "image": "mountain"
@@ -4344,6 +4931,7 @@
       {
         "term": "island",
         "ar": "جزيرة",
+        "de": "Insel",
         "fr": "île",
         "tags": ["nature"],
         "image": "island"
@@ -4351,6 +4939,7 @@
       {
         "term": "land",
         "ar": "أرض",
+        "de": "Land",
         "fr": "terre",
         "tags": ["nature"],
         "image": "land"
@@ -4358,6 +4947,7 @@
       {
         "term": "fire",
         "ar": "نار",
+        "de": "Feuer",
         "fr": "feu",
         "tags": ["nature"],
         "image": "fire"
@@ -4365,6 +4955,7 @@
       {
         "term": "ice",
         "ar": "جليد",
+        "de": "Eis",
         "fr": "glace",
         "tags": ["nature"],
         "image": "ice"
@@ -4372,6 +4963,7 @@
       {
         "term": "air",
         "ar": "هواء",
+        "de": "Luft",
         "fr": "air",
         "tags": ["nature"],
         "image": "air"
@@ -4379,6 +4971,7 @@
       {
         "term": "sun",
         "ar": "شمس",
+        "de": "Sonne",
         "fr": "soleil",
         "tags": ["nature"],
         "image": "sun"
@@ -4386,6 +4979,7 @@
       {
         "term": "star",
         "ar": "نجمة",
+        "de": "Stern",
         "fr": "étoile",
         "tags": ["nature"],
         "image": "star"
@@ -4393,6 +4987,7 @@
       {
         "term": "space",
         "ar": "فضاء",
+        "de": "Weltraum",
         "fr": "espace",
         "tags": ["nature"],
         "image": "space"
@@ -4400,6 +4995,7 @@
       {
         "term": "weather",
         "ar": "طقس",
+        "de": "Wetter",
         "fr": "météo",
         "tags": ["nature"],
         "image": "weather"
@@ -4407,6 +5003,7 @@
       {
         "term": "rain",
         "ar": "مطر",
+        "de": "Regen",
         "fr": "pluie",
         "tags": ["nature"],
         "image": "rain"
@@ -4414,6 +5011,7 @@
       {
         "term": "snow",
         "ar": "ثلج",
+        "de": "Schnee",
         "fr": "neige",
         "tags": ["nature"],
         "image": "snow"
@@ -4421,6 +5019,7 @@
       {
         "term": "sunny",
         "ar": "مشمس",
+        "de": "sonnig",
         "fr": "ensoleillé",
         "tags": ["nature"],
         "image": "sunny"
@@ -4428,6 +5027,7 @@
       {
         "term": "hot",
         "ar": "حار",
+        "de": "heiß",
         "fr": "chaud",
         "tags": ["nature"],
         "image": "hot"
@@ -4435,6 +5035,7 @@
       {
         "term": "cold",
         "ar": "بارد",
+        "de": "kalt",
         "fr": "froid",
         "tags": ["nature"],
         "image": "cold"
@@ -4442,6 +5043,7 @@
       {
         "term": "warm",
         "ar": "دافئ",
+        "de": "warm",
         "fr": "chaud",
         "tags": ["nature"],
         "image": "warm"
@@ -4449,6 +5051,7 @@
       {
         "term": "natural",
         "ar": "طبيعي",
+        "de": "natürlich",
         "fr": "naturel",
         "tags": ["nature"],
         "image": "natural"
@@ -4459,7 +5062,7 @@
     "id": "en-a1-tech",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Technology & media",
@@ -4475,6 +5078,7 @@
       {
         "term": "phone",
         "ar": "هاتف",
+        "de": "Handy",
         "fr": "téléphone",
         "tags": ["tech"],
         "image": "phone"
@@ -4482,6 +5086,7 @@
       {
         "term": "telephone",
         "ar": "هاتف",
+        "de": "Telefon",
         "fr": "téléphone",
         "tags": ["tech"],
         "image": "telephone"
@@ -4489,6 +5094,7 @@
       {
         "term": "computer",
         "ar": "حاسوب",
+        "de": "Computer",
         "fr": "ordinateur",
         "tags": ["tech"],
         "image": "computer"
@@ -4496,6 +5102,7 @@
       {
         "term": "internet",
         "ar": "إنترنت",
+        "de": "Internet",
         "fr": "internet",
         "tags": ["tech"],
         "image": "internet"
@@ -4503,6 +5110,7 @@
       {
         "term": "website",
         "ar": "موقع إلكتروني",
+        "de": "Webseite",
         "fr": "site web",
         "tags": ["tech"],
         "image": "website"
@@ -4510,6 +5118,7 @@
       {
         "term": "online",
         "ar": "عبر الإنترنت",
+        "de": "online",
         "fr": "en ligne",
         "tags": ["tech"],
         "image": "online"
@@ -4517,6 +5126,7 @@
       {
         "term": "email",
         "ar": "بريد إلكتروني",
+        "de": "E-Mail",
         "fr": "e-mail",
         "tags": ["tech"],
         "image": "email"
@@ -4524,6 +5134,7 @@
       {
         "term": "message",
         "ar": "رسالة",
+        "de": "Nachricht",
         "fr": "message",
         "tags": ["tech"],
         "image": "message"
@@ -4531,6 +5142,7 @@
       {
         "term": "blog",
         "ar": "مدونة",
+        "de": "Blog",
         "fr": "blog",
         "tags": ["tech"],
         "image": "blog"
@@ -4538,6 +5150,7 @@
       {
         "term": "video",
         "ar": "فيديو",
+        "de": "Video",
         "fr": "vidéo",
         "tags": ["tech"],
         "image": "video"
@@ -4545,6 +5158,7 @@
       {
         "term": "photo",
         "ar": "صورة",
+        "de": "Foto",
         "fr": "photo",
         "tags": ["tech"],
         "image": "photo"
@@ -4552,6 +5166,7 @@
       {
         "term": "photograph",
         "ar": "صورة فوتوغرافية",
+        "de": "Fotografie",
         "fr": "photographie",
         "tags": ["tech"],
         "image": "photograph"
@@ -4559,6 +5174,7 @@
       {
         "term": "camera",
         "ar": "كاميرا",
+        "de": "Kamera",
         "fr": "appareil photo",
         "tags": ["tech"],
         "image": "camera"
@@ -4566,6 +5182,7 @@
       {
         "term": "TV",
         "ar": "تلفاز",
+        "de": "Fernseher",
         "fr": "télé",
         "tags": ["tech"],
         "image": "tv"
@@ -4573,6 +5190,7 @@
       {
         "term": "television",
         "ar": "تلفزيون",
+        "de": "Fernsehen",
         "fr": "télévision",
         "tags": ["tech"],
         "image": "television"
@@ -4580,6 +5198,7 @@
       {
         "term": "radio",
         "ar": "راديو",
+        "de": "Radio",
         "fr": "radio",
         "tags": ["tech"],
         "image": "radio"
@@ -4587,6 +5206,7 @@
       {
         "term": "news",
         "ar": "أخبار",
+        "de": "Nachrichten",
         "fr": "informations",
         "tags": ["tech"],
         "image": "news"
@@ -4594,6 +5214,7 @@
       {
         "term": "newspaper",
         "ar": "جريدة",
+        "de": "Zeitung",
         "fr": "journal",
         "tags": ["tech"],
         "image": "newspaper"
@@ -4601,6 +5222,7 @@
       {
         "term": "magazine",
         "ar": "مجلة",
+        "de": "Zeitschrift",
         "fr": "magazine",
         "tags": ["tech"],
         "image": "magazine"
@@ -4608,6 +5230,7 @@
       {
         "term": "programme",
         "ar": "برنامج",
+        "de": "Sendung",
         "fr": "émission",
         "tags": ["tech"],
         "image": "programme"
@@ -4615,6 +5238,7 @@
       {
         "term": "information",
         "ar": "معلومات",
+        "de": "Information",
         "fr": "information",
         "tags": ["tech"],
         "image": "information"
@@ -4622,6 +5246,7 @@
       {
         "term": "machine",
         "ar": "آلة",
+        "de": "Maschine",
         "fr": "machine",
         "tags": ["tech"],
         "image": "machine"
@@ -4629,6 +5254,7 @@
       {
         "term": "call",
         "ar": "يتصل",
+        "de": "anrufen",
         "fr": "appeler",
         "tags": ["tech"],
         "image": "call"
@@ -4636,6 +5262,7 @@
       {
         "term": "send",
         "ar": "يرسل",
+        "de": "schicken",
         "fr": "envoyer",
         "tags": ["tech"],
         "image": "send"
@@ -4646,7 +5273,7 @@
     "id": "en-a1-feelings",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Feelings",
@@ -4662,6 +5289,7 @@
       {
         "term": "feeling",
         "ar": "شعور",
+        "de": "Gefühl",
         "fr": "sentiment",
         "tags": ["feelings"],
         "image": "feeling"
@@ -4669,12 +5297,14 @@
       {
         "term": "feel",
         "ar": "يشعر",
+        "de": "fühlen",
         "fr": "ressentir",
         "tags": ["feelings"]
       },
       {
         "term": "happy",
         "ar": "سعيد",
+        "de": "glücklich",
         "fr": "heureux",
         "tags": ["feelings"],
         "image": "happy"
@@ -4682,6 +5312,7 @@
       {
         "term": "sad",
         "ar": "حزين",
+        "de": "traurig",
         "fr": "triste",
         "tags": ["feelings"],
         "image": "sad"
@@ -4689,6 +5320,7 @@
       {
         "term": "angry",
         "ar": "غاضب",
+        "de": "wütend",
         "fr": "en colère",
         "tags": ["feelings"],
         "image": "angry"
@@ -4696,6 +5328,7 @@
       {
         "term": "afraid",
         "ar": "خائف",
+        "de": "ängstlich",
         "fr": "effrayé",
         "tags": ["feelings"],
         "image": "afraid"
@@ -4703,6 +5336,7 @@
       {
         "term": "bored",
         "ar": "ملول",
+        "de": "gelangweilt",
         "fr": "qui s’ennuie",
         "tags": ["feelings"],
         "image": "bored"
@@ -4710,6 +5344,7 @@
       {
         "term": "boring",
         "ar": "مملّ",
+        "de": "langweilig",
         "fr": "ennuyeux",
         "tags": ["feelings"],
         "image": "boring"
@@ -4717,6 +5352,7 @@
       {
         "term": "tired",
         "ar": "متعب",
+        "de": "müde",
         "fr": "fatigué",
         "tags": ["feelings"],
         "image": "tired"
@@ -4724,6 +5360,7 @@
       {
         "term": "excited",
         "ar": "متحمس",
+        "de": "aufgeregt",
         "fr": "enthousiaste",
         "tags": ["feelings"],
         "image": "excited"
@@ -4731,6 +5368,7 @@
       {
         "term": "exciting",
         "ar": "مثير",
+        "de": "spannend",
         "fr": "passionnant",
         "tags": ["feelings"],
         "image": "exciting"
@@ -4738,6 +5376,7 @@
       {
         "term": "interested",
         "ar": "مهتم",
+        "de": "interessiert",
         "fr": "intéressé",
         "tags": ["feelings"],
         "image": "interested"
@@ -4745,6 +5384,7 @@
       {
         "term": "interesting",
         "ar": "ممتع",
+        "de": "interessant",
         "fr": "intéressant",
         "tags": ["feelings"],
         "image": "interesting"
@@ -4752,6 +5392,7 @@
       {
         "term": "love",
         "ar": "يحب",
+        "de": "lieben",
         "fr": "aimer",
         "tags": ["feelings"],
         "image": "love"
@@ -4759,6 +5400,7 @@
       {
         "term": "like",
         "ar": "يعجبه",
+        "de": "mögen",
         "fr": "aimer bien",
         "tags": ["feelings"],
         "image": "like"
@@ -4766,6 +5408,7 @@
       {
         "term": "hate",
         "ar": "يكره",
+        "de": "hassen",
         "fr": "détester",
         "tags": ["feelings"],
         "image": "hate"
@@ -4773,6 +5416,7 @@
       {
         "term": "hope",
         "ar": "يأمل",
+        "de": "hoffen",
         "fr": "espérer",
         "tags": ["feelings"],
         "image": "hope"
@@ -4780,12 +5424,14 @@
       {
         "term": "prefer",
         "ar": "يفضّل",
+        "de": "vorziehen",
         "fr": "préférer",
         "tags": ["feelings"]
       },
       {
         "term": "laugh",
         "ar": "يضحك",
+        "de": "lachen",
         "fr": "rire",
         "tags": ["feelings"],
         "image": "laugh"
@@ -4793,6 +5439,7 @@
       {
         "term": "funny",
         "ar": "مضحك",
+        "de": "lustig",
         "fr": "drôle",
         "tags": ["feelings"],
         "image": "funny"
@@ -4800,6 +5447,7 @@
       {
         "term": "favourite",
         "ar": "مفضّل",
+        "de": "Lieblings-",
         "fr": "préféré",
         "tags": ["feelings"],
         "image": "favourite"
@@ -4807,6 +5455,7 @@
       {
         "term": "wonderful",
         "ar": "رائع",
+        "de": "wunderbar",
         "fr": "merveilleux",
         "tags": ["feelings"],
         "image": "wonderful"
@@ -4814,6 +5463,7 @@
       {
         "term": "amazing",
         "ar": "مذهل",
+        "de": "erstaunlich",
         "fr": "incroyable",
         "tags": ["feelings"],
         "image": "amazing"
@@ -4821,6 +5471,7 @@
       {
         "term": "fantastic",
         "ar": "خيالي",
+        "de": "fantastisch",
         "fr": "fantastique",
         "tags": ["feelings"],
         "image": "fantastic"
@@ -4828,6 +5479,7 @@
       {
         "term": "great",
         "ar": "عظيم",
+        "de": "toll",
         "fr": "génial",
         "tags": ["feelings"],
         "image": "great"
@@ -4835,6 +5487,7 @@
       {
         "term": "terrible",
         "ar": "فظيع",
+        "de": "schrecklich",
         "fr": "terrible",
         "tags": ["feelings"],
         "image": "terrible"
@@ -4842,6 +5495,7 @@
       {
         "term": "cool",
         "ar": "رائع",
+        "de": "cool",
         "fr": "cool",
         "tags": ["feelings"],
         "image": "cool"
@@ -4852,7 +5506,7 @@
     "id": "en-a1-describing",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Describing",
@@ -4868,6 +5522,7 @@
       {
         "term": "big",
         "ar": "كبير",
+        "de": "groß",
         "fr": "grand",
         "tags": ["describing"],
         "image": "big"
@@ -4875,6 +5530,7 @@
       {
         "term": "small",
         "ar": "صغير",
+        "de": "klein",
         "fr": "petit",
         "tags": ["describing"],
         "image": "small"
@@ -4882,6 +5538,7 @@
       {
         "term": "little",
         "ar": "صغير",
+        "de": "klein",
         "fr": "petit",
         "tags": ["describing"],
         "image": "little"
@@ -4889,6 +5546,7 @@
       {
         "term": "large",
         "ar": "واسع",
+        "de": "groß",
         "fr": "grand",
         "tags": ["describing"],
         "image": "large"
@@ -4896,6 +5554,7 @@
       {
         "term": "long",
         "ar": "طويل",
+        "de": "lang",
         "fr": "long",
         "tags": ["describing"],
         "image": "long"
@@ -4903,6 +5562,7 @@
       {
         "term": "short",
         "ar": "قصير",
+        "de": "kurz",
         "fr": "court",
         "tags": ["describing"],
         "image": "short"
@@ -4910,6 +5570,7 @@
       {
         "term": "high",
         "ar": "مرتفع",
+        "de": "hoch",
         "fr": "haut",
         "tags": ["describing"],
         "image": "high"
@@ -4917,6 +5578,7 @@
       {
         "term": "old",
         "ar": "قديم",
+        "de": "alt",
         "fr": "vieux",
         "tags": ["describing"],
         "image": "old"
@@ -4924,6 +5586,7 @@
       {
         "term": "new",
         "ar": "جديد",
+        "de": "neu",
         "fr": "nouveau",
         "tags": ["describing"],
         "image": "new"
@@ -4931,6 +5594,7 @@
       {
         "term": "good",
         "ar": "جيد",
+        "de": "gut",
         "fr": "bon",
         "tags": ["describing"],
         "image": "good"
@@ -4938,6 +5602,7 @@
       {
         "term": "bad",
         "ar": "سيئ",
+        "de": "schlecht",
         "fr": "mauvais",
         "tags": ["describing"],
         "image": "bad"
@@ -4945,6 +5610,7 @@
       {
         "term": "better",
         "ar": "أفضل",
+        "de": "besser",
         "fr": "meilleur",
         "tags": ["describing"],
         "image": "better"
@@ -4952,6 +5618,7 @@
       {
         "term": "best",
         "ar": "الأفضل",
+        "de": "beste",
         "fr": "le meilleur",
         "tags": ["describing"],
         "image": "best"
@@ -4959,6 +5626,7 @@
       {
         "term": "beautiful",
         "ar": "جميل",
+        "de": "schön",
         "fr": "beau",
         "tags": ["describing"],
         "image": "beautiful"
@@ -4966,6 +5634,7 @@
       {
         "term": "pretty",
         "ar": "جذاب",
+        "de": "hübsch",
         "fr": "joli",
         "tags": ["describing"],
         "image": "pretty"
@@ -4973,6 +5642,7 @@
       {
         "term": "strong",
         "ar": "قوي",
+        "de": "stark",
         "fr": "fort",
         "tags": ["describing"],
         "image": "strong"
@@ -4980,6 +5650,7 @@
       {
         "term": "hard",
         "ar": "صلب",
+        "de": "hart",
         "fr": "dur",
         "tags": ["describing"],
         "image": "hard"
@@ -4987,6 +5658,7 @@
       {
         "term": "full",
         "ar": "ممتلئ",
+        "de": "voll",
         "fr": "plein",
         "tags": ["describing"],
         "image": "full"
@@ -4994,6 +5666,7 @@
       {
         "term": "open",
         "ar": "مفتوح",
+        "de": "offen",
         "fr": "ouvert",
         "tags": ["describing"],
         "image": "open"
@@ -5001,6 +5674,7 @@
       {
         "term": "quick",
         "ar": "سريع",
+        "de": "schnell",
         "fr": "rapide",
         "tags": ["describing"],
         "image": "quick"
@@ -5008,6 +5682,7 @@
       {
         "term": "quiet",
         "ar": "هادئ",
+        "de": "ruhig",
         "fr": "calme",
         "tags": ["describing"],
         "image": "quiet"
@@ -5015,6 +5690,7 @@
       {
         "term": "dark",
         "ar": "مظلم",
+        "de": "dunkel",
         "fr": "sombre",
         "tags": ["describing"],
         "image": "dark"
@@ -5022,6 +5698,7 @@
       {
         "term": "dangerous",
         "ar": "خطير",
+        "de": "gefährlich",
         "fr": "dangereux",
         "tags": ["describing"],
         "image": "dangerous"
@@ -5029,6 +5706,7 @@
       {
         "term": "important",
         "ar": "مهم",
+        "de": "wichtig",
         "fr": "important",
         "tags": ["describing"],
         "image": "important"
@@ -5036,6 +5714,7 @@
       {
         "term": "special",
         "ar": "خاص",
+        "de": "besonders",
         "fr": "spécial",
         "tags": ["describing"],
         "image": "special"
@@ -5043,6 +5722,7 @@
       {
         "term": "famous",
         "ar": "مشهور",
+        "de": "berühmt",
         "fr": "célèbre",
         "tags": ["describing"],
         "image": "famous"
@@ -5050,6 +5730,7 @@
       {
         "term": "popular",
         "ar": "شائع",
+        "de": "beliebt",
         "fr": "populaire",
         "tags": ["describing"],
         "image": "popular"
@@ -5057,6 +5738,7 @@
       {
         "term": "friendly",
         "ar": "ودود",
+        "de": "freundlich",
         "fr": "aimable",
         "tags": ["describing"],
         "image": "friendly"
@@ -5064,6 +5746,7 @@
       {
         "term": "modern",
         "ar": "حديث",
+        "de": "modern",
         "fr": "moderne",
         "tags": ["describing"],
         "image": "modern"
@@ -5071,6 +5754,7 @@
       {
         "term": "perfect",
         "ar": "مثالي",
+        "de": "perfekt",
         "fr": "parfait",
         "tags": ["describing"],
         "image": "perfect"
@@ -5078,6 +5762,7 @@
       {
         "term": "real",
         "ar": "حقيقي",
+        "de": "echt",
         "fr": "réel",
         "tags": ["describing"],
         "image": "real"
@@ -5085,6 +5770,7 @@
       {
         "term": "true",
         "ar": "صحيح",
+        "de": "wahr",
         "fr": "vrai",
         "tags": ["describing"],
         "image": "true"
@@ -5092,6 +5778,7 @@
       {
         "term": "false",
         "ar": "خاطئ",
+        "de": "falsch",
         "fr": "faux",
         "tags": ["describing"],
         "image": "false"
@@ -5099,6 +5786,7 @@
       {
         "term": "same",
         "ar": "نفس",
+        "de": "gleich",
         "fr": "même",
         "tags": ["describing"],
         "image": "same"
@@ -5106,6 +5794,7 @@
       {
         "term": "different",
         "ar": "مختلف",
+        "de": "anders",
         "fr": "différent",
         "tags": ["describing"],
         "image": "different"
@@ -5113,6 +5802,7 @@
       {
         "term": "similar",
         "ar": "مشابه",
+        "de": "ähnlich",
         "fr": "semblable",
         "tags": ["describing"],
         "image": "similar"
@@ -5120,6 +5810,7 @@
       {
         "term": "opposite",
         "ar": "معاكس",
+        "de": "gegenüber",
         "fr": "opposé",
         "tags": ["describing"],
         "image": "opposite"
@@ -5127,6 +5818,7 @@
       {
         "term": "possible",
         "ar": "ممكن",
+        "de": "möglich",
         "fr": "possible",
         "tags": ["describing"],
         "image": "possible"
@@ -5134,6 +5826,7 @@
       {
         "term": "sure",
         "ar": "متأكد",
+        "de": "sicher",
         "fr": "sûr",
         "tags": ["describing"],
         "image": "sure"
@@ -5141,6 +5834,7 @@
       {
         "term": "ready",
         "ar": "جاهز",
+        "de": "bereit",
         "fr": "prêt",
         "tags": ["describing"],
         "image": "ready"
@@ -5148,6 +5842,7 @@
       {
         "term": "useful",
         "ar": "مفيد",
+        "de": "nützlich",
         "fr": "utile",
         "tags": ["describing"],
         "image": "useful"
@@ -5155,12 +5850,14 @@
       {
         "term": "common",
         "ar": "شائع",
+        "de": "häufig",
         "fr": "courant",
         "tags": ["describing"]
       },
       {
         "term": "local",
         "ar": "محلي",
+        "de": "örtlich",
         "fr": "local",
         "tags": ["describing"],
         "image": "local"
@@ -5168,24 +5865,28 @@
       {
         "term": "main",
         "ar": "رئيسي",
+        "de": "Haupt-",
         "fr": "principal",
         "tags": ["describing"]
       },
       {
         "term": "personal",
         "ar": "شخصي",
+        "de": "persönlich",
         "fr": "personnel",
         "tags": ["describing"]
       },
       {
         "term": "positive",
         "ar": "إيجابي",
+        "de": "positiv",
         "fr": "positif",
         "tags": ["describing"]
       },
       {
         "term": "negative",
         "ar": "سلبي",
+        "de": "negativ",
         "fr": "négatif",
         "tags": ["describing"],
         "image": "negative"
@@ -5193,12 +5894,14 @@
       {
         "term": "complete",
         "ar": "كامل",
+        "de": "vollständig",
         "fr": "complet",
         "tags": ["describing"]
       },
       {
         "term": "extra",
         "ar": "إضافي",
+        "de": "zusätzlich",
         "fr": "supplémentaire",
         "tags": ["describing"],
         "image": "extra"
@@ -5206,42 +5909,49 @@
       {
         "term": "only",
         "ar": "وحيد",
+        "de": "einzige",
         "fr": "seul",
         "tags": ["describing"]
       },
       {
         "term": "other",
         "ar": "آخر",
+        "de": "andere",
         "fr": "autre",
         "tags": ["describing"]
       },
       {
         "term": "own",
         "ar": "خاص به",
+        "de": "eigene",
         "fr": "propre",
         "tags": ["describing"]
       },
       {
         "term": "thing",
         "ar": "شيء",
+        "de": "Ding",
         "fr": "chose",
         "tags": ["describing"]
       },
       {
         "term": "object",
         "ar": "غرض",
+        "de": "Gegenstand",
         "fr": "objet",
         "tags": ["describing"]
       },
       {
         "term": "kind",
         "ar": "نوع",
+        "de": "Art",
         "fr": "sorte",
         "tags": ["describing"]
       },
       {
         "term": "type",
         "ar": "صنف",
+        "de": "Typ",
         "fr": "type",
         "tags": ["describing"]
       }
@@ -5251,7 +5961,7 @@
     "id": "en-a1-actions",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Everyday verbs",
@@ -5267,12 +5977,14 @@
       {
         "term": "be",
         "ar": "يكون",
+        "de": "sein",
         "fr": "être",
         "tags": ["actions"]
       },
       {
         "term": "have",
         "ar": "يملك",
+        "de": "haben",
         "fr": "avoir",
         "tags": ["actions"],
         "image": "have"
@@ -5280,6 +5992,7 @@
       {
         "term": "do",
         "ar": "يفعل",
+        "de": "machen",
         "fr": "faire",
         "tags": ["actions"],
         "image": "do"
@@ -5287,6 +6000,7 @@
       {
         "term": "go",
         "ar": "يذهب",
+        "de": "gehen",
         "fr": "aller",
         "tags": ["actions"],
         "image": "go"
@@ -5294,6 +6008,7 @@
       {
         "term": "come",
         "ar": "يأتي",
+        "de": "kommen",
         "fr": "venir",
         "tags": ["actions"],
         "image": "come"
@@ -5301,6 +6016,7 @@
       {
         "term": "get",
         "ar": "يحصل على",
+        "de": "bekommen",
         "fr": "obtenir",
         "tags": ["actions"],
         "image": "get"
@@ -5308,6 +6024,7 @@
       {
         "term": "make",
         "ar": "يصنع",
+        "de": "machen",
         "fr": "fabriquer",
         "tags": ["actions"],
         "image": "make"
@@ -5315,6 +6032,7 @@
       {
         "term": "take",
         "ar": "يأخذ",
+        "de": "nehmen",
         "fr": "prendre",
         "tags": ["actions"],
         "image": "take"
@@ -5322,6 +6040,7 @@
       {
         "term": "give",
         "ar": "يعطي",
+        "de": "geben",
         "fr": "donner",
         "tags": ["actions"],
         "image": "give"
@@ -5329,6 +6048,7 @@
       {
         "term": "put",
         "ar": "يضع",
+        "de": "legen",
         "fr": "mettre",
         "tags": ["actions"],
         "image": "put"
@@ -5336,6 +6056,7 @@
       {
         "term": "see",
         "ar": "يرى",
+        "de": "sehen",
         "fr": "voir",
         "tags": ["actions"],
         "image": "see"
@@ -5343,6 +6064,7 @@
       {
         "term": "look",
         "ar": "ينظر",
+        "de": "schauen",
         "fr": "regarder",
         "tags": ["actions"],
         "image": "look"
@@ -5350,6 +6072,7 @@
       {
         "term": "watch",
         "ar": "يشاهد",
+        "de": "anschauen",
         "fr": "regarder",
         "tags": ["actions"],
         "image": "watch"
@@ -5357,6 +6080,7 @@
       {
         "term": "listen",
         "ar": "يستمع",
+        "de": "zuhören",
         "fr": "écouter",
         "tags": ["actions"],
         "image": "listen"
@@ -5364,6 +6088,7 @@
       {
         "term": "hear",
         "ar": "يسمع",
+        "de": "hören",
         "fr": "entendre",
         "tags": ["actions"],
         "image": "hear"
@@ -5371,6 +6096,7 @@
       {
         "term": "say",
         "ar": "يقول",
+        "de": "sagen",
         "fr": "dire",
         "tags": ["actions"],
         "image": "say"
@@ -5378,6 +6104,7 @@
       {
         "term": "tell",
         "ar": "يخبر",
+        "de": "erzählen",
         "fr": "raconter",
         "tags": ["actions"],
         "image": "tell"
@@ -5385,6 +6112,7 @@
       {
         "term": "talk",
         "ar": "يتحدث",
+        "de": "reden",
         "fr": "parler",
         "tags": ["actions"],
         "image": "talk"
@@ -5392,6 +6120,7 @@
       {
         "term": "speak",
         "ar": "يتكلم",
+        "de": "sprechen",
         "fr": "parler",
         "tags": ["actions"],
         "image": "speak"
@@ -5399,6 +6128,7 @@
       {
         "term": "know",
         "ar": "يعرف",
+        "de": "wissen",
         "fr": "savoir",
         "tags": ["actions"],
         "image": "know"
@@ -5406,6 +6136,7 @@
       {
         "term": "think",
         "ar": "يفكر",
+        "de": "denken",
         "fr": "penser",
         "tags": ["actions"],
         "image": "think"
@@ -5413,6 +6144,7 @@
       {
         "term": "understand",
         "ar": "يفهم",
+        "de": "verstehen",
         "fr": "comprendre",
         "tags": ["actions"],
         "image": "understand"
@@ -5420,6 +6152,7 @@
       {
         "term": "remember",
         "ar": "يتذكر",
+        "de": "sich erinnern",
         "fr": "se souvenir",
         "tags": ["actions"],
         "image": "remember"
@@ -5427,6 +6160,7 @@
       {
         "term": "forget",
         "ar": "ينسى",
+        "de": "vergessen",
         "fr": "oublier",
         "tags": ["actions"],
         "image": "forget"
@@ -5434,6 +6168,7 @@
       {
         "term": "want",
         "ar": "يريد",
+        "de": "wollen",
         "fr": "vouloir",
         "tags": ["actions"],
         "image": "want"
@@ -5441,6 +6176,7 @@
       {
         "term": "need",
         "ar": "يحتاج",
+        "de": "brauchen",
         "fr": "avoir besoin de",
         "tags": ["actions"],
         "image": "need"
@@ -5448,6 +6184,7 @@
       {
         "term": "use",
         "ar": "يستخدم",
+        "de": "benutzen",
         "fr": "utiliser",
         "tags": ["actions"],
         "image": "use"
@@ -5455,6 +6192,7 @@
       {
         "term": "help",
         "ar": "يساعد",
+        "de": "helfen",
         "fr": "aider",
         "tags": ["actions"],
         "image": "help"
@@ -5462,6 +6200,7 @@
       {
         "term": "try",
         "ar": "يحاول",
+        "de": "versuchen",
         "fr": "essayer",
         "tags": ["actions"],
         "image": "try"
@@ -5469,6 +6208,7 @@
       {
         "term": "start",
         "ar": "يبدأ",
+        "de": "starten",
         "fr": "commencer",
         "tags": ["actions"],
         "image": "start"
@@ -5476,6 +6216,7 @@
       {
         "term": "begin",
         "ar": "يشرع",
+        "de": "beginnen",
         "fr": "commencer",
         "tags": ["actions"],
         "image": "begin"
@@ -5483,6 +6224,7 @@
       {
         "term": "finish",
         "ar": "ينهي",
+        "de": "beenden",
         "fr": "finir",
         "tags": ["actions"],
         "image": "finish"
@@ -5490,6 +6232,7 @@
       {
         "term": "stop",
         "ar": "يتوقف",
+        "de": "aufhören",
         "fr": "arrêter",
         "tags": ["actions"],
         "image": "stop"
@@ -5497,6 +6240,7 @@
       {
         "term": "wait",
         "ar": "ينتظر",
+        "de": "warten",
         "fr": "attendre",
         "tags": ["actions"],
         "image": "wait"
@@ -5504,12 +6248,14 @@
       {
         "term": "stay",
         "ar": "يبقى",
+        "de": "bleiben",
         "fr": "rester",
         "tags": ["actions"]
       },
       {
         "term": "keep",
         "ar": "يحتفظ",
+        "de": "behalten",
         "fr": "garder",
         "tags": ["actions"],
         "image": "keep"
@@ -5517,6 +6263,7 @@
       {
         "term": "walk",
         "ar": "يمشي",
+        "de": "gehen",
         "fr": "marcher",
         "tags": ["actions"],
         "image": "walk"
@@ -5524,6 +6271,7 @@
       {
         "term": "run",
         "ar": "يركض",
+        "de": "rennen",
         "fr": "courir",
         "tags": ["actions"],
         "image": "run"
@@ -5531,6 +6279,7 @@
       {
         "term": "sit",
         "ar": "يجلس",
+        "de": "sitzen",
         "fr": "s’asseoir",
         "tags": ["actions"],
         "image": "sit"
@@ -5538,6 +6287,7 @@
       {
         "term": "stand",
         "ar": "يقف",
+        "de": "stehen",
         "fr": "être debout",
         "tags": ["actions"],
         "image": "stand"
@@ -5545,6 +6295,7 @@
       {
         "term": "close",
         "ar": "يغلق",
+        "de": "schließen",
         "fr": "fermer",
         "tags": ["actions"],
         "image": "close"
@@ -5552,6 +6303,7 @@
       {
         "term": "turn",
         "ar": "يدير",
+        "de": "drehen",
         "fr": "tourner",
         "tags": ["actions"],
         "image": "turn"
@@ -5559,6 +6311,7 @@
       {
         "term": "move",
         "ar": "يتحرك",
+        "de": "bewegen",
         "fr": "bouger",
         "tags": ["actions"],
         "image": "move"
@@ -5566,6 +6319,7 @@
       {
         "term": "bring",
         "ar": "يحضر",
+        "de": "bringen",
         "fr": "apporter",
         "tags": ["actions"],
         "image": "bring"
@@ -5573,6 +6327,7 @@
       {
         "term": "carry",
         "ar": "يحمل",
+        "de": "tragen",
         "fr": "porter",
         "tags": ["actions"],
         "image": "carry"
@@ -5580,6 +6335,7 @@
       {
         "term": "find",
         "ar": "يجد",
+        "de": "finden",
         "fr": "trouver",
         "tags": ["actions"],
         "image": "find"
@@ -5587,6 +6343,7 @@
       {
         "term": "lose",
         "ar": "يفقد",
+        "de": "verlieren",
         "fr": "perdre",
         "tags": ["actions"],
         "image": "lose"
@@ -5594,6 +6351,7 @@
       {
         "term": "show",
         "ar": "يُري",
+        "de": "zeigen",
         "fr": "montrer",
         "tags": ["actions"],
         "image": "show"
@@ -5601,6 +6359,7 @@
       {
         "term": "share",
         "ar": "يشارك",
+        "de": "teilen",
         "fr": "partager",
         "tags": ["actions"],
         "image": "share"
@@ -5608,6 +6367,7 @@
       {
         "term": "change",
         "ar": "يغيّر",
+        "de": "ändern",
         "fr": "changer",
         "tags": ["actions"],
         "image": "change"
@@ -5615,6 +6375,7 @@
       {
         "term": "check",
         "ar": "يتحقق",
+        "de": "prüfen",
         "fr": "vérifier",
         "tags": ["actions"],
         "image": "check"
@@ -5622,6 +6383,7 @@
       {
         "term": "choose",
         "ar": "يختار",
+        "de": "wählen",
         "fr": "choisir",
         "tags": ["actions"],
         "image": "choose"
@@ -5629,6 +6391,7 @@
       {
         "term": "decide",
         "ar": "يقرر",
+        "de": "entscheiden",
         "fr": "décider",
         "tags": ["actions"],
         "image": "decide"
@@ -5636,6 +6399,7 @@
       {
         "term": "guess",
         "ar": "يخمّن",
+        "de": "raten",
         "fr": "deviner",
         "tags": ["actions"],
         "image": "guess"
@@ -5643,6 +6407,7 @@
       {
         "term": "imagine",
         "ar": "يتخيل",
+        "de": "sich vorstellen",
         "fr": "imaginer",
         "tags": ["actions"],
         "image": "imagine"
@@ -5650,6 +6415,7 @@
       {
         "term": "believe",
         "ar": "يصدّق",
+        "de": "glauben",
         "fr": "croire",
         "tags": ["actions"],
         "image": "believe"
@@ -5657,6 +6423,7 @@
       {
         "term": "agree",
         "ar": "يوافق",
+        "de": "zustimmen",
         "fr": "être d’accord",
         "tags": ["actions"],
         "image": "agree"
@@ -5664,12 +6431,14 @@
       {
         "term": "mean",
         "ar": "يعني",
+        "de": "bedeuten",
         "fr": "signifier",
         "tags": ["actions"]
       },
       {
         "term": "add",
         "ar": "يضيف",
+        "de": "hinzufügen",
         "fr": "ajouter",
         "tags": ["actions"],
         "image": "add"
@@ -5677,6 +6446,7 @@
       {
         "term": "fill",
         "ar": "يملأ",
+        "de": "füllen",
         "fr": "remplir",
         "tags": ["actions"],
         "image": "fill"
@@ -5684,6 +6454,7 @@
       {
         "term": "cut",
         "ar": "يقطع",
+        "de": "schneiden",
         "fr": "couper",
         "tags": ["actions"],
         "image": "cut"
@@ -5691,6 +6462,7 @@
       {
         "term": "break",
         "ar": "يكسر",
+        "de": "brechen",
         "fr": "casser",
         "tags": ["actions"],
         "image": "break"
@@ -5698,6 +6470,7 @@
       {
         "term": "build",
         "ar": "يبني",
+        "de": "bauen",
         "fr": "construire",
         "tags": ["actions"],
         "image": "build"
@@ -5705,6 +6478,7 @@
       {
         "term": "create",
         "ar": "يُنشئ",
+        "de": "erschaffen",
         "fr": "créer",
         "tags": ["actions"],
         "image": "create"
@@ -5712,6 +6486,7 @@
       {
         "term": "follow",
         "ar": "يتبع",
+        "de": "folgen",
         "fr": "suivre",
         "tags": ["actions"],
         "image": "follow"
@@ -5719,6 +6494,7 @@
       {
         "term": "join",
         "ar": "ينضم",
+        "de": "beitreten",
         "fr": "rejoindre",
         "tags": ["actions"],
         "image": "join"
@@ -5726,12 +6502,14 @@
       {
         "term": "include",
         "ar": "يتضمن",
+        "de": "einschließen",
         "fr": "inclure",
         "tags": ["actions"]
       },
       {
         "term": "improve",
         "ar": "يحسّن",
+        "de": "verbessern",
         "fr": "améliorer",
         "tags": ["actions"],
         "image": "improve"
@@ -5739,6 +6517,7 @@
       {
         "term": "happen",
         "ar": "يحدث",
+        "de": "passieren",
         "fr": "arriver",
         "tags": ["actions"],
         "image": "happen"
@@ -5746,18 +6525,21 @@
       {
         "term": "become",
         "ar": "يصبح",
+        "de": "werden",
         "fr": "devenir",
         "tags": ["actions"]
       },
       {
         "term": "let",
         "ar": "يدع",
+        "de": "lassen",
         "fr": "laisser",
         "tags": ["actions"]
       },
       {
         "term": "lie",
         "ar": "يستلقي",
+        "de": "liegen",
         "fr": "être allongé",
         "tags": ["actions"],
         "image": "lie"
@@ -5765,6 +6547,7 @@
       {
         "term": "miss",
         "ar": "يفتقد",
+        "de": "vermissen",
         "fr": "manquer",
         "tags": ["actions"],
         "image": "miss"
@@ -5772,6 +6555,7 @@
       {
         "term": "fall",
         "ar": "يسقط",
+        "de": "fallen",
         "fr": "tomber",
         "tags": ["actions"],
         "image": "fall"
@@ -5779,6 +6563,7 @@
       {
         "term": "climb",
         "ar": "يتسلق",
+        "de": "klettern",
         "fr": "grimper",
         "tags": ["actions"],
         "image": "climb"
@@ -5786,12 +6571,14 @@
       {
         "term": "return",
         "ar": "يعود",
+        "de": "zurückkehren",
         "fr": "revenir",
         "tags": ["actions"]
       },
       {
         "term": "prepare",
         "ar": "يحضّر",
+        "de": "vorbereiten",
         "fr": "préparer",
         "tags": ["actions"],
         "image": "prepare"
@@ -5802,7 +6589,7 @@
     "id": "en-a1-smallwords",
     "version": 1,
     "sourceLang": "en",
-    "translations": ["ar", "fr"],
+    "translations": ["ar", "fr", "de"],
     "level": "A1",
     "title": {
       "en": "English A1 · Small words",
@@ -5818,24 +6605,28 @@
       {
         "term": "a",
         "ar": "أداة نكرة",
+        "de": "ein, eine",
         "fr": "un, une",
         "tags": ["smallwords"]
       },
       {
         "term": "an",
         "ar": "أداة نكرة",
+        "de": "ein, eine",
         "fr": "un, une",
         "tags": ["smallwords"]
       },
       {
         "term": "the",
         "ar": "ال",
+        "de": "der, die, das",
         "fr": "le, la, les",
         "tags": ["smallwords"]
       },
       {
         "term": "this",
         "ar": "هذا",
+        "de": "dies",
         "fr": "ce, cette",
         "tags": ["smallwords"],
         "image": "this"
@@ -5843,6 +6634,7 @@
       {
         "term": "that",
         "ar": "ذلك",
+        "de": "das",
         "fr": "ce … -là",
         "tags": ["smallwords"],
         "image": "that"
@@ -5850,54 +6642,63 @@
       {
         "term": "my",
         "ar": "ـي",
+        "de": "mein",
         "fr": "mon, ma",
         "tags": ["smallwords"]
       },
       {
         "term": "your",
         "ar": "ـك",
+        "de": "dein",
         "fr": "ton, ta",
         "tags": ["smallwords"]
       },
       {
         "term": "his",
         "ar": "ـه",
+        "de": "sein",
         "fr": "son, sa (à lui)",
         "tags": ["smallwords"]
       },
       {
         "term": "her",
         "ar": "ـها",
+        "de": "ihr",
         "fr": "son, sa (à elle)",
         "tags": ["smallwords"]
       },
       {
         "term": "its",
         "ar": "ـه",
+        "de": "sein",
         "fr": "son, sa",
         "tags": ["smallwords"]
       },
       {
         "term": "our",
         "ar": "ـنا",
+        "de": "unser",
         "fr": "notre",
         "tags": ["smallwords"]
       },
       {
         "term": "their",
         "ar": "ـهم",
+        "de": "ihr",
         "fr": "leur",
         "tags": ["smallwords"]
       },
       {
         "term": "I",
         "ar": "أنا",
+        "de": "ich",
         "fr": "je",
         "tags": ["smallwords"]
       },
       {
         "term": "you",
         "ar": "أنت",
+        "de": "du",
         "fr": "tu",
         "tags": ["smallwords"],
         "image": "you"
@@ -5905,66 +6706,77 @@
       {
         "term": "he",
         "ar": "هو",
+        "de": "er",
         "fr": "il",
         "tags": ["smallwords"]
       },
       {
         "term": "she",
         "ar": "هي",
+        "de": "sie",
         "fr": "elle",
         "tags": ["smallwords"]
       },
       {
         "term": "it",
         "ar": "هو، هي",
+        "de": "es",
         "fr": "il, elle",
         "tags": ["smallwords"]
       },
       {
         "term": "we",
         "ar": "نحن",
+        "de": "wir",
         "fr": "nous",
         "tags": ["smallwords"]
       },
       {
         "term": "they",
         "ar": "هم",
+        "de": "sie",
         "fr": "ils, elles",
         "tags": ["smallwords"]
       },
       {
         "term": "me",
         "ar": "ـني",
+        "de": "mich",
         "fr": "me, moi",
         "tags": ["smallwords"]
       },
       {
         "term": "him",
         "ar": "ـه",
+        "de": "ihn",
         "fr": "le, lui",
         "tags": ["smallwords"]
       },
       {
         "term": "us",
         "ar": "ـنا",
+        "de": "uns",
         "fr": "nous",
         "tags": ["smallwords"]
       },
       {
         "term": "them",
         "ar": "ـهم",
+        "de": "sie",
         "fr": "les, eux",
         "tags": ["smallwords"]
       },
       {
         "term": "yourself",
         "ar": "نفسك",
+        "de": "dich selbst",
         "fr": "toi-même",
         "tags": ["smallwords"]
       },
       {
         "term": "and",
         "ar": "و",
+        "de": "und",
         "fr": "et",
         "tags": ["smallwords"],
         "image": "and"
@@ -5972,6 +6784,7 @@
       {
         "term": "or",
         "ar": "أو",
+        "de": "oder",
         "fr": "ou",
         "tags": ["smallwords"],
         "image": "or"
@@ -5979,36 +6792,42 @@
       {
         "term": "but",
         "ar": "لكن",
+        "de": "aber",
         "fr": "mais",
         "tags": ["smallwords"]
       },
       {
         "term": "because",
         "ar": "لأن",
+        "de": "weil",
         "fr": "parce que",
         "tags": ["smallwords"]
       },
       {
         "term": "if",
         "ar": "إذا",
+        "de": "wenn",
         "fr": "si",
         "tags": ["smallwords"]
       },
       {
         "term": "than",
         "ar": "من",
+        "de": "als",
         "fr": "que",
         "tags": ["smallwords"]
       },
       {
         "term": "so",
         "ar": "لذلك",
+        "de": "also",
         "fr": "donc",
         "tags": ["smallwords"]
       },
       {
         "term": "not",
         "ar": "ليس",
+        "de": "nicht",
         "fr": "ne … pas",
         "tags": ["smallwords"],
         "image": "not"
@@ -6016,108 +6835,126 @@
       {
         "term": "very",
         "ar": "جدًا",
+        "de": "sehr",
         "fr": "très",
         "tags": ["smallwords"]
       },
       {
         "term": "too",
         "ar": "أكثر من اللازم",
+        "de": "zu",
         "fr": "trop",
         "tags": ["smallwords"]
       },
       {
         "term": "also",
         "ar": "أيضًا",
+        "de": "auch",
         "fr": "aussi",
         "tags": ["smallwords"]
       },
       {
         "term": "really",
         "ar": "حقًا",
+        "de": "wirklich",
         "fr": "vraiment",
         "tags": ["smallwords"]
       },
       {
         "term": "quite",
         "ar": "إلى حد ما",
+        "de": "ziemlich",
         "fr": "assez",
         "tags": ["smallwords"]
       },
       {
         "term": "just",
         "ar": "فقط",
+        "de": "nur",
         "fr": "juste",
         "tags": ["smallwords"]
       },
       {
         "term": "still",
         "ar": "لا يزال",
+        "de": "noch",
         "fr": "encore",
         "tags": ["smallwords"]
       },
       {
         "term": "even",
         "ar": "حتى",
+        "de": "sogar",
         "fr": "même",
         "tags": ["smallwords"]
       },
       {
         "term": "again",
         "ar": "مرة أخرى",
+        "de": "wieder",
         "fr": "encore",
         "tags": ["smallwords"]
       },
       {
         "term": "together",
         "ar": "معًا",
+        "de": "zusammen",
         "fr": "ensemble",
         "tags": ["smallwords"]
       },
       {
         "term": "maybe",
         "ar": "ربما",
+        "de": "vielleicht",
         "fr": "peut-être",
         "tags": ["smallwords"]
       },
       {
         "term": "probably",
         "ar": "على الأرجح",
+        "de": "wahrscheinlich",
         "fr": "probablement",
         "tags": ["smallwords"]
       },
       {
         "term": "however",
         "ar": "ومع ذلك",
+        "de": "jedoch",
         "fr": "cependant",
         "tags": ["smallwords"]
       },
       {
         "term": "well",
         "ar": "جيدًا",
+        "de": "gut",
         "fr": "bien",
         "tags": ["smallwords"]
       },
       {
         "term": "else",
         "ar": "آخر",
+        "de": "sonst",
         "fr": "d’autre",
         "tags": ["smallwords"]
       },
       {
         "term": "ever",
         "ar": "في أي وقت",
+        "de": "jemals",
         "fr": "déjà",
         "tags": ["smallwords"]
       },
       {
         "term": "quickly",
         "ar": "بسرعة",
+        "de": "schnell",
         "fr": "rapidement",
         "tags": ["smallwords"]
       },
       {
         "term": "what",
         "ar": "ماذا",
+        "de": "was",
         "fr": "quoi",
         "tags": ["smallwords"],
         "image": "what"
@@ -6125,6 +6962,7 @@
       {
         "term": "who",
         "ar": "مَن",
+        "de": "wer",
         "fr": "qui",
         "tags": ["smallwords"],
         "image": "who"
@@ -6132,12 +6970,14 @@
       {
         "term": "which",
         "ar": "أيّ",
+        "de": "welche",
         "fr": "lequel",
         "tags": ["smallwords"]
       },
       {
         "term": "where",
         "ar": "أين",
+        "de": "wo",
         "fr": "où",
         "tags": ["smallwords"],
         "image": "where"
@@ -6145,6 +6985,7 @@
       {
         "term": "when",
         "ar": "متى",
+        "de": "wann",
         "fr": "quand",
         "tags": ["smallwords"],
         "image": "when"
@@ -6152,6 +6993,7 @@
       {
         "term": "why",
         "ar": "لماذا",
+        "de": "warum",
         "fr": "pourquoi",
         "tags": ["smallwords"],
         "image": "why"
@@ -6159,12 +7001,14 @@
       {
         "term": "how",
         "ar": "كيف",
+        "de": "wie",
         "fr": "comment",
         "tags": ["smallwords"]
       },
       {
         "term": "in",
         "ar": "في",
+        "de": "in",
         "fr": "dans",
         "tags": ["smallwords"],
         "image": "in"
@@ -6172,6 +7016,7 @@
       {
         "term": "on",
         "ar": "على",
+        "de": "auf",
         "fr": "sur",
         "tags": ["smallwords"],
         "image": "on"
@@ -6179,12 +7024,14 @@
       {
         "term": "at",
         "ar": "عند",
+        "de": "an",
         "fr": "à",
         "tags": ["smallwords"]
       },
       {
         "term": "to",
         "ar": "إلى",
+        "de": "zu",
         "fr": "à",
         "tags": ["smallwords"],
         "image": "to"
@@ -6192,18 +7039,21 @@
       {
         "term": "from",
         "ar": "من",
+        "de": "von",
         "fr": "de",
         "tags": ["smallwords"]
       },
       {
         "term": "of",
         "ar": "مِن",
+        "de": "von",
         "fr": "de",
         "tags": ["smallwords"]
       },
       {
         "term": "with",
         "ar": "مع",
+        "de": "mit",
         "fr": "avec",
         "tags": ["smallwords"],
         "image": "with"
@@ -6211,6 +7061,7 @@
       {
         "term": "without",
         "ar": "بدون",
+        "de": "ohne",
         "fr": "sans",
         "tags": ["smallwords"],
         "image": "without"
@@ -6218,30 +7069,35 @@
       {
         "term": "for",
         "ar": "لـ",
+        "de": "für",
         "fr": "pour",
         "tags": ["smallwords"]
       },
       {
         "term": "about",
         "ar": "عن",
+        "de": "über",
         "fr": "à propos de",
         "tags": ["smallwords"]
       },
       {
         "term": "by",
         "ar": "بواسطة",
+        "de": "von",
         "fr": "par",
         "tags": ["smallwords"]
       },
       {
         "term": "as",
         "ar": "كـ",
+        "de": "als",
         "fr": "comme",
         "tags": ["smallwords"]
       },
       {
         "term": "like",
         "ar": "مثل",
+        "de": "wie",
         "fr": "comme",
         "tags": ["smallwords"],
         "notes": "similar"
@@ -6249,6 +7105,7 @@
       {
         "term": "into",
         "ar": "إلى داخل",
+        "de": "in … hinein",
         "fr": "dans",
         "tags": ["smallwords"],
         "image": "into"
@@ -6256,24 +7113,28 @@
       {
         "term": "through",
         "ar": "عبر",
+        "de": "durch",
         "fr": "à travers",
         "tags": ["smallwords"]
       },
       {
         "term": "across",
         "ar": "عبر",
+        "de": "über",
         "fr": "de l’autre côté",
         "tags": ["smallwords"]
       },
       {
         "term": "around",
         "ar": "حول",
+        "de": "um … herum",
         "fr": "autour de",
         "tags": ["smallwords"]
       },
       {
         "term": "over",
         "ar": "فوق",
+        "de": "über",
         "fr": "au-dessus de",
         "tags": ["smallwords"],
         "image": "over"
@@ -6281,6 +7142,7 @@
       {
         "term": "under",
         "ar": "تحت",
+        "de": "unter",
         "fr": "sous",
         "tags": ["smallwords"],
         "image": "under"
@@ -6288,6 +7150,7 @@
       {
         "term": "above",
         "ar": "أعلى من",
+        "de": "oberhalb",
         "fr": "au-dessus",
         "tags": ["smallwords"],
         "image": "above"
@@ -6295,6 +7158,7 @@
       {
         "term": "below",
         "ar": "أسفل من",
+        "de": "unterhalb",
         "fr": "en dessous",
         "tags": ["smallwords"],
         "image": "below"
@@ -6302,6 +7166,7 @@
       {
         "term": "behind",
         "ar": "خلف",
+        "de": "hinter",
         "fr": "derrière",
         "tags": ["smallwords"],
         "image": "behind"
@@ -6309,6 +7174,7 @@
       {
         "term": "between",
         "ar": "بين",
+        "de": "zwischen",
         "fr": "entre",
         "tags": ["smallwords"],
         "image": "between"
@@ -6316,12 +7182,14 @@
       {
         "term": "because of",
         "ar": "بسبب",
+        "de": "wegen",
         "fr": "à cause de",
         "tags": ["smallwords"]
       },
       {
         "term": "off",
         "ar": "مطفأ",
+        "de": "aus",
         "fr": "éteint",
         "tags": ["smallwords"],
         "image": "off"
@@ -6329,6 +7197,7 @@
       {
         "term": "out",
         "ar": "خارجًا",
+        "de": "hinaus",
         "fr": "dehors",
         "tags": ["smallwords"],
         "image": "out"
@@ -6336,12 +7205,14 @@
       {
         "term": "all",
         "ar": "كل",
+        "de": "alle",
         "fr": "tout",
         "tags": ["smallwords"]
       },
       {
         "term": "some",
         "ar": "بعض",
+        "de": "einige",
         "fr": "quelques",
         "tags": ["smallwords"],
         "image": "some"
@@ -6349,12 +7220,14 @@
       {
         "term": "any",
         "ar": "أي",
+        "de": "irgendein",
         "fr": "n’importe quel",
         "tags": ["smallwords"]
       },
       {
         "term": "many",
         "ar": "كثير من",
+        "de": "viele",
         "fr": "beaucoup de",
         "tags": ["smallwords"],
         "image": "many"
@@ -6362,24 +7235,28 @@
       {
         "term": "much",
         "ar": "كثيرًا",
+        "de": "viel",
         "fr": "beaucoup",
         "tags": ["smallwords"]
       },
       {
         "term": "more",
         "ar": "أكثر",
+        "de": "mehr",
         "fr": "plus",
         "tags": ["smallwords"]
       },
       {
         "term": "most",
         "ar": "معظم",
+        "de": "meiste",
         "fr": "la plupart",
         "tags": ["smallwords"]
       },
       {
         "term": "few",
         "ar": "قليل من",
+        "de": "wenige",
         "fr": "peu de",
         "tags": ["smallwords"],
         "image": "few"
@@ -6387,24 +7264,28 @@
       {
         "term": "enough",
         "ar": "كافٍ",
+        "de": "genug",
         "fr": "assez",
         "tags": ["smallwords"]
       },
       {
         "term": "every",
         "ar": "كل",
+        "de": "jeder",
         "fr": "chaque",
         "tags": ["smallwords"]
       },
       {
         "term": "each",
         "ar": "كلّ واحد",
+        "de": "jeder",
         "fr": "chacun",
         "tags": ["smallwords"]
       },
       {
         "term": "both",
         "ar": "كلاهما",
+        "de": "beide",
         "fr": "les deux",
         "tags": ["smallwords"],
         "image": "both"
@@ -6412,126 +7293,147 @@
       {
         "term": "another",
         "ar": "آخر",
+        "de": "noch ein",
         "fr": "un autre",
         "tags": ["smallwords"]
       },
       {
         "term": "lot",
         "ar": "الكثير",
+        "de": "eine Menge",
         "fr": "beaucoup",
         "tags": ["smallwords"]
       },
       {
         "term": "someone",
         "ar": "شخص ما",
+        "de": "jemand",
         "fr": "quelqu’un",
         "tags": ["smallwords"]
       },
       {
         "term": "somebody",
         "ar": "أحدهم",
+        "de": "jemand",
         "fr": "quelqu’un",
         "tags": ["smallwords"]
       },
       {
         "term": "something",
         "ar": "شيء ما",
+        "de": "etwas",
         "fr": "quelque chose",
         "tags": ["smallwords"]
       },
       {
         "term": "anyone",
         "ar": "أي شخص",
+        "de": "irgendjemand",
         "fr": "n’importe qui",
         "tags": ["smallwords"]
       },
       {
         "term": "anything",
         "ar": "أي شيء",
+        "de": "irgendetwas",
         "fr": "n’importe quoi",
         "tags": ["smallwords"]
       },
       {
         "term": "everyone",
         "ar": "الجميع",
+        "de": "jeder",
         "fr": "tout le monde",
         "tags": ["smallwords"]
       },
       {
         "term": "everybody",
         "ar": "كل الناس",
+        "de": "alle",
         "fr": "tout le monde",
         "tags": ["smallwords"]
       },
       {
         "term": "everything",
         "ar": "كل شيء",
+        "de": "alles",
         "fr": "tout",
         "tags": ["smallwords"]
       },
       {
         "term": "no one",
         "ar": "لا أحد",
+        "de": "niemand",
         "fr": "personne",
         "tags": ["smallwords"]
       },
       {
         "term": "nobody",
         "ar": "لا أحد",
+        "de": "niemand",
         "fr": "personne",
         "tags": ["smallwords"]
       },
       {
         "term": "nothing",
         "ar": "لا شيء",
+        "de": "nichts",
         "fr": "rien",
         "tags": ["smallwords"]
       },
       {
         "term": "can",
         "ar": "يستطيع",
+        "de": "können",
         "fr": "pouvoir",
         "tags": ["smallwords"]
       },
       {
         "term": "cannot",
         "ar": "لا يستطيع",
+        "de": "nicht können",
         "fr": "ne pas pouvoir",
         "tags": ["smallwords"]
       },
       {
         "term": "could",
         "ar": "يمكن",
+        "de": "könnte",
         "fr": "pourrait",
         "tags": ["smallwords"]
       },
       {
         "term": "will",
         "ar": "سوف",
+        "de": "werden",
         "fr": "va (futur)",
         "tags": ["smallwords"]
       },
       {
         "term": "would",
         "ar": "كان سـ",
+        "de": "würde",
         "fr": "-rait (conditionnel)",
         "tags": ["smallwords"]
       },
       {
         "term": "should",
         "ar": "ينبغي",
+        "de": "sollte",
         "fr": "devrait",
         "tags": ["smallwords"]
       },
       {
         "term": "must",
         "ar": "يجب",
+        "de": "müssen",
         "fr": "devoir",
         "tags": ["smallwords"]
       },
       {
         "term": "have to",
         "ar": "يتعيّن عليه",
+        "de": "müssen",
         "fr": "devoir",
         "tags": ["smallwords"]
       }

@@ -20,7 +20,7 @@ const HOW_IT_WORKS: { icon: IconName; key: string }[] = [
   { icon: 'trending-up-outline', key: 'onboarding.how2' },
   { icon: 'flame-outline', key: 'onboarding.how3' },
 ];
-const TARGETS: StarterTarget[] = ['ar', 'fr'];
+const TARGETS: StarterTarget[] = ['ar', 'fr', 'de'];
 
 /** First-launch introduction (also replayable from Settings with `?replay=1`). */
 export default function OnboardingScreen() {

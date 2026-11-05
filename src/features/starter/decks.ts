@@ -8,6 +8,7 @@ export type StarterCard = {
   term: string;
   ar: string;
   fr: string;
+  de: string;
   tags: string[];
   /** Tells homonyms apart, e.g. "time" for "second". */
   notes?: string;
@@ -20,7 +21,7 @@ export type StarterDeck = {
   id: string;
   version: number;
   sourceLang: 'en';
-  translations: ('ar' | 'fr')[];
+  translations: StarterTarget[];
   /** CEFR level of the words. */
   level: 'A1';
   title: Localized;
@@ -34,7 +35,7 @@ export type StarterDeck = {
  */
 export const STARTER_DECKS: readonly StarterDeck[] = englishA1 as StarterDeck[];
 
-export type StarterTarget = 'ar' | 'fr';
+export type StarterTarget = 'ar' | 'fr' | 'de';
 
 export function localized(text: Localized, language: string): string {
   return language === 'fr' || language === 'ar' ? text[language] : text.en;

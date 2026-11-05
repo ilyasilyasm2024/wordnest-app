@@ -2,7 +2,9 @@
 /**
  * Builds the A1 starter decks from the WordNest Studio dictionary and picture gallery.
  *
- *   node scripts/build-starter-decks.js [--dict ../wordnest-studio/curriculum/en] [--gallery assets/gallery]
+ *   node scripts/build-starter-decks.js [--dict ../wordnest-studio/curriculum/en] [--gallery assets/gallery] [--skip-images]
+ *
+ * --skip-images keeps assets/starter/ as it is (only the words changed: much faster).
  *
  * Reads <dict>/A1.csv (term, head, image, topic, de, fr, ar, notes) and <dict>/topics.csv, and the
  * gallery PNGs (file name = picture id). Writes:
@@ -75,10 +77,12 @@ function splitLabel(term) {
 
 const words = readCsv(path.join(DICT, 'A1.csv'));
 const topics = readCsv(path.join(DICT, 'topics.csv'));
-const missing = words.filter((w) => !w.fr || !w.ar).map((w) => w.term);
-if (missing.length) throw new Error(`Missing French/Arabic translations: ${missing.join(', ')}`);
+const missing = words.filter((w) => !w.fr || !w.ar || !w.de).map((w) => w.term);
+if (missing.length)
+  throw new Error(`Missing French/Arabic/German translations: ${missing.join(', ')}`);
+const SKIP_IMAGES = process.argv.includes('--skip-images');
 
-fs.rmSync(OUT_IMAGES, { recursive: true, force: true });
+if (!SKIP_IMAGES) fs.rmSync(OUT_IMAGES, { recursive: true, force: true });
 fs.mkdirSync(OUT_IMAGES, { recursive: true });
 const used = new Set();
 
@@ -95,6 +99,7 @@ const decks = topics.map((topic) => {
       return {
         term,
         ar: w.ar,
+        de: w.de,
         fr: w.fr,
         tags: [topic.id],
         ...(label ? { notes: label } : {}),
@@ -105,7 +110,7 @@ const decks = topics.map((topic) => {
     id: `en-a1-${topic.id}`,
     version: 1,
     sourceLang: 'en',
-    translations: ['ar', 'fr'],
+    translations: ['ar', 'fr', 'de'],
     level: 'A1',
     title: {
       en: `English A1 · ${name}`,
@@ -121,7 +126,7 @@ const decks = topics.map((topic) => {
   };
 });
 
-for (const id of [...used].sort()) {
+for (const id of SKIP_IMAGES ? [] : [...used].sort()) {
   execFileSync('ffmpeg', [
     '-loglevel',
     'error',

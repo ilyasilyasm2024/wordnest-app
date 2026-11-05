@@ -11,6 +11,16 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Starter decks also translate into German — 🟨 (waiting for on-device test)
+- Done:
+  - The A1 starter decks can be added with German translations (English → German), next to Arabic and French. They use the studio's `de` column.
+  - The Starter screen and the intro offer Arabic, French and German.
+  - The build script has a new `--skip-images` flag, so the words can be rebuilt without converting the pictures again.
+- Tests added:
+  - every card has a German translation;
+  - the Starter screen adds Greetings in German (thank you → Danke).
+- Checks: typecheck, lint, prettier and 1096/1096 tests are green.
+
 ## 2026-11-05 — Starter decks: the English A1 words with pictures — 🟨 (waiting for on-device test)
 - The user's decisions:
   - The gallery becomes the starter decks, one deck per topic.
