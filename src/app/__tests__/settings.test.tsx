@@ -58,7 +58,7 @@ describe('Settings — about', () => {
 
 describe('Settings — privacy policy', () => {
   it('opens the public privacy policy page', async () => {
-    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
     await renderWithProviders(<SettingsScreen />);
     await openSection('about');
     await fireEvent.press(screen.getByTestId('about-privacy'));
@@ -82,7 +82,7 @@ describe('Settings — sections', () => {
 
 describe('Settings — feedback', () => {
   it('opens an email to support with the app details', async () => {
-    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
     await renderWithProviders(<SettingsScreen />);
     await openSection('about');
     expect(screen.getByTestId('about-email')).toHaveTextContent('ilyas.qb.dev@gmail.com');
@@ -110,7 +110,7 @@ describe('Settings — feedback', () => {
   });
 
   it('opens the app page on Google Play to rate it', async () => {
-    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
     await renderWithProviders(<SettingsScreen />);
     await openSection('about');
     await fireEvent.press(screen.getByTestId('about-rate'));

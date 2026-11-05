@@ -71,7 +71,7 @@ export async function shareTextFile(
   const file = new File(Paths.cache, fileName);
   if (file.exists) file.delete();
   file.create();
-  file.write(text);
+  file.writeSync(text);
   await Sharing.shareAsync(file.uri, { ...type, dialogTitle });
 }
 
@@ -103,7 +103,7 @@ export async function shareDeckPdf(fileName: string, html: string, dialogTitle: 
     const target = new File(Paths.cache, fileName);
     if (target.exists) target.delete();
     target.create();
-    target.write(base64, { encoding: 'base64' });
+    target.writeSync(base64, { encoding: 'base64' });
     shareUri = target.uri;
   }
   await Sharing.shareAsync(shareUri, {

@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { View, type TextInput } from 'react-native';
+import { View, type TextInputInstance } from 'react-native';
 
 import { Button, Text, TextField } from '@/components';
 import { AiCardHelper } from '@/features/ai/components/AiCardHelper';
@@ -60,7 +60,7 @@ export function CardForm({
   const { t } = useTranslation();
   const styles = useStyles();
   const actions = useCardActions();
-  const termRef = useRef<TextInput>(null);
+  const termRef = useRef<TextInputInstance>(null);
   const [input, setInput] = useState<CardInput>(initial);
   const [tags, setTags] = useState<string[]>([...initialTags]);
   const allTags = useTags();

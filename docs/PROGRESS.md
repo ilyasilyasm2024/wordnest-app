@@ -11,6 +11,28 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Upgrade to Expo SDK 58 — 🟨 (waiting for on-device test)
+- Why: the current Expo Go only runs SDK 58 projects ("Project is incompatible with this version of Expo Go").
+- Done: `expo@^58.0.23` + `npx expo install --fix`.
+  - React Native 0.86 → 0.88.1 and React 19.2 → 19.3.
+  - react-native-gesture-handler 2 → 3, reanimated 4.7, worklets 0.13, webview 14.
+  - jest 29 → 30 and @types/jest 30.
+- The lockfile was regenerated, because the old one pinned expo-router 57's `@expo/ui` and blocked the install. It resolves only from registry.npmjs.org.
+- Code changes for the breaking changes:
+  - expo-file-system `File.write()` is async now, so we use `writeSync()` (same behaviour). The jest mock has both.
+  - RN 0.88 strict TypeScript API:
+    - `StyleSheet.NamedStyles` is gone, so `makeStyles` defines its own type from `ViewStyle | TextStyle | ImageStyle`.
+    - Refs use `TextInputInstance` and `ScrollViewInstance`.
+    - `Linking.openURL` resolves to `void`, so the test mocks resolve `undefined`.
+    - `@expo/vector-icons` still uses the old `ColorValue` type, so the color is cast once in `Icon`.
+- Checks:
+  - `expo-doctor` 20/20, typecheck, lint, check:colors and 994/994 tests are green.
+  - `expo export --platform android` bundles.
+  - `format:check` only flags the untracked `scripts/video/episodes/ep01-de-en.json`. It is not part of the app; it now lives in wordnest-studio.
+- Follow-ups:
+  - Test on the phone with Expo Go (SDK 58).
+  - Next EAS build: R8 minification is now on by default in release builds. Test the release build before uploading. If something breaks, turn it off with expo-build-properties.
+
 ## 2026-10-20 — Arabic explainer video + video tools in the repo — ✅
 - Done: `docs/store/screenshots/wordnest-explainer-ar.mp4` (61 s): Arabic interface (right-to-left) with English → Arabic decks, espeak-ng Arabic narration (user's choice: the only Arabic neural voice found, Piper "kareem", has no clear license), mirrored layout (phone left, Nesty right), Arabic titles/subtitles.
 - The scratchpad that held the video tools was wiped, so they now live in `scripts/video/` (nesty.py, synth.py, build.py, configs for EN/FR/DE/AR, README). New: right-to-left mode; Arabic text is shaped by Pillow's raqm (reshape + bidi only as a fallback).

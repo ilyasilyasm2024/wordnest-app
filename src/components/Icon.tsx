@@ -7,6 +7,8 @@ import { useTheme } from '@/theme';
 import { resolveTextColor, type TextColor } from './Text';
 
 export type IconName = ComponentProps<typeof Ionicons>['name'];
+// @expo/vector-icons still types colors with the pre-0.88 React Native ColorValue.
+type IoniconsColor = ComponentProps<typeof Ionicons>['color'];
 
 type Props = {
   name: IconName;
@@ -19,5 +21,12 @@ type Props = {
 export function Icon({ name, size = 'md', color = 'primary', testID }: Props) {
   const theme = useTheme();
   const resolved = typeof color === 'string' ? resolveTextColor(theme, color) : color.value;
-  return <Ionicons name={name} size={theme.iconSizes[size]} color={resolved} testID={testID} />;
+  return (
+    <Ionicons
+      name={name}
+      size={theme.iconSizes[size]}
+      color={resolved as IoniconsColor}
+      testID={testID}
+    />
+  );
 }

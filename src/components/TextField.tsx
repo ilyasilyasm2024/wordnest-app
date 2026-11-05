@@ -1,5 +1,5 @@
 import { useState, type Ref } from 'react';
-import { TextInput, View, type TextInputProps } from 'react-native';
+import { TextInput, View, type TextInputInstance, type TextInputProps } from 'react-native';
 
 import { makeStyles, useTheme } from '@/theme';
 
@@ -10,7 +10,7 @@ type Props = Omit<TextInputProps, 'style' | 'placeholderTextColor'> & {
   error?: string;
   /** Non-blocking hint shown under the field (e.g. a duplicate warning). */
   warning?: string;
-  ref?: Ref<TextInput>;
+  ref?: Ref<TextInputInstance>;
 };
 
 export function TextField({

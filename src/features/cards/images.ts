@@ -86,7 +86,7 @@ export async function saveCardImageFromUrl(url: string): Promise<string> {
   if (data) {
     source = new File(cache, `${newId()}.img`);
     source.create();
-    source.write(data[1], { encoding: 'base64' });
+    source.writeSync(data[1], { encoding: 'base64' });
   } else if (/^https?:\/\//i.test(url)) {
     source = await File.downloadFileAsync(url, new File(cache, `${newId()}.img`));
   } else {

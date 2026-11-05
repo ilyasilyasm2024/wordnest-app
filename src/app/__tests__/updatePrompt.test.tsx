@@ -44,7 +44,7 @@ describe('Update prompt', () => {
 
   it('optional update: Update opens Google Play, Later silences this version', async () => {
     serverSays('1.2.0', '1.0.0');
-    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(true);
+    const openURL = jest.spyOn(Linking, 'openURL').mockResolvedValue(undefined);
     const db = createTestDb();
     await renderWithProviders(<UpdatePrompt />, { db });
     expect(await screen.findByTestId('update-title')).toHaveTextContent('Update available');

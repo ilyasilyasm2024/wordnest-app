@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Pressable, ScrollView, View } from 'react-native';
+import { Pressable, ScrollView, View, type ScrollViewInstance } from 'react-native';
 
 import { Button, Card, Icon, Text } from '@/components';
 import { CardExtras } from '@/features/cards/components/CardExtras';
@@ -27,7 +27,7 @@ export function ChoiceMode({ card, direction, sourceLang, targetLang, pool, onRa
   );
   const [shownAt] = useState(() => now());
   const [picked, setPicked] = useState<ChoiceOption | null>(null);
-  const scroll = useRef<ScrollView>(null);
+  const scroll = useRef<ScrollViewInstance>(null);
 
   const pick = (option: ChoiceOption) => {
     if (!picked) setPicked(option);

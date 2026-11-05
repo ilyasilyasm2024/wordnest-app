@@ -63,9 +63,14 @@ jest.mock('expo-file-system', () => {
     create() {
       files.add(this.uri);
     }
-    write(text) {
+    writeSync(text) {
       files.add(this.uri);
       contents.set(this.uri, text);
+    }
+    // SDK 58: write() is async.
+    write(text) {
+      this.writeSync(text);
+      return Promise.resolve();
     }
     text() {
       // Like the native module: content:// URIs (from other apps) can't be opened this way.
