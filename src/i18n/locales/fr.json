@@ -28,6 +28,8 @@
     "color": "Couleur",
     "colorOption": "Couleur {{index}}",
     "languagePair": "{{source}} → {{target}}",
+    "filterAll": "Tous",
+    "filterLabel": "Filtrer les paquets par langue",
     "cardCount_one": "{{count}} carte",
     "cardCount_other": "{{count}} cartes",
     "delete": "Supprimer le paquet",

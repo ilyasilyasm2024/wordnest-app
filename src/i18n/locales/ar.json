@@ -28,6 +28,8 @@
     "color": "اللون",
     "colorOption": "اللون {{index}}",
     "languagePair": "{{source}} ← {{target}}",
+    "filterAll": "الكل",
+    "filterLabel": "تصفية المجموعات حسب اللغة",
     "cardCount_zero": "لا توجد بطاقات",
     "cardCount_one": "بطاقة واحدة",
     "cardCount_two": "بطاقتان",

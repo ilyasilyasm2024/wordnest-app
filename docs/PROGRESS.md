@@ -11,6 +11,19 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Decks tab: filter by language pair — 🟨 (waiting for on-device test)
+- Done:
+  - On My decks, a row of chips sits under the daily goal: **All**, plus one chip per language pair the user learns (source → target, e.g. "English → French"). The pair with the most decks comes first. Tapping a chip shows only that pair's decks.
+  - The row only appears when the decks have 2 or more pairs. With a single pair it would change nothing.
+  - If the chosen pair has no deck any more (all of them deleted), the list goes back to All.
+  - The filter lives in screen state and is not saved.
+  - Pure logic is in `src/features/decks/languagePairs.ts`. The UI is in `DeckLanguageFilter.tsx`.
+  - EN/FR/AR strings: `decks.filterAll` and `decks.filterLabel`.
+- Tests added:
+  - `languagePairs.test.ts`: order, both directions kept apart, All, the fallback.
+  - `deckLanguageFilter.test.tsx`: no row with one pair, chips and filtering, back to All after a delete.
+- Checks: typecheck, lint, check:colors, prettier and 1005/1005 tests are green.
+
 ## 2026-11-05 — New words per session instead of per day — 🟨 (waiting for on-device test)
 - Why: the user finished the first 20 words of a deck and could not go on until tomorrow. They want to learn new words at any time. The setting should control how many come in each session.
 - Done:

@@ -5,8 +5,10 @@ import { FlatList, View } from 'react-native';
 
 import { Button, EmptyState, IconButton, Screen, Text } from '@/components';
 import { DeckActionsSheet } from '@/features/decks/components/DeckActionsSheet';
+import { DeckLanguageFilter } from '@/features/decks/components/DeckLanguageFilter';
 import { DeckRow } from '@/features/decks/components/DeckRow';
 import { useDecks } from '@/features/decks/hooks';
+import { filterByPair, languagePairs } from '@/features/decks/languagePairs';
 import { useShouldOpenOnboarding } from '@/features/onboarding/launch';
 import { DailyGoalCard } from '@/features/streak/components/DailyGoalCard';
 import { useDailyProgress } from '@/features/streak/hooks';
@@ -23,6 +25,9 @@ export default function DecksScreen() {
   const counts = useStudyCountsByDeck(at);
   const nextDue = useNextDueByDeck(at);
   const [sheetDeckId, setSheetDeckId] = useState<string | null>(null);
+  const [pair, setPair] = useState<string | null>(null);
+  const pairs = languagePairs(decks);
+  const shown = filterByPair(decks, pair);
   const sheetDeck = decks.find((deck) => deck.id === sheetDeckId) ?? null;
   const daily = useDailyProgress(at);
   const openOnboarding = useShouldOpenOnboarding();
@@ -79,7 +84,7 @@ export default function DecksScreen() {
         </EmptyState>
       ) : (
         <FlatList
-          data={decks}
+          data={shown}
           keyExtractor={(deck) => deck.id}
           renderItem={({ item }) => (
             <DeckRow
@@ -95,6 +100,13 @@ export default function DecksScreen() {
           ListHeaderComponent={
             <View style={styles.header}>
               <DailyGoalCard progress={daily} />
+              {pairs.length > 1 && (
+                <DeckLanguageFilter
+                  pairs={pairs}
+                  value={shown.length < decks.length ? pair : null}
+                  onChange={setPair}
+                />
+              )}
               <Text variant="caption" color="muted" align="center" testID="decks-long-press-hint">
                 {t('decks.longPressHint')}
               </Text>

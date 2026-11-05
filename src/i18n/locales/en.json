@@ -28,6 +28,8 @@
     "color": "Color",
     "colorOption": "Color {{index}}",
     "languagePair": "{{source}} → {{target}}",
+    "filterAll": "All",
+    "filterLabel": "Filter decks by language",
     "cardCount_one": "{{count}} card",
     "cardCount_other": "{{count}} cards",
     "delete": "Delete deck",
