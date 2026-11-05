@@ -39,14 +39,14 @@ describe('Settings — study', () => {
     expect(getSetting(mockDb, 'dailyGoal')).toBe(30);
   });
 
-  it('changes new words per day for every deck', async () => {
+  it('changes new words per session for every deck (default 7, step 1)', async () => {
     const deck = createDeck(mockDb, { name: 'D', sourceLang: 'en', targetLang: 'fr' }, new Date());
     await renderRouter(appRoutes, { initialUrl: '/settings' });
     await openSection('study');
     await fireEvent.press(await screen.findByTestId('new-cards-per-session-minus'));
-    expect(screen.getByTestId('new-cards-per-session-value')).toHaveTextContent('15');
-    expect(getSetting(mockDb, 'newCardsPerDay')).toBe(15);
-    expect(getDeck(mockDb, deck.id)?.newCardsPerDay).toBe(15);
+    expect(screen.getByTestId('new-cards-per-session-value')).toHaveTextContent('6');
+    expect(getSetting(mockDb, 'newCardsPerDay')).toBe(6);
+    expect(getDeck(mockDb, deck.id)?.newCardsPerDay).toBe(6);
   });
 });
 

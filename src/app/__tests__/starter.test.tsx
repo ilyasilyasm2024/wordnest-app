@@ -39,7 +39,7 @@ describe('Starter decks', () => {
     expect(listCards(mockDb, deck.id).find((card) => card.term === 'bread')?.translation).toBe(
       'pain',
     );
-    expect(screen.getByTestId('study-count')).toHaveTextContent('20 cards to study'); // daily new limit
+    expect(screen.getByTestId('study-count')).toHaveTextContent('7 cards to study'); // new words per session
   });
 
   it('shows which decks are already added and offers a copy', async () => {

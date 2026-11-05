@@ -73,7 +73,7 @@ describe('Settings — sections', () => {
     expect(screen.queryByTestId('theme-option-dark')).toBeNull();
     expect(screen.getByTestId('section-appearance-summary')).toHaveTextContent('Dark · System');
     expect(screen.getByTestId('section-study-summary')).toHaveTextContent(
-      'Goal 20 answers · 20 new words per session',
+      'Goal 20 answers · 7 new words per session',
     );
     expect(screen.getByTestId('section-reminder-summary')).toHaveTextContent('Off');
     expect(screen.getByTestId('section-word-notifications-summary')).toHaveTextContent('Off');

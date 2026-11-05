@@ -16,11 +16,11 @@ const now = fixedNow();
 const deckInput = { name: 'D', sourceLang: 'en', targetLang: 'fr' };
 
 describe('Step 4.1 settings', () => {
-  it('has defaults for language, daily goal and new words per day', () => {
+  it('has defaults for language, daily goal and new words per session', () => {
     const db = createTestDb();
     expect(getSetting(db, 'language')).toBe('system');
     expect(getSetting(db, 'dailyGoal')).toBe(20);
-    expect(getSetting(db, 'newCardsPerDay')).toBe(20);
+    expect(getSetting(db, 'newCardsPerDay')).toBe(7);
     expect(SETTING_DEFAULTS.dailyGoal).toBe(20);
   });
 

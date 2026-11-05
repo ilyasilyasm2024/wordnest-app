@@ -34,7 +34,7 @@ export type MemorizationSettings = {
 
 /** Bounds for the number settings (the Settings steppers use them too). */
 export const DAILY_GOAL_RANGE = { min: 5, max: 500, step: 5 } as const;
-export const NEW_CARDS_RANGE = { min: 0, max: 200, step: 5 } as const;
+export const NEW_CARDS_RANGE = { min: 0, max: 200, step: 1 } as const;
 
 const wholeIn =
   (range: { min: number; max: number }) =>
@@ -63,7 +63,7 @@ const definitions = {
   },
   /** New words introduced per study session in each deck (copied to every deck, used for new decks). */
   newCardsPerDay: {
-    default: 20 as number,
+    default: 7 as number,
     parse: wholeIn(NEW_CARDS_RANGE),
   },
   /** The first-launch introduction was completed or skipped. */

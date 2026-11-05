@@ -27,6 +27,10 @@ Template:
   - repository: the next session brings the next new cards on the same day.
   - study.test: a second session on the same day continues with the next word.
 - Checks: typecheck, lint, check:colors, prettier and 996/996 tests are green.
+- Follow-up (user):
+  - The default is now **7** new words per session, instead of 20. The stepper moves by 1 instead of 5, so 7 can be reached and small values are easy to set.
+  - Only the setting default changed. Existing decks keep their stored value, and new decks use the setting. A user who never changed the setting gets 7 for new decks.
+  - Tests updated for the new default: settings defaults, the stepper (7 → 6), the summary, and the starter deck count (7). The directions test sets 20 so that it still counts both directions.
 
 ## 2026-11-05 — Upgrade to Expo SDK 58 — 🟨 (waiting for on-device test)
 - Why: the current Expo Go only runs SDK 58 projects ("Project is incompatible with this version of Expo Go").

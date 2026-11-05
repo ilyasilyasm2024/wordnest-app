@@ -4,6 +4,7 @@ import type { AppDatabase } from '@/db';
 import { reviewLogs } from '@/db/schema';
 import { createCard } from '@/features/cards/repository';
 import { createDeck } from '@/features/decks/repository';
+import { setSetting } from '@/features/settings/repository';
 import { createTestDb } from '@/test-utils';
 import { appRoutes } from '@/test-utils/appRoutes';
 
@@ -19,6 +20,7 @@ jest.mock('@/db/DatabaseGate', () => {
 
 beforeEach(() => {
   mockDb = createTestDb();
+  setSetting(mockDb, 'newCardsPerDay', 20, new Date()); // more than the 8 cards here
 });
 
 const WORDS: [string, string][] = [
