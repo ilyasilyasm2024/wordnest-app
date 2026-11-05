@@ -14,7 +14,7 @@ Template:
 ## 2026-11-05 — Starter decks: articles and matching number — 🟨 (waiting for on-device test)
 - Done:
   - French and German nouns show their gender: `la pomme`, `l’orange (f)`, `der Apfel`, `die Leute (Pl.)`. That is 449 nouns, fixed in the studio dictionary.
-  - Collective Arabic words that translated a singular are now singular (طماطمة, بصلة…).
+  - Collective Arabic words that translated a singular are now singular (حبة طماطم، بصلة…).
   - English plural-only words carry a note ("always plural in English").
   - The build script now takes the dictionary `notes` column as the card note.
   - The starter data was rebuilt with `--skip-images`.
