@@ -43,7 +43,9 @@ describe('Settings — study', () => {
     const deck = createDeck(mockDb, { name: 'D', sourceLang: 'en', targetLang: 'fr' }, new Date());
     await renderRouter(appRoutes, { initialUrl: '/settings' });
     await openSection('study');
-    await fireEvent.press(await screen.findByTestId('new-cards-per-session-minus'));
+    expect(await screen.findByTestId('new-cards-per-session-value')).toHaveTextContent('7'); // fresh install
+    expect(deck.newCardsPerDay).toBe(7);
+    await fireEvent.press(screen.getByTestId('new-cards-per-session-minus'));
     expect(screen.getByTestId('new-cards-per-session-value')).toHaveTextContent('6');
     expect(getSetting(mockDb, 'newCardsPerDay')).toBe(6);
     expect(getDeck(mockDb, deck.id)?.newCardsPerDay).toBe(6);
