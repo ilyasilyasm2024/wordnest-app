@@ -11,6 +11,26 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-05 — Starter decks: choose the language to learn — 🟨 (waiting for on-device test)
+- Done:
+  - The Starter screen and the intro have **I learn** (English, French, German, Arabic) and **Translations in**, which lists the three other languages. Example: learn Arabic with German translations. Every word exists in all four languages.
+  - Deck name: "<language learnt> · <topic>" in the app language. Only English says "A1" ("English A1 · Food & drink", "German · Food & drink"), because the list is the official English A1 list and not the Goethe list. The description says so too.
+  - Deck data now stores the topic name, not fixed titles. `starterTitle`, `starterItems(deck, source, target)`, `translationLanguages` and `defaultTarget` are in `decks.ts`.
+  - "Already added" is checked per language learnt.
+  - Words that share a spelling in the language learnt (film / movie → "Film") are both kept, with the English word as a note (import mode `keep`). Pictures are matched by word + translation.
+  - New shared component `StarterLanguagePicker`.
+  - EN/FR/AR strings: `starter.learn`, `starter.descriptionOfficial`, `starter.descriptionWords`, and a new `starter.intro`. The old `onboarding.translations` key was removed.
+- Tests: the starter tests were rewritten for the new API (an intended change: decks have no fixed title any more). They cover:
+  - all four languages on every card;
+  - unique word + note in every direction;
+  - deck names (A1 only for English);
+  - default translation language;
+  - Arabic → German import;
+  - film / movie in German;
+  - pictures in another direction;
+  - the Starter screen choosing Arabic → German.
+- Checks: typecheck, lint, check:colors, prettier and 1106/1106 tests (E2E testID check included) are green.
+
 ## 2026-11-05 — Starter decks also translate into German — 🟨 (waiting for on-device test)
 - Done:
   - The A1 starter decks can be added with German translations (English → German), next to Arabic and French. They use the studio's `de` column.

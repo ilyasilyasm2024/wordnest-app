@@ -3,7 +3,7 @@ import { count, isNull } from 'drizzle-orm';
 import { decks } from '@/db/schema';
 import type { AppDatabase } from '@/db/types';
 import { getSetting, setSetting } from '@/features/settings/repository';
-import { STARTER_DECKS, type StarterTarget } from '@/features/starter/decks';
+import { STARTER_DECKS, type StarterLanguage } from '@/features/starter/decks';
 import { addStarterDeck } from '@/features/starter/repository';
 
 /** First launch only: not done yet and no decks (people updating from an older version skip it). */
@@ -15,8 +15,8 @@ export function shouldOpenOnboarding(db: AppDatabase): boolean {
 
 export type OnboardingChoices = {
   dailyGoal: number;
-  /** Translation language of the starter deck to add, or null for none. */
-  starter: StarterTarget | null;
+  /** The starter deck to add (language learnt, language of the translations), or null for none. */
+  starter: { source: StarterLanguage; target: StarterLanguage } | null;
   uiLanguage: string;
 };
 
@@ -26,7 +26,8 @@ export function completeOnboarding(db: AppDatabase, choices: OnboardingChoices, 
     setSetting(tx, 'dailyGoal', choices.dailyGoal, now);
     setSetting(tx, 'onboardingDone', true, now);
     if (!choices.starter) return null;
-    return addStarterDeck(tx, STARTER_DECKS[0], choices.starter, choices.uiLanguage, now).deck;
+    const { source, target } = choices.starter;
+    return addStarterDeck(tx, STARTER_DECKS[0], source, target, choices.uiLanguage, now).deck;
   });
 }
 

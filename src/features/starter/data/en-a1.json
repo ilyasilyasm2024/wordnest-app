@@ -2,18 +2,11 @@
   {
     "id": "en-a1-greetings",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Greetings",
-      "fr": "Anglais A1 · Salutations",
-      "ar": "الإنجليزية A1 · التحية"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Greetings",
+      "fr": "Salutations",
+      "ar": "التحية"
     },
     "cards": [
       {
@@ -189,18 +182,11 @@
   {
     "id": "en-a1-people",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · People & family",
-      "fr": "Anglais A1 · Les gens et la famille",
-      "ar": "الإنجليزية A1 · الناس والعائلة"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "People & family",
+      "fr": "Les gens et la famille",
+      "ar": "الناس والعائلة"
     },
     "cards": [
       {
@@ -534,18 +520,11 @@
   {
     "id": "en-a1-numbers",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Numbers",
-      "fr": "Anglais A1 · Les nombres",
-      "ar": "الإنجليزية A1 · الأرقام"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Numbers",
+      "fr": "Les nombres",
+      "ar": "الأرقام"
     },
     "cards": [
       {
@@ -887,18 +866,11 @@
   {
     "id": "en-a1-time",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Time & calendar",
-      "fr": "Anglais A1 · Le temps et le calendrier",
-      "ar": "الإنجليزية A1 · الوقت والتقويم"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Time & calendar",
+      "fr": "Le temps et le calendrier",
+      "ar": "الوقت والتقويم"
     },
     "cards": [
       {
@@ -1488,18 +1460,11 @@
   {
     "id": "en-a1-food",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Food & drink",
-      "fr": "Anglais A1 · Nourriture et boissons",
-      "ar": "الإنجليزية A1 · الطعام والشراب"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Food & drink",
+      "fr": "Nourriture et boissons",
+      "ar": "الطعام والشراب"
     },
     "cards": [
       {
@@ -1939,18 +1904,11 @@
   {
     "id": "en-a1-travel",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Travel & transport",
-      "fr": "Anglais A1 · Voyages et transports",
-      "ar": "الإنجليزية A1 · السفر والمواصلات"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Travel & transport",
+      "fr": "Voyages et transports",
+      "ar": "السفر والمواصلات"
     },
     "cards": [
       {
@@ -2245,18 +2203,11 @@
   {
     "id": "en-a1-city",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · City & places",
-      "fr": "Anglais A1 · La ville et les lieux",
-      "ar": "الإنجليزية A1 · المدينة والأماكن"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "City & places",
+      "fr": "La ville et les lieux",
+      "ar": "المدينة والأماكن"
     },
     "cards": [
       {
@@ -2568,18 +2519,11 @@
   {
     "id": "en-a1-home",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Home",
-      "fr": "Anglais A1 · La maison",
-      "ar": "الإنجليزية A1 · البيت"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Home",
+      "fr": "La maison",
+      "ar": "البيت"
     },
     "cards": [
       {
@@ -2834,18 +2778,11 @@
   {
     "id": "en-a1-body",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Body & health",
-      "fr": "Anglais A1 · Le corps et la santé",
-      "ar": "الإنجليزية A1 · الجسم والصحة"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Body & health",
+      "fr": "Le corps et la santé",
+      "ar": "الجسم والصحة"
     },
     "cards": [
       {
@@ -3029,18 +2966,11 @@
   {
     "id": "en-a1-clothes",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Clothes & colours",
-      "fr": "Anglais A1 · Vêtements et couleurs",
-      "ar": "الإنجليزية A1 · الملابس والألوان"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Clothes & colours",
+      "fr": "Vêtements et couleurs",
+      "ar": "الملابس والألوان"
     },
     "cards": [
       {
@@ -3272,18 +3202,11 @@
   {
     "id": "en-a1-shopping",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Shopping & money",
-      "fr": "Anglais A1 · Achats et argent",
-      "ar": "الإنجليزية A1 · التسوق والمال"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Shopping & money",
+      "fr": "Achats et argent",
+      "ar": "التسوق والمال"
     },
     "cards": [
       {
@@ -3491,18 +3414,11 @@
   {
     "id": "en-a1-school",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · School & learning",
-      "fr": "Anglais A1 · L'école et l'apprentissage",
-      "ar": "الإنجليزية A1 · المدرسة والتعلم"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "School & learning",
+      "fr": "L'école et l'apprentissage",
+      "ar": "المدرسة والتعلم"
     },
     "cards": [
       {
@@ -4150,18 +4066,11 @@
   {
     "id": "en-a1-work",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Work & jobs",
-      "fr": "Anglais A1 · Le travail et les métiers",
-      "ar": "الإنجليزية A1 · العمل والمهن"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Work & jobs",
+      "fr": "Le travail et les métiers",
+      "ar": "العمل والمهن"
     },
     "cards": [
       {
@@ -4345,18 +4254,11 @@
   {
     "id": "en-a1-freetime",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Free time, sport & culture",
-      "fr": "Anglais A1 · Loisirs, sport et culture",
-      "ar": "الإنجليزية A1 · الترفيه والرياضة والثقافة"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Free time, sport & culture",
+      "fr": "Loisirs, sport et culture",
+      "ar": "الترفيه والرياضة والثقافة"
     },
     "cards": [
       {
@@ -4746,18 +4648,11 @@
   {
     "id": "en-a1-nature",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Nature, weather & animals",
-      "fr": "Anglais A1 · Nature, météo et animaux",
-      "ar": "الإنجليزية A1 · الطبيعة والطقس والحيوانات"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Nature, weather & animals",
+      "fr": "Nature, météo et animaux",
+      "ar": "الطبيعة والطقس والحيوانات"
     },
     "cards": [
       {
@@ -5061,18 +4956,11 @@
   {
     "id": "en-a1-tech",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Technology & media",
-      "fr": "Anglais A1 · Technologie et médias",
-      "ar": "الإنجليزية A1 · التقنية والإعلام"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Technology & media",
+      "fr": "Technologie et médias",
+      "ar": "التقنية والإعلام"
     },
     "cards": [
       {
@@ -5272,18 +5160,11 @@
   {
     "id": "en-a1-feelings",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Feelings",
-      "fr": "Anglais A1 · Les sentiments",
-      "ar": "الإنجليزية A1 · المشاعر"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Feelings",
+      "fr": "Les sentiments",
+      "ar": "المشاعر"
     },
     "cards": [
       {
@@ -5505,18 +5386,11 @@
   {
     "id": "en-a1-describing",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Describing",
-      "fr": "Anglais A1 · Décrire",
-      "ar": "الإنجليزية A1 · الوصف"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Describing",
+      "fr": "Décrire",
+      "ar": "الوصف"
     },
     "cards": [
       {
@@ -5960,18 +5834,11 @@
   {
     "id": "en-a1-actions",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Everyday verbs",
-      "fr": "Anglais A1 · Les verbes du quotidien",
-      "ar": "الإنجليزية A1 · أفعال يومية"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Everyday verbs",
+      "fr": "Les verbes du quotidien",
+      "ar": "أفعال يومية"
     },
     "cards": [
       {
@@ -6588,18 +6455,11 @@
   {
     "id": "en-a1-smallwords",
     "version": 1,
-    "sourceLang": "en",
-    "translations": ["ar", "fr", "de"],
     "level": "A1",
-    "title": {
-      "en": "English A1 · Small words",
-      "fr": "Anglais A1 · Les petits mots",
-      "ar": "الإنجليزية A1 · كلمات صغيرة"
-    },
-    "description": {
-      "en": "Official A1 words, with pictures.",
-      "fr": "Mots officiels du niveau A1, avec images.",
-      "ar": "كلمات المستوى A1 الرسمية، مع صور."
+    "topic": {
+      "en": "Small words",
+      "fr": "Les petits mots",
+      "ar": "كلمات صغيرة"
     },
     "cards": [
       {

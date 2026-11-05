@@ -59,6 +59,29 @@ describe('Starter decks', () => {
     );
   });
 
+  it('learns another language: the translation choices are the three other languages', async () => {
+    await renderRouter(appRoutes, { initialUrl: '/starter' });
+    expect(await screen.findByTestId('starter-source-en')).toBeSelected();
+    expect(screen.queryByTestId('starter-target-en')).toBeNull();
+
+    await fireEvent.press(screen.getByTestId('starter-source-ar'));
+    expect(screen.queryByTestId('starter-target-ar')).toBeNull();
+    expect(screen.getByTestId('starter-target-en')).toBeSelected(); // Arabic was the translation
+    await fireEvent.press(screen.getByTestId('starter-target-de'));
+    expect(screen.getByTestId('starter-en-a1-greetings-preview')).toHaveTextContent(
+      /مرحبًا → Hallo/,
+    );
+    expect(screen.getByText('Arabic · Greetings')).toBeOnTheScreen();
+    await fireEvent.press(screen.getByTestId('starter-en-a1-greetings-add'));
+
+    await screen.findByTestId('deck-title');
+    const [deck] = listDecks(mockDb);
+    expect(deck).toMatchObject({ name: 'Arabic · Greetings', sourceLang: 'ar', targetLang: 'de' });
+    expect(listCards(mockDb, deck.id).find((card) => card.term === 'شكرًا')?.translation).toBe(
+      'Danke',
+    );
+  });
+
   it('shows which decks are already added and offers a copy', async () => {
     await renderRouter(appRoutes, { initialUrl: '/starter' });
     await fireEvent.press(await screen.findByTestId('starter-en-a1-actions-add'));

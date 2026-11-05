@@ -109,19 +109,9 @@ const decks = topics.map((topic) => {
   return {
     id: `en-a1-${topic.id}`,
     version: 1,
-    sourceLang: 'en',
-    translations: ['ar', 'fr', 'de'],
     level: 'A1',
-    title: {
-      en: `English A1 · ${name}`,
-      fr: `Anglais A1 · ${topic.fr}`,
-      ar: `الإنجليزية A1 · ${topic.ar}`,
-    },
-    description: {
-      en: 'Official A1 words, with pictures.',
-      fr: 'Mots officiels du niveau A1, avec images.',
-      ar: 'كلمات المستوى A1 الرسمية، مع صور.',
-    },
+    /** Topic name in each app language; the deck name adds the language learnt (see decks.ts). */
+    topic: { en: name, fr: topic.fr, ar: topic.ar },
     cards,
   };
 });

@@ -10,7 +10,14 @@ import { LanguageSettings } from '@/features/settings/components/LanguageSetting
 import { useSetting } from '@/features/settings/hooks';
 import { DAILY_GOAL_RANGE } from '@/features/settings/repository';
 import { attachStarterImages } from '@/features/starter/attachImages';
-import { localized, STARTER_DECKS, type StarterTarget } from '@/features/starter/decks';
+import { StarterLanguagePicker } from '@/features/starter/components/StarterLanguagePicker';
+import {
+  defaultTarget,
+  STARTER_DECKS,
+  starterPreview,
+  starterTitle,
+  type StarterLanguage,
+} from '@/features/starter/decks';
 import { now } from '@/lib/time';
 import { makeStyles } from '@/theme';
 
@@ -20,7 +27,6 @@ const HOW_IT_WORKS: { icon: IconName; key: string }[] = [
   { icon: 'trending-up-outline', key: 'onboarding.how2' },
   { icon: 'flame-outline', key: 'onboarding.how3' },
 ];
-const TARGETS: StarterTarget[] = ['ar', 'fr', 'de'];
 
 /** First-launch introduction (also replayable from Settings with `?replay=1`). */
 export default function OnboardingScreen() {
@@ -32,7 +38,8 @@ export default function OnboardingScreen() {
   const savedGoal = useSetting('dailyGoal').value;
   const [page, setPage] = useState(0);
   const [goal, setGoal] = useState(savedGoal);
-  const [target, setTarget] = useState<StarterTarget>(i18n.language === 'fr' ? 'fr' : 'ar');
+  const [source, setSource] = useState<StarterLanguage>('en');
+  const [target, setTarget] = useState<StarterLanguage>(defaultTarget('en', i18n.language));
   const [addStarter, setAddStarter] = useState(!replay);
   const starter = STARTER_DECKS[0];
 
@@ -52,11 +59,15 @@ export default function OnboardingScreen() {
   const finish = () => {
     const deck = completeOnboarding(
       db,
-      { dailyGoal: goal, starter: addStarter ? target : null, uiLanguage: i18n.language },
+      {
+        dailyGoal: goal,
+        starter: addStarter ? { source, target } : null,
+        uiLanguage: i18n.language,
+      },
       now(),
     );
     if (deck) {
-      void attachStarterImages(db, deck.id, starter)
+      void attachStarterImages(db, deck.id, starter, source, target)
         .then((attached) => attached > 0 && notifyChanged('cards'))
         .catch(() => undefined);
     }
@@ -113,20 +124,16 @@ export default function OnboardingScreen() {
         {page === 2 && (
           <View style={styles.list}>
             <Text variant="heading">{t('onboarding.setupTitle')}</Text>
-            <Text variant="label" color="secondary">
-              {t('onboarding.translations')}
-            </Text>
-            <View style={styles.chips}>
-              {TARGETS.map((code) => (
-                <Chip
-                  key={code}
-                  label={t(`languages.${code}`)}
-                  selected={target === code}
-                  onPress={() => setTarget(code)}
-                  testID={`onboarding-target-${code}`}
-                />
-              ))}
-            </View>
+            <StarterLanguagePicker
+              source={source}
+              target={target}
+              onChange={(nextSource, nextTarget) => {
+                setSource(nextSource);
+                setTarget(nextTarget);
+              }}
+              sourceTestID={(code) => `onboarding-source-${code}`}
+              targetTestID={(code) => `onboarding-target-${code}`}
+            />
             <Stepper
               label={t('settings.dailyGoal')}
               value={goal}
@@ -144,15 +151,12 @@ export default function OnboardingScreen() {
           <View style={styles.list}>
             <Text variant="heading">{t('onboarding.starterTitle')}</Text>
             <Card>
-              <Text variant="subheading">{localized(starter.title, i18n.language)}</Text>
+              <Text variant="subheading">{starterTitle(starter, source, i18n.language)}</Text>
               <Text variant="bodySmall" color="secondary">
-                {localized(starter.description, i18n.language)}
+                {t(source === 'en' ? 'starter.descriptionOfficial' : 'starter.descriptionWords')}
               </Text>
               <Text variant="caption" color="muted" numberOfLines={2}>
-                {starter.cards
-                  .slice(0, 6)
-                  .map((card) => `${card.term} → ${card[target]}`)
-                  .join(' · ')}
+                {starterPreview(starter, source, target)}
               </Text>
               <View style={styles.chips}>
                 <Chip

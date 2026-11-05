@@ -35,7 +35,11 @@ describe('shouldOpenOnboarding', () => {
 describe('completeOnboarding', () => {
   it('saves the goal, adds the starter deck and marks it done', () => {
     const db = createTestDb();
-    const deck = completeOnboarding(db, { dailyGoal: 30, starter: 'fr', uiLanguage: 'fr' }, now);
+    const deck = completeOnboarding(
+      db,
+      { dailyGoal: 30, starter: { source: 'en', target: 'fr' }, uiLanguage: 'fr' },
+      now,
+    );
     expect(getSetting(db, 'dailyGoal')).toBe(30);
     expect(getSetting(db, 'onboardingDone')).toBe(true);
     expect(deck?.name).toBe('Anglais A1 · Salutations');
