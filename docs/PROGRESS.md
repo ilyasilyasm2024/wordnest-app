@@ -11,6 +11,15 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Android: words read aloud in the phone's language — 🟨 (waiting for on-device test)
+- User report: in a French → Arabic deck, French words were read with an English voice, in Listening and in Flashcards.
+- Cause (expo-speech on Android, `SpeechModule.speakOut`): the locale is built with `Locale.Builder().setLanguage(language)`, which only accepts a bare language code.
+  - We passed "fr-FR", which throws `IllformedLocaleException`. The fallback is `Locale.getDefault()`, the phone's language.
+  - So on Android every deck language was read in the phone's language.
+- Fix: new `speechLanguageFor(code, platform)` in `lib/speechLanguage.ts`. Android gets the bare language ("fr", "de", "ar"); iOS keeps the full locale ("fr-FR"). `speak()` uses it.
+- Tests: `speechLanguageFor` on Android and iOS, and `speak` on Android passes "fr".
+- Checks: typecheck, lint, colors, prettier and the full test suite are green.
+
 ## 2026-11-06 — Deck screen: "Add words with AI" looks like "Add card" — 🟨 (waiting for on-device test)
 - User feedback: the AI button was a `ghost` button, which looked like a note, not like a button.
 - It is now a `secondary` button, the same style as "+ Add card" below it.

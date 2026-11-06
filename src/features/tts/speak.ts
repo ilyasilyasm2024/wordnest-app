@@ -1,6 +1,7 @@
 import * as Speech from 'expo-speech';
+import { Platform } from 'react-native';
 
-import { toSpeechLanguage, voiceMatches } from '@/lib/speechLanguage';
+import { speechLanguageFor, voiceMatches } from '@/lib/speechLanguage';
 
 type SpeakOptions = { rate?: number; onError?: () => void };
 
@@ -13,7 +14,7 @@ export function speak(
   if (!text.trim()) return;
   Speech.stop().catch(() => {});
   Speech.speak(text, {
-    language: toSpeechLanguage(languageCode),
+    language: speechLanguageFor(languageCode, Platform.OS),
     rate,
     onError: () => onError?.(),
   });

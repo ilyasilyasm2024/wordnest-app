@@ -1,4 +1,5 @@
 import * as Speech from 'expo-speech';
+import { Platform } from 'react-native';
 
 import { hasVoiceFor, speak } from '../speak';
 
@@ -14,6 +15,16 @@ describe('speak', () => {
       'pomme',
       expect.objectContaining({ language: 'fr-FR', rate: 0.75 }),
     );
+  });
+
+  it('Android: the bare language, or the phone reads French with its own (English) voice', () => {
+    jest.replaceProperty(Platform, 'OS', 'android');
+    speak('la pomme', 'fr');
+    expect(mocked.speak).toHaveBeenCalledWith(
+      'la pomme',
+      expect.objectContaining({ language: 'fr' }),
+    );
+    jest.restoreAllMocks();
   });
 
   it('ignores blank text', () => {
