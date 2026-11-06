@@ -11,7 +11,38 @@ Template:
 - Known issues / follow-ups: …
 ```
 
-## 2026-11-06 — Word notifications keep coming without opening the app; exact timing on Android — 🟨 (waiting for on-device test of the store build)
+## 2026-11-06 — Word notifications: an endless round through all the words, refilled in the background — 🟨 (waiting for on-device test)
+- Goal (from the user): with 1000 words every 2 min, every 2 min a word comes until all 1000 have come, however long it takes, and then they all come again. With 10 words: the 10, then again. It must keep going without opening the app.
+- Replaces the DAILY approach of the entry below. A daily notification repeated the same word at the same time every day, so with more words than notifications a day, most words never came.
+- How it works now:
+  - One-off notifications at the next slots. Caps: Android 400 (the system allows 500 alarms per app); iOS 40.
+  - A **cursor** is saved in the local setting `wordCursor` as `{ index, after }`. It records how far the round got.
+    - On each plan, `advanceWordCursor` counts the slots that fired since then. If the plan ran out, it counts no more than the planned ones, so no word is skipped.
+    - The plan then continues from the next word.
+    - Round `r` is all the words shuffled with `seededRandom(r)`, so every word comes exactly once per round.
+    - The pool is ordered by card id.
+    - Turning off, having no words or having no permission pauses the round; it continues from the same word later.
+  - **Background refill**: `expo-background-task` and `expo-task-manager` are installed with `expo install` from npmjs, with the config plugin added.
+    - Task `wordnest-refill-notifications`, at least every 60 min (the phone picks the moment). It opens the DB, runs the migrations, sets the stored language and calls `syncReminders`.
+    - It is defined in `background.ts` (imported first in `_layout.tsx`).
+    - `refillTask.ts` registers it while any notification is on and removes it otherwise. Registration lives in its own module, so there is no import cycle.
+  - Removed: `dailyWordTimes`, `effectiveEveryMinutes`, `slotNumber`, the `daily` trigger and `wordNotif.stretched`.
+  - New: `wordSlotsAfter` (no 3-day limit) and `isValidWordCursor`.
+  - Settings shows "Every word comes once, then the round starts again (about N days per round)". When a day needs more than the cap, it also explains the background refill (`wordNotif.round`, `wordNotif.refillAuto`, EN/FR/AR).
+- Known limit: some phones (Xiaomi, Huawei, Oppo…) may stop background work. Then the notifications stop after the 400 planned ones (about 13 h at every 2 min) until the app is opened, and no word is skipped.
+- Tests:
+  - 1000 words every 2 min, re-planned 150 at a time: all 1000 once, then all 1000 again;
+  - 10 words in rounds;
+  - re-opening continues;
+  - a plan that ran out skips nothing;
+  - pause and resume;
+  - cursor validation;
+  - the sync saves and continues the cursor;
+  - the background task is defined, plans, and is registered / unregistered / skipped when the phone restricts it;
+  - Settings texts.
+- Checks: typecheck, lint, colors, prettier, 1123/1123 tests and expo-doctor 20/20 are green.
+
+## 2026-11-06 — Word notifications keep coming without opening the app; exact timing on Android — 🟨 (the DAILY part was replaced by the entry above; exact timing stays)
 - Goal (from the user): word notifications must keep coming even if the app is not opened for 24 h or more.
 - Bug: the plan was one-off notifications for 3 days, capped at 200 on Android and 40 on iOS. With "every 2 min" (361 a day), that covered about 6.5 hours, and then nothing came until the app was opened.
 - Fix: each time of the day is now one **DAILY** notification with a word.

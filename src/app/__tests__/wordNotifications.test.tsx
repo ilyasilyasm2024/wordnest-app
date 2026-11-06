@@ -71,13 +71,18 @@ describe('Favorites and word notifications', () => {
     expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(
       '6 notifications a day between 10:00 and 21:00, from 2 words.',
     );
-    expect(screen.queryByTestId('word-notif-stretched')).toBeNull();
+    expect(screen.getByTestId('word-notif-round')).toHaveTextContent(
+      'Every word comes once, then the round starts again (about 1 day per round).',
+    );
+    expect(screen.queryByTestId('word-notif-refill')).toBeNull();
 
-    // Every 2 minutes: more times a day than an iPhone keeps, so they are spread out there (10:00–21:00 → every 18 min).
+    // Every 2 minutes: more than the phone keeps at once, refilled in the background.
     await fireEvent.press(screen.getByTestId('word-notif-every-2'));
     expect(screen.getByTestId('word-notif-every-2')).toHaveTextContent('2 min');
-    expect(screen.getByTestId('word-notif-stretched')).toHaveTextContent(/every 18 min/);
-    expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(/^37 notifications a day/);
+    expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(/^331 notifications a day/);
+    expect(screen.getByTestId('word-notif-refill')).toHaveTextContent(
+      /keeps 40 notifications at a time: WordNest adds the next ones in the background/,
+    );
     // Exact timing is always granted on iOS: no Android hint.
     expect(screen.queryByTestId('word-notif-exact')).toBeNull();
   });
@@ -105,7 +110,6 @@ describe('Favorites and word notifications', () => {
     expect(screen.queryByTestId('word-notif-exact')).toBeNull();
     await fireEvent.press(screen.getByTestId('word-notif-every-2'));
     // Android keeps the whole day of "every 2 min".
-    expect(screen.queryByTestId('word-notif-stretched')).toBeNull();
     expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(/^361 notifications a day/);
     expect(screen.getByTestId('word-notif-exact-hint')).toBeOnTheScreen();
     await fireEvent.press(screen.getByTestId('word-notif-exact'));

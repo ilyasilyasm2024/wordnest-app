@@ -1,6 +1,6 @@
 import * as Notifications from '../expoNotifications';
 
-import { setSetting } from '@/features/settings/repository';
+import { getSetting, setSetting } from '@/features/settings/repository';
 import { i18n, initI18n } from '@/i18n';
 import { createTestDb, makeCard, makeDeck, makeReviewLog } from '@/test-utils';
 
@@ -97,18 +97,10 @@ describe('syncReminders', () => {
     expect(contents).toEqual(
       expect.arrayContaining([expect.objectContaining({ title: 'Time for your words' })]),
     );
-    // Study reminders are dated; words repeat every day on their own (no need to open the app).
-    const triggers = mocked.scheduleNotificationAsync.mock.calls.map(
-      ([request]) => request.trigger as { type: string; hour?: number; minute?: number },
+    const times = mocked.scheduleNotificationAsync.mock.calls.map(([request]) =>
+      (request.trigger as { date: Date }).date.getTime(),
     );
-    const daily = triggers.filter((trigger) => trigger.type === 'daily');
-    expect(daily.map(({ hour, minute }) => [hour, minute])).toEqual([
-      [0, 0],
-      [6, 0],
-      [12, 0],
-      [18, 0],
-    ]);
-    expect(triggers.filter((trigger) => trigger.type === 'date').length).toBeGreaterThan(0);
+    expect(times).toEqual([...times].sort((a, b) => a - b));
   });
 
   it('word notifications work without the daily reminder', async () => {
@@ -134,5 +126,50 @@ describe('syncReminders', () => {
     );
     expect(contents.length).toBeGreaterThan(0);
     expect(contents.every((content) => content.title === '💡 apple')).toBe(true);
+  });
+
+  it('remembers how far the round of words got, and goes on from there', async () => {
+    jest.useFakeTimers({ now: new Date(2026, 9, 16, 8, 0) });
+    try {
+      const db = createTestDb();
+      const deck = makeDeck(db);
+      for (const term of ['a', 'b', 'c', 'd', 'e']) makeCard(db, { deckId: deck.id, term });
+      setSetting(
+        db,
+        'wordNotifications',
+        {
+          enabled: true,
+          deckIds: [deck.id],
+          favorites: false,
+          everyMinutes: 60,
+          startHour: 9,
+          endHour: 21,
+        },
+        new Date(),
+      );
+      await syncReminders(db, t);
+      const first = mocked.scheduleNotificationAsync.mock.calls.map(([r]) => r.content.title);
+      expect(getSetting(db, 'wordCursor')).toEqual({ index: 0, after: Date.now() });
+
+      // Three notifications later (9:00, 10:00, 11:00), the app is opened again.
+      jest.setSystemTime(new Date(2026, 9, 16, 11, 30));
+      mocked.scheduleNotificationAsync.mockClear();
+      await syncReminders(db, t);
+      expect(getSetting(db, 'wordCursor')).toEqual({
+        index: 3,
+        after: new Date(2026, 9, 16, 11, 0).getTime(),
+      });
+      const later = mocked.scheduleNotificationAsync.mock.calls.map(([r]) => r.content.title);
+      expect(later.slice(0, first.length - 3)).toEqual(first.slice(3));
+    } finally {
+      jest.useRealTimers();
+    }
+  });
+
+  it('turning word notifications off pauses the round where it is', async () => {
+    const db = createTestDb();
+    setSetting(db, 'wordCursor', { index: 12, after: Date.now() - 60_000 }, new Date());
+    await syncReminders(db, t);
+    expect(getSetting(db, 'wordCursor')).toEqual({ index: 12, after: null });
   });
 });

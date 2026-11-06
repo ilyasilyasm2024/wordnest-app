@@ -18,7 +18,6 @@ import {
 } from '../notifications';
 import { getWordPool } from '../repository';
 import {
-  effectiveEveryMinutes,
   MAX_WORD_NOTIFICATIONS,
   MAX_WORD_NOTIFICATIONS_ANDROID,
   WORD_EVERY_MINUTES,
@@ -90,9 +89,9 @@ export function WordNotificationsCard() {
   const [exact, setExact] = useExactAlarmStatus();
   const allowExact = async () => setExact(await requestExactAlarms());
   const cap = Platform.OS === 'android' ? MAX_WORD_NOTIFICATIONS_ANDROID : MAX_WORD_NOTIFICATIONS;
-  /** The interval actually used: stretched when the chosen one needs more than the phone keeps. */
-  const every = effectiveEveryMinutes(value, cap);
-  const perDay = wordsPerDay({ ...value, everyMinutes: every });
+  const perDay = wordsPerDay(value);
+  /** Days for every word to come once (then the round starts again). */
+  const roundDays = Math.ceil(pool.length / perDay);
   const showExact =
     value.everyMinutes <= EXACT_TIMING_FROM_MINUTES &&
     exact?.granted === false &&
@@ -202,9 +201,12 @@ export function WordNotificationsCard() {
                   to: `${String(value.endHour).padStart(2, '0')}:00`,
                 })}
               </Text>
-              {every !== value.everyMinutes && (
-                <Text variant="caption" color="warning" testID="word-notif-stretched">
-                  {t('wordNotif.stretched', { every: intervalLabel(every) })}
+              <Text variant="caption" color="secondary" testID="word-notif-round">
+                {t('wordNotif.round', { count: roundDays })}
+              </Text>
+              {perDay > cap && (
+                <Text variant="caption" color="secondary" testID="word-notif-refill">
+                  {t('wordNotif.refillAuto', { count: cap })}
                 </Text>
               )}
               {showExact && (

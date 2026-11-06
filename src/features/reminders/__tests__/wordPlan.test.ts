@@ -8,9 +8,10 @@ import {
   wordsPerDay,
   MAX_WORD_NOTIFICATIONS,
   planWordNotifications,
-  slotNumber,
-  dailyWordTimes,
-  effectiveEveryMinutes,
+  advanceWordCursor,
+  isValidWordCursor,
+  wordSlotsAfter,
+  type WordCursor,
   wordNotificationContent,
   type NotificationWord,
 } from '../wordPlan';
@@ -30,80 +31,131 @@ const words: NotificationWord[] = ['a', 'b', 'c'].map((id) => ({
   example: null,
 }));
 
-describe('dailyWordTimes', () => {
-  it('every N hours inside the active hours', () => {
-    expect(dailyWordTimes(settings)).toEqual([
-      { hour: 9, minute: 0 },
-      { hour: 12, minute: 0 },
-      { hour: 15, minute: 0 },
-      { hour: 18, minute: 0 },
-      { hour: 21, minute: 0 },
+describe('wordSlotsAfter', () => {
+  it('every N hours inside the active hours, only after the given time, day after day', () => {
+    const slots = wordSlotsAfter(local(16, 13, 30), settings, 8);
+    expect(slots.map((d) => [d.getDate(), d.getHours()])).toEqual([
+      [16, 15],
+      [16, 18],
+      [16, 21],
+      [17, 9],
+      [17, 12],
+      [17, 15],
+      [17, 18],
+      [17, 21],
     ]);
+  });
+
+  it('as far ahead as the cap needs, even a week and more', () => {
+    const slots = wordSlotsAfter(local(16, 0), settings, 40);
+    expect(slots).toHaveLength(40);
+    expect(slots[39]).toEqual(local(23, 21));
   });
 
   it('a one-hour window gives one notification a day', () => {
-    expect(dailyWordTimes({ everyMinutes: 360, startHour: 20, endHour: 20 })).toEqual([
-      { hour: 20, minute: 0 },
-    ]);
+    expect(
+      wordSlotsAfter(local(16, 0), { everyMinutes: 360, startHour: 20, endHour: 20 }, 2),
+    ).toEqual([local(16, 20), local(17, 20)]);
   });
 });
 
-describe('planWordNotifications', () => {
-  const ids = (plan: { word: NotificationWord }[]) => plan.map((item) => item.word.id);
+describe('the round of words (cursor)', () => {
   const every2 = { ...settings, everyMinutes: 2 as const };
-  const ANDROID = MAX_WORD_NOTIFICATIONS_ANDROID;
-  const many: NotificationWord[] = 'abcdefghij'.split('').map((id) => ({
-    id,
-    term: id,
-    translation: id,
+  const thousand: NotificationWord[] = Array.from({ length: 1000 }, (_, i) => ({
+    id: `w${i}`,
+    term: `w${i}`,
+    translation: `t${i}`,
     example: null,
   }));
+  const ids = (plan: { word: NotificationWord }[]) => plan.map((item) => item.word.id);
+  const start: WordCursor = { index: 0, after: local(16, 8).getTime() };
 
-  it('one daily notification per time of the day, so they keep coming without opening the app', () => {
-    const plan = planWordNotifications(local(16, 13, 30), settings, words, seededRandom);
-    expect(plan.map(({ hour, minute }) => ({ hour, minute }))).toEqual(dailyWordTimes(settings));
+  it('a new cursor starts at the first word, now', () => {
+    expect(advanceWordCursor(null, local(16, 8), every2, 400)).toEqual(start);
   });
 
-  it('shows every word once before repeating any (each round of slot numbers)', () => {
-    const now = local(16, 9, 1);
-    const plan = planWordNotifications(now, every2, many, seededRandom, ANDROID);
-    const byRound = new Map<number, string[]>();
-    // From 9:02 on, every time is still ahead today.
-    for (const item of plan.slice(1)) {
-      const at = local(16, item.hour, item.minute);
-      const round = Math.floor(slotNumber(at, every2) / many.length);
-      byRound.set(round, [...(byRound.get(round) ?? []), item.word.id]);
+  it('1000 words every 2 min: all of them once, in a row, before any comes back', () => {
+    // Re-planned 400 at a time as the background refill would, over several days.
+    let cursor = start;
+    let now = local(16, 8);
+    const shown: string[] = [];
+    while (shown.length < 2000) {
+      const plan = planWordNotifications(now, every2, thousand, seededRandom, cursor, 400);
+      // The next refill comes after 150 notifications fired.
+      now = plan[149].at;
+      shown.push(...ids(plan.slice(0, 150)));
+      cursor = advanceWordCursor(cursor, now, every2, 400);
     }
-    const full = [...byRound.values()].filter((round) => round.length === many.length);
-    expect(full.length).toBeGreaterThan(30);
-    for (const round of full) expect(new Set(round).size).toBe(many.length);
+    expect(new Set(shown.slice(0, 1000)).size).toBe(1000);
+    expect(new Set(shown.slice(1000, 2000)).size).toBe(1000);
+    expect(shown.slice(0, 1000)).not.toEqual(shown.slice(1000, 2000));
   });
 
-  it('is repeatable (no reshuffle when re-planned)', () => {
-    const one = planWordNotifications(local(16, 8), settings, words, seededRandom);
-    const two = planWordNotifications(local(16, 8), settings, words, seededRandom);
-    expect(one).toEqual(two);
+  it('10 words: the 10, then the 10 again', () => {
+    const ten = thousand.slice(0, 10);
+    const plan = planWordNotifications(local(16, 8), every2, ten, seededRandom, start, 30);
+    expect(new Set(ids(plan.slice(0, 10))).size).toBe(10);
+    expect(new Set(ids(plan.slice(10, 20))).size).toBe(10);
+    expect(new Set(ids(plan.slice(20, 30))).size).toBe(10);
   });
 
-  it('keeps going when re-planned later: words already shown are not sent again first', () => {
-    const morning = planWordNotifications(local(16, 9), every2, many, seededRandom, ANDROID);
-    // The app is opened again at 9:11, after five notifications (9:02 … 9:10).
-    const later = planWordNotifications(local(16, 9, 11), every2, many, seededRandom, ANDROID);
-    expect(ids(later.slice(6))).toEqual(ids(morning.slice(6)));
-    // 9:02 … 9:10 were shown today: they now carry tomorrow's words (after today's last one).
-    expect(ids(later.slice(1, 6))).not.toEqual(ids(morning.slice(1, 6)));
+  it('opening the app again continues with the next word, it never starts over', () => {
+    const morning = planWordNotifications(local(16, 8), every2, thousand, seededRandom, start, 400);
+    // Opened again at 9:11: six notifications fired (9:00, 9:02 … 9:10).
+    const cursor = advanceWordCursor(start, local(16, 9, 11), every2, 400);
+    expect(cursor).toEqual({ index: 6, after: local(16, 9, 10).getTime() });
+    const later = planWordNotifications(
+      local(16, 9, 11),
+      every2,
+      thousand,
+      seededRandom,
+      cursor,
+      394,
+    );
+    expect(ids(later)).toEqual(ids(morning.slice(6)));
   });
 
-  it('numbers slots in one count across days', () => {
-    expect(slotNumber(local(16, 9), settings)).toBe(slotNumber(local(15, 21), settings) + 1);
-    expect(slotNumber(local(16, 12), settings)).toBe(slotNumber(local(16, 9), settings) + 1);
+  it('when the plan ran out (no refill for days), no word is skipped', () => {
+    const plan = planWordNotifications(local(16, 8), every2, thousand, seededRandom, start, 400);
+    // Opened again three days later: only the 400 planned ones were shown.
+    const cursor = advanceWordCursor(start, local(19, 12), every2, 400);
+    expect(cursor).toEqual({ index: 400, after: local(19, 12).getTime() });
+    const next = planWordNotifications(local(19, 12), every2, thousand, seededRandom, cursor, 1);
+    const round = planWordNotifications(local(16, 8), every2, thousand, seededRandom, start, 401);
+    expect(next[0].word).toEqual(round[400].word);
+    expect(plan).toHaveLength(400);
+  });
+
+  it('nothing fired yet: the cursor stays as it is (nothing to save)', () => {
+    expect(advanceWordCursor(start, local(16, 8, 30), every2, 400)).toBe(start);
+  });
+
+  it('a paused cursor goes on from the same word, from now', () => {
+    expect(advanceWordCursor({ index: 37, after: null }, local(20, 10), every2, 400)).toEqual({
+      index: 37,
+      after: local(20, 10).getTime(),
+    });
+  });
+
+  it('validates stored cursors', () => {
+    expect(isValidWordCursor({ index: 3, after: null })).toBe(true);
+    expect(isValidWordCursor({ index: 3, after: 1 })).toBe(true);
+    expect(isValidWordCursor({ index: -1, after: 1 })).toBe(false);
+    expect(isValidWordCursor({ index: 1.5, after: 1 })).toBe(false);
+    expect(isValidWordCursor(null)).toBe(false);
   });
 
   it('nothing when off or without words', () => {
     expect(
-      planWordNotifications(local(16, 8), { ...settings, enabled: false }, words, seededRandom),
+      planWordNotifications(
+        local(16, 8),
+        { ...settings, enabled: false },
+        words,
+        seededRandom,
+        start,
+      ),
     ).toEqual([]);
-    expect(planWordNotifications(local(16, 8), settings, [], seededRandom)).toEqual([]);
+    expect(planWordNotifications(local(16, 8), settings, [], seededRandom, start)).toEqual([]);
   });
 });
 
@@ -133,44 +185,36 @@ describe('content and settings', () => {
 
 describe('short intervals (minutes)', () => {
   it('every 5 minutes inside the window', () => {
-    const times = dailyWordTimes({ everyMinutes: 5, startHour: 9, endHour: 10 });
-    expect(times.slice(0, 3)).toEqual([
-      { hour: 9, minute: 0 },
-      { hour: 9, minute: 5 },
-      { hour: 9, minute: 10 },
+    const slots = wordSlotsAfter(
+      local(16, 9, 7),
+      { everyMinutes: 5, startHour: 9, endHour: 10 },
+      10,
+    );
+    expect(slots.slice(0, 3).map((d) => [d.getHours(), d.getMinutes()])).toEqual([
+      [9, 10],
+      [9, 15],
+      [9, 20],
     ]);
-    expect(times[times.length - 1]).toEqual({ hour: 10, minute: 0 });
   });
 
-  it('per day count, and the phone caps for very short intervals', () => {
+  it('per day count, and the phone caps', () => {
     expect(wordsPerDay({ everyMinutes: 2, startHour: 9, endHour: 21 })).toBe(361);
     expect(wordsPerDay({ everyMinutes: 180, startHour: 9, endHour: 21 })).toBe(5);
+    const start = { index: 0, after: local(16, 8).getTime() };
     const every2 = { ...settings, everyMinutes: 2 as const };
-    // Android: the whole day of "every 2 min" fits.
     expect(
       planWordNotifications(
         local(16, 8),
         every2,
         words,
         seededRandom,
+        start,
         MAX_WORD_NOTIFICATIONS_ANDROID,
       ),
-    ).toHaveLength(361);
-    // All day long it does not: the interval is stretched to 4 min (346 a day).
-    const allDay = { ...every2, startHour: 0, endHour: 23 };
-    expect(effectiveEveryMinutes(allDay, MAX_WORD_NOTIFICATIONS_ANDROID)).toBe(4);
-    expect(
-      planWordNotifications(
-        local(16, 8),
-        allDay,
-        words,
-        seededRandom,
-        MAX_WORD_NOTIFICATIONS_ANDROID,
-      ),
-    ).toHaveLength(346);
-    // iOS keeps fewer: every 20 min.
-    expect(effectiveEveryMinutes(every2, MAX_WORD_NOTIFICATIONS)).toBe(20);
-    expect(effectiveEveryMinutes(settings, MAX_WORD_NOTIFICATIONS)).toBe(180);
+    ).toHaveLength(MAX_WORD_NOTIFICATIONS_ANDROID);
+    expect(planWordNotifications(local(16, 8), every2, words, seededRandom, start)).toHaveLength(
+      MAX_WORD_NOTIFICATIONS,
+    );
   });
 
   it('reads settings saved by the previous version (hours)', () => {

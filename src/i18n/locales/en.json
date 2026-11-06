@@ -669,9 +669,12 @@
     "minutes_one": "{{count}} min",
     "minutes_other": "{{count}} min",
     "summaryShort": "On · every {{every}}",
-    "stretched": "Your phone keeps a limited number of notifications, so with these hours they come every {{every}}.",
     "exactHint": "Android may send these late and several at once. Allow exact timing so each word arrives on time.",
-    "exactAllow": "Allow exact timing"
+    "exactAllow": "Allow exact timing",
+    "round_one": "Every word comes once, then the round starts again (about {{count}} day per round).",
+    "round_other": "Every word comes once, then the round starts again (about {{count}} days per round).",
+    "refillAuto_one": "Your phone keeps {{count}} notification at a time: WordNest adds the next ones in the background and each time you open it.",
+    "refillAuto_other": "Your phone keeps {{count}} notifications at a time: WordNest adds the next ones in the background and each time you open it."
   },
   "memorization": {
     "title": "Memorization method",

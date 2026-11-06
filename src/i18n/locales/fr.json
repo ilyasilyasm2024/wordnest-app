@@ -669,9 +669,12 @@
     "minutes_one": "{{count}} min",
     "minutes_other": "{{count}} min",
     "summaryShort": "Activé · toutes les {{every}}",
-    "stretched": "Le téléphone garde un nombre limité de notifications : avec ces heures, elles arrivent toutes les {{every}}.",
     "exactHint": "Android peut les envoyer en retard et plusieurs à la fois. Autorisez l’heure exacte pour que chaque mot arrive à temps.",
-    "exactAllow": "Autoriser l’heure exacte"
+    "exactAllow": "Autoriser l’heure exacte",
+    "round_one": "Chaque mot vient une fois, puis le tour recommence (environ {{count}} jour par tour).",
+    "round_other": "Chaque mot vient une fois, puis le tour recommence (environ {{count}} jours par tour).",
+    "refillAuto_one": "Le téléphone garde {{count}} notification à la fois : WordNest ajoute les suivantes en arrière-plan et à chaque ouverture.",
+    "refillAuto_other": "Le téléphone garde {{count}} notifications à la fois : WordNest ajoute les suivantes en arrière-plan et à chaque ouverture."
   },
   "memorization": {
     "title": "Méthode de mémorisation",

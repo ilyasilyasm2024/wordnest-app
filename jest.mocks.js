@@ -126,6 +126,19 @@ jest.mock('@/features/reminders/expoNotifications', () => ({
   cancelAllScheduledNotificationsAsync: jest.fn(() => Promise.resolve()),
 }));
 
+// Background refill: tasks are recorded, never run by the OS.
+jest.mock('expo-task-manager', () => ({
+  defineTask: jest.fn(),
+  isTaskRegisteredAsync: jest.fn(() => Promise.resolve(false)),
+}));
+jest.mock('expo-background-task', () => ({
+  BackgroundTaskStatus: { Restricted: 1, Available: 2 },
+  BackgroundTaskResult: { Success: 1, Failed: 2 },
+  getStatusAsync: jest.fn(() => Promise.resolve(2)),
+  registerTaskAsync: jest.fn(() => Promise.resolve()),
+  unregisterTaskAsync: jest.fn(() => Promise.resolve()),
+}));
+
 // Fresh test databases would open the first-launch intro on '/'; onboarding tests unmock this.
 jest.mock('@/features/onboarding/launch', () => ({ useShouldOpenOnboarding: () => false }));
 

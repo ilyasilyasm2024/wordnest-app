@@ -10,7 +10,9 @@ import {
 import { isValidOwnKeySettings, type OwnKeySettings } from '@/features/ai/ownKey';
 import {
   DEFAULT_WORD_NOTIFICATIONS,
+  isValidWordCursor,
   parseWordNotificationSettings,
+  type WordCursor,
   type WordNotificationSettings,
 } from '@/features/reminders/wordPlan';
 import { LANGUAGE_PREFERENCES, type LanguagePreference } from '@/i18n/language';
@@ -71,6 +73,12 @@ const definitions = {
     default: false as boolean,
     parse: (value: unknown): boolean | undefined =>
       typeof value === 'boolean' ? value : undefined,
+  },
+  /** How far the round of word notifications got (see `advanceWordCursor`). */
+  wordCursor: {
+    default: null as WordCursor | null,
+    parse: (value: unknown): WordCursor | null | undefined =>
+      value === null || isValidWordCursor(value) ? value : undefined,
   },
   /** Starter decks added by the 1.3.0 store build got their missing pictures (runs once). */
   starterImagesRestored: {

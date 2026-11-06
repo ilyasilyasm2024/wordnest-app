@@ -1,5 +1,7 @@
 // Must be the first import: configures react-native-screens before any screen renders.
 import '@/lib/screensWorkarounds';
+// Defines the background refill of notifications as soon as the bundle loads.
+import '@/features/reminders/background';
 
 import { DarkTheme, DefaultTheme, Stack, ThemeProvider } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';

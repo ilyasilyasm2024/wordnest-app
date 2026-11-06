@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { AppState, Platform } from 'react-native';
 
 import { useDb, useDbQuery, type AppDatabase } from '@/db';
-import { getSetting } from '@/features/settings/repository';
+import { getSetting, setSetting } from '@/features/settings/repository';
 import { seededRandom } from '@/lib/random';
 import { now } from '@/lib/time';
 
@@ -14,8 +14,10 @@ import {
   replaceScheduledReminders,
 } from './notifications';
 import { planReminders, reminderContent } from './plan';
+import { keepRefillRegistered } from './refillTask';
 import { getReminderInput, getWordPool } from './repository';
 import {
+  advanceWordCursor,
   MAX_WORD_NOTIFICATIONS,
   MAX_WORD_NOTIFICATIONS_ANDROID,
   planWordNotifications,
@@ -34,6 +36,14 @@ const changeStamp = (database: AppDatabase) => ({
 
 let lastScheduled: string | null = null;
 
+/** Nothing is being shown: the round of words waits where it is. */
+function pauseWordCursor(db: AppDatabase) {
+  const cursor = getSetting(db, 'wordCursor');
+  if (cursor && cursor.after !== null) {
+    setSetting(db, 'wordCursor', { index: cursor.index, after: null }, now());
+  }
+}
+
 /**
  * Builds the daily reminders and the word notifications, and replaces the scheduled
  * notifications with them (skips an identical plan).
@@ -45,12 +55,16 @@ export async function syncReminders(
   const daily = getSetting(db, 'reminderEnabled');
   const words = getSetting(db, 'wordNotifications');
   if (!daily && !words.enabled) {
+    pauseWordCursor(db);
     if (lastScheduled !== '') await cancelScheduledReminders();
     lastScheduled = '';
     return;
   }
   await configureNotifications(t('reminders.channel'));
-  if (!(await hasNotificationPermission())) return;
+  if (!(await hasNotificationPermission())) {
+    pauseWordCursor(db);
+    return;
+  }
   const at = now();
   const reminders = daily
     ? planReminders({ ...getReminderInput(db, at), time: getSetting(db, 'reminderTime') }).map(
@@ -58,11 +72,23 @@ export async function syncReminders(
       )
     : [];
   const cap = Platform.OS === 'android' ? MAX_WORD_NOTIFICATIONS_ANDROID : MAX_WORD_NOTIFICATIONS;
-  const wordItems = planWordNotifications(at, words, getWordPool(db, words), seededRandom, cap).map(
-    (item) => ({ hour: item.hour, minute: item.minute, ...wordNotificationContent(item.word) }),
-  );
-  // Study reminders are dated (their text changes each day); words repeat daily on their own.
-  const all = [...reminders, ...wordItems];
+  const pool = getWordPool(db, words);
+  const stored = getSetting(db, 'wordCursor');
+  // Paused (off or no words): the round waits, and goes on from the same word when back on.
+  const cursor =
+    words.enabled && pool.length > 0
+      ? advanceWordCursor(stored, at, words, cap)
+      : stored && { index: stored.index, after: null };
+  if (cursor && JSON.stringify(cursor) !== JSON.stringify(stored)) {
+    setSetting(db, 'wordCursor', cursor, at);
+  }
+  const wordItems = cursor
+    ? planWordNotifications(at, words, pool, seededRandom, cursor, cap).map((item) => ({
+        at: item.at,
+        ...wordNotificationContent(item.word),
+      }))
+    : [];
+  const all = [...reminders, ...wordItems].sort((a, b) => a.at.getTime() - b.at.getTime());
   const key = JSON.stringify(all);
   if (key === lastScheduled) return;
   lastScheduled = key;
@@ -94,6 +120,8 @@ export function useReminderSync() {
   useEffect(() => {
     const timer = setTimeout(() => {
       syncReminders(db, i18n.t.bind(i18n)).catch(() => {});
+      const on = getSetting(db, 'reminderEnabled') || getSetting(db, 'wordNotifications').enabled;
+      keepRefillRegistered(on).catch(() => {});
     }, SYNC_DELAY_MS);
     return () => clearTimeout(timer);
   }, [db, i18n, i18n.language, version, foreground]);
