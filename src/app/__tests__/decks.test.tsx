@@ -67,10 +67,10 @@ describe('Decks', () => {
     });
   });
 
-  it('below the decks, a labelled "Add new deck" button creates another deck', async () => {
+  it('above the decks, a labelled "Add new deck" button creates another deck', async () => {
     await renderRouter(appRoutes, { initialUrl: '/' });
     await createDeckThroughUi('First');
-    const button = await screen.findByTestId('add-deck-footer');
+    const button = await screen.findByTestId('add-deck-top');
     expect(button).toHaveTextContent(/Add new deck/);
     await fireEvent.press(button);
     await fireEvent.changeText(await screen.findByTestId('deck-name-input'), 'Second');

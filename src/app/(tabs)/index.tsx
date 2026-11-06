@@ -100,6 +100,22 @@ export default function DecksScreen() {
           ListHeaderComponent={
             <View style={styles.header}>
               <DailyGoalCard progress={daily} />
+              <Button
+                label={t('decks.addNew')}
+                icon="add"
+                variant="secondary"
+                onPress={createDeck}
+                fullWidth
+                testID="add-deck-top"
+              />
+              <Button
+                label={t('starter.browse')}
+                icon="library-outline"
+                variant="secondary"
+                onPress={() => router.push('/starter')}
+                fullWidth
+                testID="open-starter"
+              />
               {pairs.length > 1 && (
                 <DeckLanguageFilter
                   pairs={pairs}
@@ -110,26 +126,6 @@ export default function DecksScreen() {
               <Text variant="caption" color="muted" align="center" testID="decks-long-press-hint">
                 {t('decks.longPressHint')}
               </Text>
-            </View>
-          }
-          ListFooterComponent={
-            <View style={styles.footer}>
-              <Button
-                label={t('decks.addNew')}
-                icon="add"
-                variant="secondary"
-                onPress={createDeck}
-                fullWidth
-                testID="add-deck-footer"
-              />
-              <Button
-                label={t('starter.browse')}
-                icon="library-outline"
-                variant="secondary"
-                onPress={() => router.push('/starter')}
-                fullWidth
-                testID="open-starter"
-              />
             </View>
           }
           testID="decks-list"
@@ -147,6 +143,5 @@ export default function DecksScreen() {
 const useStyles = makeStyles((theme) => ({
   list: { gap: theme.spacing.sm, paddingBottom: theme.spacing.xl },
   header: { gap: theme.spacing.sm },
-  footer: { gap: theme.spacing.sm },
   headerActions: { flexDirection: 'row', alignItems: 'center', gap: theme.spacing.xs },
 }));
