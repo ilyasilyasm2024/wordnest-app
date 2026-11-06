@@ -49,7 +49,8 @@
     "directionBoth": "Both ways",
     "directionHint": "“Both ways” asks each word in both directions, each with its own schedule.",
     "nextReview": "Next review in {{interval}}",
-    "longPressHint": "Tip: long-press a deck for quick actions."
+    "longPressHint": "Tip: long-press a deck for quick actions.",
+    "addNew": "Add new deck"
   },
   "review": {
     "title": "Review",

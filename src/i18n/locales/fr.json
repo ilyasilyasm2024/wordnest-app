@@ -49,7 +49,8 @@
     "directionBoth": "Les deux sens",
     "directionHint": "« Les deux sens » demande chaque mot dans les deux sens, chacun avec son propre planning.",
     "nextReview": "Prochaine révision dans {{interval}}",
-    "longPressHint": "Astuce : appui long sur un paquet pour les actions rapides."
+    "longPressHint": "Astuce : appui long sur un paquet pour les actions rapides.",
+    "addNew": "Ajouter un nouveau paquet"
   },
   "review": {
     "title": "Révision",

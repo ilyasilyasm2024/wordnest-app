@@ -113,14 +113,24 @@ export default function DecksScreen() {
             </View>
           }
           ListFooterComponent={
-            <Button
-              label={t('starter.browse')}
-              icon="library-outline"
-              variant="ghost"
-              onPress={() => router.push('/starter')}
-              fullWidth
-              testID="open-starter"
-            />
+            <View style={styles.footer}>
+              <Button
+                label={t('decks.addNew')}
+                icon="add"
+                variant="secondary"
+                onPress={createDeck}
+                fullWidth
+                testID="add-deck-footer"
+              />
+              <Button
+                label={t('starter.browse')}
+                icon="library-outline"
+                variant="ghost"
+                onPress={() => router.push('/starter')}
+                fullWidth
+                testID="open-starter"
+              />
+            </View>
           }
           testID="decks-list"
         />
@@ -137,5 +147,6 @@ export default function DecksScreen() {
 const useStyles = makeStyles((theme) => ({
   list: { gap: theme.spacing.sm, paddingBottom: theme.spacing.xl },
   header: { gap: theme.spacing.sm },
+  footer: { gap: theme.spacing.sm },
   headerActions: { flexDirection: 'row', alignItems: 'center', gap: theme.spacing.xs },
 }));

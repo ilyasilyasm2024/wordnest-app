@@ -11,6 +11,13 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Decks tab: a labelled "Add new deck" button — 🟨 (waiting for on-device test)
+- User feedback: the only way to add a deck was the "+" icon at the top right, which has no label and is hard to find the first time.
+- Added a **"+ Add new deck"** button below the decks list (`add-deck-footer`). It is a `secondary` button, like "+ Add card" in a deck, and sits above "Browse starter decks". The "+" icon in the header stays.
+- New string `decks.addNew` (EN/FR/AR).
+- Test: the button is labelled and creates a second deck.
+- Checks: typecheck, lint, colors, prettier and 1137/1137 tests are green.
+
 ## 2026-11-06 — A mistake moves on; missed words come back in rounds at the end — 🟨 (waiting for on-device test)
 - User request: a wrong answer no longer brings the word back again and again until it is right. The next word comes. At the end, the user is offered the missed words again. If some are still wrong after that round, they are asked again ("N words still to get right: practise again, or finish?"), and so on.
 - `useStudySession`: every word is shown once per round in every method. Before, only Leitner did this; SM-2 and practice re-queued an "again" after 3 cards.

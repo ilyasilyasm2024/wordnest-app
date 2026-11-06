@@ -67,6 +67,18 @@ describe('Decks', () => {
     });
   });
 
+  it('below the decks, a labelled "Add new deck" button creates another deck', async () => {
+    await renderRouter(appRoutes, { initialUrl: '/' });
+    await createDeckThroughUi('First');
+    const button = await screen.findByTestId('add-deck-footer');
+    expect(button).toHaveTextContent(/Add new deck/);
+    await fireEvent.press(button);
+    await fireEvent.changeText(await screen.findByTestId('deck-name-input'), 'Second');
+    await fireEvent.press(screen.getByTestId('deck-save'));
+    expect(await screen.findByText('Second')).toBeOnTheScreen();
+    expect(listDecks(mockDb)).toHaveLength(2);
+  });
+
   it('does not save and shows errors for an empty name or identical languages', async () => {
     await renderRouter(appRoutes, { initialUrl: '/deck/new' });
     await fireEvent.press(await screen.findByTestId('target-lang-en'));
