@@ -309,7 +309,7 @@ export default function DeckScreen() {
         <Button
           label={t('ai.addWords')}
           icon="sparkles-outline"
-          variant="ghost"
+          variant="secondary"
           onPress={() => {
             if (ensureAi()) router.push({ pathname: '/ai-deck', params: { deckId: deck.id } });
           }}

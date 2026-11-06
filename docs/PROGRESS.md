@@ -11,6 +11,12 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Deck screen: "Add words with AI" looks like "Add card" — 🟨 (waiting for on-device test)
+- User feedback: the AI button was a `ghost` button, which looked like a note, not like a button.
+- It is now a `secondary` button, the same style as "+ Add card" below it.
+- No test change: only the style changed.
+- Checks: typecheck, lint, colors, prettier and the deck tests are green.
+
 ## 2026-11-06 — Share deck: save the file on this phone — 🟨 (waiting for on-device test)
 - User request: the WordNest file, the PDF and the CSV could only be sent to someone through the share sheet. There was no way to keep a copy for yourself.
 - The Share deck screen has a new card, **Save on this phone**, with three buttons: Save WordNest file, Save as PDF, Save as CSV (testIDs `save-file`, `save-pdf`, `save-csv`).
