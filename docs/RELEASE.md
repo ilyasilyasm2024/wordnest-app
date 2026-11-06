@@ -69,17 +69,29 @@ Download the `.aab` from the build page.
 - [ ] App tested on a phone with the `preview` APK.
 - [ ] Privacy policy still accurate (update it when sync/AI from Phase 5 ship — they send data to a server).
 
-## Release 1.3.1 — starter pictures in the store build, word notifications that keep coming
+## Release 1.3.1 — pictures, articles, word notifications, study rounds, save files
 
 - Fix: starter decks had no pictures in the 1.3.0 store build. Decks added with 1.3.0 get their pictures on the first start of 1.3.1.
+- Fix: Android read every word in the phone's language (expo-speech refused "fr-FR"). It now reads in the deck language.
+- Nouns come with their article: the AI asks for it (FR/DE/ES/IT/PT/NL). Starter decks added before the article fix are updated once.
+  - The server AI needs `npx supabase functions deploy ai-assist`. The own-key AI already has it.
 - Word notifications go round all the chosen words: each once, then all again. A background refill keeps them coming without opening the app (`expo-background-task`). The round never starts over and never skips a word.
 - New Android permission `SCHEDULE_EXACT_ALARM` ("Alarms & reminders"). The user allows it from Settings → Word notifications. If Play Console asks about it, answer that it is for user-chosen word reminders at exact times.
+- Study: a mistake moves on to the next word. Missed words are offered again at the end, round after round.
+- Share deck: save the WordNest file, PDF or CSV on the phone (Android folder picker).
+- Decks tab: labelled "Add new deck" and "Browse starter decks" buttons at the top. "Add words with AI" looks like "Add card".
+- ⚠️ Test the internal-testing build before rolling out:
+  - starter pictures;
+  - French read in French;
+  - word notifications with the app closed for hours;
+  - the exact timing button;
+  - saving a file into Downloads.
 - After it is live on Google Play: Supabase → `app_config` → android `latest_version` = `1.3.1`.
 
 Release notes (Play Console):
-- EN: "Fixed: starter decks now show their pictures. Word notifications go through all your words, one after another, then start again, even when you don't open the app. They can arrive at the exact minute (Settings → Word notifications)."
-- FR: "Correction : les paquets de départ affichent maintenant leurs images. Les notifications de mots passent par tous vos mots, l’un après l’autre, puis recommencent, même sans ouvrir l’app. Elles peuvent arriver à la minute près (Réglages → Notifications de mots)."
-- AR: "إصلاح: المجموعات الجاهزة تعرض صورها الآن. إشعارات الكلمات تمر على كل كلماتك واحدة بعد الأخرى ثم تعيد من جديد، حتى دون فتح التطبيق. ويمكن أن تصل في الدقيقة المحددة (الإعدادات ← إشعارات الكلمات)."
+- EN: "Starter decks show their pictures, and words are read aloud in the right language. Nouns come with their article (le/la, der/die/das). Word notifications go through all your words, even when you don't open the app. A mistake no longer blocks you: missed words come back at the end of the session. Save a deck as a file, PDF or CSV on your phone."
+- FR: "Les paquets de départ affichent leurs images, et les mots sont lus dans la bonne langue. Les noms ont leur article (le/la, der/die/das). Les notifications de mots passent par tous vos mots, même sans ouvrir l’app. Une erreur ne vous bloque plus : les mots manqués reviennent à la fin de la séance. Enregistrez un paquet en fichier, PDF ou CSV sur votre téléphone."
+- AR: "المجموعات الجاهزة تعرض صورها، والكلمات تُقرأ باللغة الصحيحة. الأسماء تأتي مع أداة التعريف (le/la، der/die/das). إشعارات الكلمات تمر على كل كلماتك حتى دون فتح التطبيق. الخطأ لم يعد يوقفك: الكلمات التي أخطأت فيها تعود في نهاية الجلسة. احفظ مجموعة كملف أو PDF أو CSV على هاتفك."
 
 ## Release 1.3.0 — Expo SDK 58, A1 starter decks with pictures, new words per session
 
