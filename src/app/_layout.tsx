@@ -11,6 +11,7 @@ import { useDb } from '@/db';
 import { DatabaseGate } from '@/db/DatabaseGate';
 import { useImageCleanup } from '@/features/cards/hooks';
 import { useReminderSync } from '@/features/reminders/hooks';
+import { useStarterImagesRestore } from '@/features/starter/hooks';
 import { useSyncRunner } from '@/features/sync/hooks';
 import { UpdatePrompt } from '@/features/update/components/UpdatePrompt';
 import { getSetting, setSetting } from '@/features/settings/repository';
@@ -72,6 +73,7 @@ function NavigationThemeBridge({ children }: { children: ReactNode }) {
 function RootStack() {
   const { t } = useTranslation();
   useImageCleanup();
+  useStarterImagesRestore();
   useReminderSync();
   useSyncRunner();
   return (

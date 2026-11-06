@@ -1,14 +1,37 @@
 import { and, asc, eq, isNull, sql } from 'drizzle-orm';
 import { Asset } from 'expo-asset';
 
-import { cards } from '@/db/schema';
+import { cards, decks } from '@/db/schema';
 import type { AppDatabase } from '@/db/types';
 import { copyIntoCardImages } from '@/features/cards/images';
 
-import { wordIn, type StarterDeck, type StarterLanguage } from './decks';
+import {
+  allStarterTitles,
+  STARTER_DECKS,
+  STARTER_LANGUAGES,
+  wordIn,
+  type StarterDeck,
+  type StarterLanguage,
+} from './decks';
 import { STARTER_IMAGES } from './images';
 
 const pairKey = (term: string, translation: string) => `${term}\u0000${translation}`;
+
+const isPlainFile = (uri: string | null): uri is string =>
+  !!uri && uri.startsWith('file://') && !uri.startsWith('file:///android_res/');
+
+/**
+ * A `file://` path to a bundled picture. In Android store builds an image asset only has a
+ * resource name (no scheme) and already counts as "downloaded", so it cannot be copied as is:
+ * asking expo-asset to download it again writes a real file into the cache.
+ */
+async function bundledFileUri(module: number): Promise<string> {
+  const asset = Asset.fromModule(module);
+  if (!isPlainFile(asset.localUri)) asset.downloaded = false;
+  await asset.downloadAsync();
+  if (!isPlainFile(asset.localUri)) throw new Error(`Bundled picture not on disk: ${asset.uri}`);
+  return asset.localUri;
+}
 
 /**
  * Gives the cards of a just-added starter deck their bundled pictures (copied into the card
@@ -40,12 +63,43 @@ export async function attachStarterImages(
     const id = pictures.get(pairKey(card.term, card.translation))?.shift();
     const module = id ? STARTER_IMAGES[id] : undefined;
     if (!module) continue;
-    const asset = Asset.fromModule(module);
-    await asset.downloadAsync();
-    const uri = await copyIntoCardImages(asset.localUri ?? asset.uri, 'webp');
-    // The picture stays on this phone (sync never sends imageUri), so updatedAt is not bumped.
-    db.update(cards).set({ imageUri: uri }).where(eq(cards.id, card.id)).run();
-    attached += 1;
+    try {
+      const uri = await copyIntoCardImages(await bundledFileUri(module), 'webp');
+      // The picture stays on this phone (sync never sends imageUri), so updatedAt is not bumped.
+      db.update(cards).set({ imageUri: uri }).where(eq(cards.id, card.id)).run();
+      attached += 1;
+    } catch {
+      // One missing picture must not cost the others theirs.
+    }
+  }
+  return attached;
+}
+
+const isStarterLanguage = (language: string): language is StarterLanguage =>
+  (STARTER_LANGUAGES as readonly string[]).includes(language);
+
+/**
+ * Gives the starter decks already on the phone the pictures they are missing (version 1.3.0 store
+ * builds added them without any). A deck is recognised by its name, "(2)" copies included.
+ */
+export async function restoreStarterImages(db: AppDatabase): Promise<number> {
+  let attached = 0;
+  const existing = db
+    .select({
+      id: decks.id,
+      name: decks.name,
+      sourceLang: decks.sourceLang,
+      targetLang: decks.targetLang,
+    })
+    .from(decks)
+    .where(isNull(decks.deletedAt))
+    .all();
+  for (const deck of existing) {
+    const { sourceLang: source, targetLang: target } = deck;
+    if (!isStarterLanguage(source) || !isStarterLanguage(target)) continue;
+    const name = deck.name.replace(/ \(\d+\)$/, '');
+    const starter = STARTER_DECKS.find((s) => allStarterTitles(s, source).includes(name));
+    if (starter) attached += await attachStarterImages(db, deck.id, starter, source, target);
   }
   return attached;
 }

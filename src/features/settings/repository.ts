@@ -72,6 +72,12 @@ const definitions = {
     parse: (value: unknown): boolean | undefined =>
       typeof value === 'boolean' ? value : undefined,
   },
+  /** Starter decks added by the 1.3.0 store build got their missing pictures (runs once). */
+  starterImagesRestored: {
+    default: false as boolean,
+    parse: (value: unknown): boolean | undefined =>
+      typeof value === 'boolean' ? value : undefined,
+  },
   /** AI with the user's own API key: provider and model (the key is in secure storage). */
   aiOwnKey: {
     default: null as OwnKeySettings,

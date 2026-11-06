@@ -69,6 +69,16 @@ Download the `.aab` from the build page.
 - [ ] App tested on a phone with the `preview` APK.
 - [ ] Privacy policy still accurate (update it when sync/AI from Phase 5 ship — they send data to a server).
 
+## Release 1.3.1 — starter pictures in the store build
+
+- Fix: starter decks had no pictures in the 1.3.0 store build. Decks added with 1.3.0 get their pictures on the first start of 1.3.1.
+- After it is live on Google Play: Supabase → `app_config` → android `latest_version` = `1.3.1`.
+
+Release notes (Play Console):
+- EN: "Fixed: starter decks now show their pictures."
+- FR: "Correction : les paquets de départ affichent maintenant leurs images."
+- AR: "إصلاح: المجموعات الجاهزة تعرض صورها الآن."
+
 ## Release 1.3.0 — Expo SDK 58, A1 starter decks with pictures, new words per session
 
 - Expo SDK 58 (React Native 0.88): the current Expo Go only opens SDK 58 projects.

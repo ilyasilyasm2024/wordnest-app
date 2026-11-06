@@ -11,6 +11,24 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Release 1.3.1: starter pictures in the store build — 🟨 (waiting for on-device test of the store build)
+- Bug: in the 1.3.0 Play Store build, starter decks had no pictures. Expo Go showed them.
+  - Cause: in an Android release build, `Asset.fromModule` gives an image only a resource name (`assets_starter_apple`, no `file://`). It also marks the image as already downloaded, so `downloadAsync()` does nothing and copying from that name fails.
+  - The first failure stopped the whole loop, and the `.catch` hid it.
+- Fix in `attachImages.ts`:
+  - `bundledFileUri` resets `downloaded` when `localUri` is not a plain file, so expo-asset copies the resource into the cache.
+  - Each picture is now attached in its own `try`, so one failure no longer stops the others.
+- New `restoreStarterImages(db)`: gives pictures to starter decks already on the phone, matched by name, including "(2)" copies.
+  - `useStarterImagesRestore` (in `_layout.tsx`) runs it once per phone, guarded by the new local setting `starterImagesRestored`.
+  - A picture the user removes later is not put back.
+- Version 1.3.1.
+- Tests:
+  - an Android store-build asset mock;
+  - one failing picture;
+  - restoring, including copies, decks in another language, and running twice;
+  - the hook runs only once.
+- Checks: typecheck, lint, colors, prettier and 1111/1111 tests are green.
+
 ## 2026-11-05 — Release 1.3.0 build — ✅ (build started; on-device check in internal testing)
 - `app.json` version is 1.3.0 (versionCode increments remotely). The release notes and an R8 warning are in docs/RELEASE.md.
 - `assets/gallery/` (the studio's 26 MB of PNGs) is now git-ignored, so EAS does not upload it.
