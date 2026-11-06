@@ -113,7 +113,7 @@ settings        key (PK), value (JSON string)
 
 ### Study session (src/features/study/session/ + repository.ts)
 - Queue = due reviews (oldest due first) then new cards (oldest first) up to each deck's `newCardsPerDay` minus cards **introduced today** (first-ever review since local midnight).
-- After an answer, a card whose next review is within **20 min** (learning steps, "again") comes back after **3** other cards; otherwise it leaves the session.
+- Each word is shown **once per round**: after any answer (even "again") it leaves the round. The words missed in a round are offered again at its end ("Practise the N words again" / "Finish the session"), round after round, until none are missed or the user finishes. (`answerItem` can still re-queue for a short delay, but the study hook never asks it to.)
 - `saveReview` writes the new scheduling state + review log in one transaction.
 
 ### Study modes (src/features/study/modes/)
