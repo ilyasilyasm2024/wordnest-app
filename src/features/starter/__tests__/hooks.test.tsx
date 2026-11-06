@@ -40,6 +40,7 @@ describe('useStarterImagesRestore', () => {
 
     renderWithProviders(<Restore />, { db });
     await waitFor(() => expect(getSetting(db, 'starterImagesRestored')).toBe(true));
+    expect(getSetting(db, 'starterArticlesRefreshed')).toBe(true);
     expect(listCards(db, deck.id).every((card) => card.imageUri)).toBe(true);
 
     // A picture the user removes afterwards is not put back on the next start.

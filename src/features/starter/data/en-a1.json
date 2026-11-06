@@ -2438,9 +2438,10 @@
       {
         "term": "front",
         "ar": "أمام",
-        "de": "Vorderseite",
+        "de": "vorne",
         "fr": "devant",
         "tags": ["city"],
+        "notes": "in front (of)",
         "image": "front"
       },
       {

@@ -1,4 +1,5 @@
 import {
+  articleRule,
   buildPrompt,
   extractJson,
   normalizeTerm,
@@ -80,6 +81,33 @@ describe('buildPrompt', () => {
     expect(big.maxTokens).toBeGreaterThan(small.maxTokens);
     expect(big.user).toContain('List 30');
     expect(big.user).toContain('Arabic');
+  });
+});
+
+describe('nouns come with their article (gender)', () => {
+  it('asks for the article in gendered languages, in both directions', () => {
+    const rule = articleRule('en', 'fr');
+    expect(rule).toMatch(/every noun with its definite article/);
+    expect(rule).toMatch(/French: le \/ la/);
+    expect(rule).toMatch(/same number/);
+    expect(articleRule('de', 'fr')).toMatch(/German: der \/ die \/ das.*French/);
+    expect(articleRule('ar', 'en')).toBe('');
+  });
+
+  it('is part of the translation and deck prompts', () => {
+    expect(buildPrompt({ ...translate, targetLang: 'de' }).user).toMatch(/German: der/);
+    expect(
+      buildPrompt({
+        action: 'generateDeckFromTopic',
+        topic: 'food',
+        count: 5,
+        sourceLang: 'fr',
+        targetLang: 'en',
+      }).user,
+    ).toMatch(/French: le \/ la/);
+    expect(buildPrompt({ ...translate, sourceLang: 'en', targetLang: 'ar' }).user).not.toMatch(
+      /definite article/,
+    );
   });
 });
 

@@ -80,6 +80,12 @@ const definitions = {
     parse: (value: unknown): WordCursor | null | undefined =>
       value === null || isValidWordCursor(value) ? value : undefined,
   },
+  /** Starter decks added before the articles ("la pomme") got them (runs once). */
+  starterArticlesRefreshed: {
+    default: false as boolean,
+    parse: (value: unknown): boolean | undefined =>
+      typeof value === 'boolean' ? value : undefined,
+  },
   /** Starter decks added by the 1.3.0 store build got their missing pictures (runs once). */
   starterImagesRestored: {
     default: false as boolean,

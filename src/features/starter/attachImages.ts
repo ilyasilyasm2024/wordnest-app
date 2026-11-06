@@ -78,12 +78,17 @@ export async function attachStarterImages(
 const isStarterLanguage = (language: string): language is StarterLanguage =>
   (STARTER_LANGUAGES as readonly string[]).includes(language);
 
-/**
- * Gives the starter decks already on the phone the pictures they are missing (version 1.3.0 store
- * builds added them without any). A deck is recognised by its name, "(2)" copies included.
- */
-export async function restoreStarterImages(db: AppDatabase): Promise<number> {
-  let attached = 0;
+/** A starter deck found on the phone, with the languages it was added in. */
+export type ExistingStarterDeck = {
+  deckId: string;
+  starter: StarterDeck;
+  source: StarterLanguage;
+  target: StarterLanguage;
+};
+
+/** The starter decks already on the phone, recognised by their name ("(2)" copies included). */
+export function existingStarterDecks(db: AppDatabase): ExistingStarterDeck[] {
+  const found: ExistingStarterDeck[] = [];
   const existing = db
     .select({
       id: decks.id,
@@ -99,7 +104,19 @@ export async function restoreStarterImages(db: AppDatabase): Promise<number> {
     if (!isStarterLanguage(source) || !isStarterLanguage(target)) continue;
     const name = deck.name.replace(/ \(\d+\)$/, '');
     const starter = STARTER_DECKS.find((s) => allStarterTitles(s, source).includes(name));
-    if (starter) attached += await attachStarterImages(db, deck.id, starter, source, target);
+    if (starter) found.push({ deckId: deck.id, starter, source, target });
+  }
+  return found;
+}
+
+/**
+ * Gives the starter decks already on the phone the pictures they are missing (version 1.3.0 store
+ * builds added them without any).
+ */
+export async function restoreStarterImages(db: AppDatabase): Promise<number> {
+  let attached = 0;
+  for (const { deckId, starter, source, target } of existingStarterDecks(db)) {
+    attached += await attachStarterImages(db, deckId, starter, source, target);
   }
   return attached;
 }

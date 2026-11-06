@@ -11,6 +11,26 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Nouns always come with their article (AI and old starter decks) — 🟨 (waiting for on-device test)
+- User feedback (repeated): many French and German words had no article, so their gender could not be learnt.
+- Checked against the official A1 parts of speech. In the current starter data, every noun translated as a noun has its article (460 FR, 451 DE). The 46 cards without one are verbs, colours, adverbs or greetings.
+  - Fixed one: `front` was "Vorderseite" (a noun with no article) next to "devant / أمام". It is now "vorne", with the note "in front (of)". Studio commit e2c4b55; data rebuilt with `--skip-images`.
+- Cause 1, AI: the prompts never asked for articles, so "Generate a deck", "Suggest translation" and "Examples" gave "pomme" or "Apfel".
+  - New `articleRule(source, target)` in `supabase/functions/ai-assist/logic.ts`, added to the translation and deck prompts when a language is gendered (fr, de, es, it, pt, nl).
+  - The rule: every noun with its definite article (FR `l’… (m)/(f)`, DE `die … (Pl.)`), the same number in both languages, and no article on other words.
+  - The own-key path uses the same code. The server path needs `npx supabase functions deploy ai-assist`.
+- Cause 2, old starter decks: decks added before the article fix keep "pomme".
+  - New `refreshStarterArticles(db, now)` (`starter/articles.ts`) runs once (setting `starterArticlesRefreshed`, in `useStarterImagesRestore`). It updates cards that differ from the current starter word by the article or gender mark only (`withoutArticle`), and bumps `updatedAt` so the change syncs.
+  - Words the user edited are left alone.
+  - Deck recognition moved to `existingStarterDecks` (shared with the picture restore).
+- Tests:
+  - `withoutArticle`;
+  - an old deck gets its articles, an edited word stays, a second run does nothing;
+  - a German-learnt deck;
+  - the article rule and the prompts;
+  - the hook sets the flag.
+- Checks: typecheck, lint, colors, prettier and 1129/1129 tests are green.
+
 ## 2026-11-06 — Word notifications: an endless round through all the words, refilled in the background — 🟨 (waiting for on-device test)
 - Goal (from the user): with 1000 words every 2 min, every 2 min a word comes until all 1000 have come, however long it takes, and then they all come again. With 10 words: the 10, then again. It must keep going without opening the app.
 - Replaces the DAILY approach of the entry below. A daily notification repeated the same word at the same time every day, so with more words than notifications a day, most words never came.
