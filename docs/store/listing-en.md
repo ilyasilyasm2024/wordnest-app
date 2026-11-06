@@ -1,56 +1,71 @@
 # Google Play store listing — English (default)
 
-Copy each block into **Play Console → Grow → Store presence → Main store listing**.
+Copy each block into **Play Console → Grow users → Store presence → Main store listing**.
 Only describe features that exist in the build you upload (update this file when new features ship).
 
 ## App name (max 30) — 26 characters
 ```
-WordNest: Vocabulary Cards
+WordNest: Learn Vocabulary
 ```
 
-## Short description (max 80) — 79 characters
+## Short description (max 80) — 75 characters
 ```
-Learn vocabulary with smart flashcards, quizzes and spaced repetition. Offline.
+Learn English, French & German words with flashcards, pictures and quizzes.
 ```
 
-## Full description (max 4000)
+## Full description (max 4000) — 2157 characters
 ```
-WordNest helps you learn the words you need — and remember them for good.
+WordNest helps you learn the words you need in English, French, German or Arabic, and remember them for good.
 
-Create your own decks for any language pair, add words with their translation, example and notes, and let WordNest tell you exactly when to review each word. Its spaced-repetition engine (based on the proven SM-2 method) brings a word back right before you would forget it, so you spend your time on the words that need it.
+READY-MADE DECKS WITH PICTURES
+• The official English A1 word list: 902 words in 20 topics (food, family, travel, work, the city…)
+• 744 words come with a picture, so you remember them faster
+• Learn English, French, German or Arabic, with translations in any of the other three
+• French and German nouns come with their article (la pomme, der Apfel), so you learn the gender too
 
 FIVE WAYS TO PRACTISE
-• Flashcards — flip the card and rate how well you knew it
-• Multiple choice — pick the right translation among four
-• Write — type the word; small typos and missing accents are forgiven
-• Listening — hear the word and write what you heard
-• Match pairs — connect words with their translations against the clock
+• Flashcards: flip the card and rate how well you knew it
+• Multiple choice: pick the right translation
+• Write: type the word; small typos are forgiven
+• Listening: hear the word and write what you heard
+• Match pairs: connect words with their translations
 
-LEARN SMARTER
-• Spaced repetition schedules every word individually
-• Study in both directions: word → translation, translation → word, or both
-• Difficult words get a badge (Medium, Difficult, Very difficult) and come back sooner — you decide how soon in Settings
-• After each session, see the words you missed and when you will see them again
-• Daily new-word limit per deck to keep learning steady
-• "Study all" reviews every deck in one session
+SPACED REPETITION THAT WORKS
+• Each word comes back right before you would forget it (SM-2, or Leitner boxes if you prefer)
+• A mistake doesn't block you: missed words come back at the end of the session, until you know them
+• Difficult words get a badge and come back sooner
+• Choose how many new words each session brings
+• Daily goal, streak and statistics keep you going
 
-HEAR EVERY WORD
-• Pronunciation in the right language with your phone's voices
-• Adjustable speed and optional auto-play
+WORDS ON YOUR LOCK SCREEN
+• Word notifications show your words during the day, one after another, until you have seen them all, then start again
+• They keep coming even when you don't open the app
+• Study reminders at the time you choose
+
+AI ASSISTANT (OPTIONAL)
+• Suggest translations and example sentences
+• Create a whole deck from a topic in seconds
+
+YOUR OWN DECKS
+• 12 languages: English, French, Arabic, Spanish, German, Italian, Portuguese, Dutch, Turkish, Russian, Chinese, Japanese
+• Add translation, example, notes and a picture to every word
+• Hear each word in the right language
+• Import and export CSV
+• Share a deck with a friend, as a WordNest file or a PDF, or save it on your phone
+• Optional account to sync your words between your phones
 
 MADE FOR YOU
-• 12 languages for your decks, including English, French, Arabic, Spanish, German, Italian, Portuguese, Dutch, Turkish, Russian, Chinese and Japanese
-• App interface in English, French and Arabic
+• Interface in English, French and Arabic
 • Light and dark mode
-• Works completely offline — your words stay on your device
-• No account, no ads, no tracking
+• Works offline (only AI and sync need the internet)
+• No ads
 
-Start a deck, add your first ten words, and come back tomorrow: WordNest will have your review ready.
+Pick a starter deck, study your first 7 words, and come back tomorrow: WordNest will have your review ready.
 ```
 
 ## Category and contact
 - **App category:** Education
-- **Tags (suggested):** Education, Language learning, Vocabulary
+- **Tags (suggested, Store settings → App tags, up to 5):** Education, Language learning, Vocabulary, Flashcards, Study
 - **Email:** ilyas.qb.dev@gmail.com
 - **Website:** optional
 - **Privacy policy URL:** https://ilyasilyasm2024.github.io/wordnest-privacy/
