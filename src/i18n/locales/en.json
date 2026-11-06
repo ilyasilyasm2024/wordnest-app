@@ -619,7 +619,15 @@
     "pdfMadeWith": "Made with WordNest",
     "pdfGetApp": "Learn these words with flashcards and spaced repetition — free on",
     "pdfExported": "Exported on {{date}}",
-    "pdfFailed": "Couldn't create the PDF"
+    "pdfFailed": "Couldn't create the PDF",
+    "saveTitle": "Save on this phone",
+    "saveHelp": "Keep a copy in a folder you choose, for example Downloads.",
+    "saveFile": "Save WordNest file",
+    "savePdf": "Save as PDF",
+    "saveCsv": "Save as CSV",
+    "savedTitle": "Saved",
+    "savedMessage": "“{{name}}” is in the folder you chose.",
+    "saveFailed": "Couldn't save the file"
   },
   "aiSettings": {
     "title": "AI assistant",

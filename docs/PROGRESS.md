@@ -11,6 +11,25 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Share deck: save the file on this phone — 🟨 (waiting for on-device test)
+- User request: the WordNest file, the PDF and the CSV could only be sent to someone through the share sheet. There was no way to keep a copy for yourself.
+- The Share deck screen has a new card, **Save on this phone**, with three buttons: Save WordNest file, Save as PDF, Save as CSV (testIDs `save-file`, `save-pdf`, `save-csv`).
+  - Android: the system folder picker opens (`Directory.pickDirectoryAsync`, so no storage permission is needed). The file is written in the chosen folder, for example Downloads. A "Saved" alert names the file.
+  - Closing the picker does nothing. Other errors are shown (`share.saveFailed`).
+  - iOS has no such picker, so the share sheet opens; it has "Save to Files".
+- `files.ts`:
+  - `ExportAction` = `share` | `save`; `ExportResult`; `saveToDevice`.
+  - The `CSV_TYPE`, `DECK_FILE_TYPE` and `PDF_TYPE` constants.
+  - `shareTextFile`, `shareCsvFile`, `shareDeckFile` and `shareDeckPdf` take the action; it defaults to `share`, so other callers behave as before.
+- EN/FR/AR strings: `share.saveTitle`, `saveHelp`, `saveFile`, `savePdf`, `saveCsv`, `savedTitle`, `savedMessage`, `saveFailed`.
+- The jest file-system mock gained `Directory.pickDirectoryAsync`, `createFile`, `File.name` and `bytesSync`.
+- Tests:
+  - Android saves all three formats in the picked folder, with no share sheet;
+  - closing the picker saves nothing and shows nothing;
+  - a failure is explained;
+  - iOS opens the share sheet.
+- Checks: typecheck, lint, colors, prettier and 1133/1133 tests are green.
+
 ## 2026-11-06 — Nouns always come with their article (AI and old starter decks) — 🟨 (waiting for on-device test)
 - User feedback (repeated): many French and German words had no article, so their gender could not be learnt.
 - Checked against the official A1 parts of speech. In the current starter data, every noun translated as a noun has its article (460 FR, 451 DE). The 46 cards without one are verbs, colours, adverbs or greetings.

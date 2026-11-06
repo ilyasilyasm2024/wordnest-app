@@ -767,7 +767,15 @@
     "pdfMadeWith": "صُنع بتطبيق WordNest",
     "pdfGetApp": "تعلّم هذه الكلمات بالبطاقات والتكرار المتباعد — مجانًا على",
     "pdfExported": "صُدّر في {{date}}",
-    "pdfFailed": "تعذّر إنشاء ملف PDF"
+    "pdfFailed": "تعذّر إنشاء ملف PDF",
+    "saveTitle": "حفظ على هذا الهاتف",
+    "saveHelp": "احتفظ بنسخة في مجلد تختاره، مثل التنزيلات.",
+    "saveFile": "حفظ ملف WordNest",
+    "savePdf": "حفظ كملف PDF",
+    "saveCsv": "حفظ كملف CSV",
+    "savedTitle": "تم الحفظ",
+    "savedMessage": "«{{name}}» موجود في المجلد الذي اخترته.",
+    "saveFailed": "تعذّر حفظ الملف"
   },
   "aiSettings": {
     "title": "مساعد الذكاء الاصطناعي",

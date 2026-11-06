@@ -3,7 +3,7 @@ import * as Print from 'expo-print';
 import * as FileSystem from 'expo-file-system';
 import * as LegacyFileSystem from 'expo-file-system/legacy';
 import { fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
-import { Alert } from 'react-native';
+import { Alert, Platform } from 'react-native';
 import * as Sharing from 'expo-sharing';
 
 import type { AppDatabase } from '@/db';
@@ -55,6 +55,92 @@ function kitchenPackage() {
   createCard(other, deck.id, { term: 'fork', translation: 'fourchette' }, new Date());
   return buildDeckPackage(other, deck.id, new Date())!;
 }
+
+describe('Save a deck on this phone', () => {
+  const folderPicker = jest.mocked(
+    (FileSystem.Directory as unknown as { pickDirectoryAsync: jest.Mock }).pickDirectoryAsync,
+  );
+  // What landed in the picked folder (the mock keeps one slash after "content:").
+  const inDownloads = (name: string) =>
+    [...fsMock.__contents].find(
+      ([uri]) => /^content:\/+downloads\//.test(uri) && uri.endsWith(`/${name}`),
+    )?.[1];
+  async function openShare() {
+    const deck = createDeck(
+      mockDb,
+      { name: 'My words', sourceLang: 'en', targetLang: 'fr' },
+      new Date(),
+    );
+    createCard(mockDb, deck.id, { term: 'apple', translation: 'la pomme' }, new Date());
+    await renderRouter(appRoutes, { initialUrl: `/share-deck?deckId=${deck.id}` });
+  }
+
+  it('Android: the WordNest file, the CSV and the PDF go into the folder the user picks', async () => {
+    jest.replaceProperty(Platform, 'OS', 'android');
+    const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+    jest.mocked(Print.printToFileAsync).mockResolvedValue({
+      uri: 'file:///print/x.pdf',
+      base64: 'JVBERi0xLjQ=',
+      numberOfPages: 1,
+    } as never);
+    await openShare();
+
+    await fireEvent.press(await screen.findByTestId('save-file'));
+    await waitFor(() =>
+      expect(alert).toHaveBeenCalledWith(
+        'Saved',
+        '“My-words.wordnest.json” is in the folder you chose.',
+      ),
+    );
+    const saved = inDownloads('My-words.wordnest.json');
+    expect(JSON.parse(saved!)).toMatchObject({
+      format: 'wordnest-deck',
+      deck: { name: 'My words' },
+    });
+
+    await fireEvent.press(screen.getByTestId('save-csv'));
+    await waitFor(() => expect(inDownloads('My-words.csv')).toMatch(/apple.*la pomme/));
+
+    await fireEvent.press(screen.getByTestId('save-pdf'));
+    await waitFor(() => expect(inDownloads('My-words.pdf')).toBe('JVBERi0xLjQ='));
+    expect(folderPicker).toHaveBeenCalledTimes(3);
+    // Saving never opens the share sheet.
+    expect(sharing.shareAsync).not.toHaveBeenCalled();
+  });
+
+  it('Android: closing the folder picker saves nothing and says nothing', async () => {
+    jest.replaceProperty(Platform, 'OS', 'android');
+    const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+    folderPicker.mockRejectedValueOnce(new Error('The file picker was cancelled by the user'));
+    await openShare();
+    await fireEvent.press(await screen.findByTestId('save-csv'));
+    await waitFor(() => expect(folderPicker).toHaveBeenCalled());
+    expect(alert).not.toHaveBeenCalled();
+    expect([...fsMock.__files].some((uri) => uri.startsWith('content:'))).toBe(false);
+  });
+
+  it('a save failure is explained', async () => {
+    jest.replaceProperty(Platform, 'OS', 'android');
+    jest.spyOn(console, 'warn').mockImplementation(() => {});
+    const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+    folderPicker.mockRejectedValueOnce(new Error('No space left'));
+    await openShare();
+    await fireEvent.press(await screen.findByTestId('save-file'));
+    await waitFor(() =>
+      expect(alert).toHaveBeenCalledWith(
+        "Couldn't save the file",
+        expect.stringContaining('No space left'),
+      ),
+    );
+  });
+
+  it('iOS: the share sheet opens, where "Save to Files" is', async () => {
+    await openShare();
+    await fireEvent.press(await screen.findByTestId('save-csv'));
+    await waitFor(() => expect(sharing.shareAsync).toHaveBeenCalled());
+    expect(folderPicker).not.toHaveBeenCalled();
+  });
+});
 
 describe('Share a deck', () => {
   it('sends the deck as a .wordnest.json file without an account', async () => {

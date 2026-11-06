@@ -619,7 +619,15 @@
     "pdfMadeWith": "Créé avec WordNest",
     "pdfGetApp": "Apprenez ces mots avec des cartes et la répétition espacée — gratuit sur",
     "pdfExported": "Exporté le {{date}}",
-    "pdfFailed": "Impossible de créer le PDF"
+    "pdfFailed": "Impossible de créer le PDF",
+    "saveTitle": "Enregistrer sur ce téléphone",
+    "saveHelp": "Gardez une copie dans le dossier de votre choix, par exemple Téléchargements.",
+    "saveFile": "Enregistrer le fichier WordNest",
+    "savePdf": "Enregistrer en PDF",
+    "saveCsv": "Enregistrer en CSV",
+    "savedTitle": "Enregistré",
+    "savedMessage": "« {{name}} » est dans le dossier choisi.",
+    "saveFailed": "Impossible d’enregistrer le fichier"
   },
   "aiSettings": {
     "title": "Assistant IA",

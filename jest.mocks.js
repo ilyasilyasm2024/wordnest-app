@@ -44,7 +44,16 @@ jest.mock('expo-file-system', () => {
     list() {
       return [...files].filter((uri) => uri.startsWith(`${this.uri}/`)).map((uri) => new File(uri));
     }
+    createFile(name) {
+      const file = new File(this, name);
+      file.create();
+      return file;
+    }
   }
+  // The folder picker (Android): "Downloads" unless a test says otherwise.
+  Directory.pickDirectoryAsync = jest.fn(() =>
+    Promise.resolve(new Directory('content://downloads')),
+  );
   class File {
     constructor(...parts) {
       this.uri = parts
@@ -55,6 +64,12 @@ jest.mock('expo-file-system', () => {
     }
     get exists() {
       return files.has(this.uri);
+    }
+    get name() {
+      return this.uri.slice(this.uri.lastIndexOf('/') + 1);
+    }
+    bytesSync() {
+      return contents.get(this.uri) ?? '';
     }
     delete() {
       files.delete(this.uri);
