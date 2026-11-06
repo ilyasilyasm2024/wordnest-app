@@ -14,40 +14,40 @@ WordNest: Vokabeln lernen
 Lerne Englisch, Französisch & Deutsch mit Karteikarten, Bildern und Quiz.
 ```
 
-## Full description (max 4000) — 2512 characters
+## Full description (max 4000) — 2478 characters
 ```
 WordNest hilft dir, die Wörter zu lernen, die du brauchst – auf Englisch, Französisch, Deutsch oder Arabisch – und sie dir dauerhaft zu merken.
 
-<b>FERTIGE KARTENSTAPEL MIT BILDERN</b>
+🖼️ FERTIGE KARTENSTAPEL MIT BILDERN
 • Die offizielle englische A1-Wortliste: 902 Wörter in 20 Themen (Essen, Familie, Reisen, Arbeit, Stadt …)
 • 744 Wörter haben ein Bild, damit du sie dir schneller merkst
 • Lerne Englisch, Französisch, Deutsch oder Arabisch, mit Übersetzungen in eine der drei anderen Sprachen
 • Französische und deutsche Nomen haben ihren Artikel (der Apfel, la pomme), so lernst du das Geschlecht gleich mit
 
-<b>FÜNF ARTEN ZU ÜBEN</b>
+🎯 FÜNF ARTEN ZU ÜBEN
 • Karteikarten: Karte umdrehen und bewerten, wie gut du das Wort kanntest
 • Multiple Choice: die richtige Übersetzung wählen
 • Schreiben: das Wort eintippen; kleine Tippfehler werden verziehen
 • Hören: das Wort hören und aufschreiben
 • Paare: Wörter mit ihren Übersetzungen verbinden
 
-<b>WIEDERHOLUNG, DIE FUNKTIONIERT</b>
+🧠 WIEDERHOLUNG, DIE FUNKTIONIERT
 • Jedes Wort kommt zurück, kurz bevor du es vergessen würdest (SM-2 oder Leitner-Kasten)
 • Ein Fehler hält dich nicht auf: falsche Wörter kommen am Ende der Lerneinheit wieder, bis du sie kannst
 • Schwierige Wörter bekommen ein Abzeichen und kommen früher wieder
 • Wähle, wie viele neue Wörter jede Lerneinheit bringt
 • Tagesziel, Lernserie und Statistiken halten dich am Ball
 
-<b>WÖRTER AUF DEINEM BILDSCHIRM</b>
+🔔 WÖRTER AUF DEINEM BILDSCHIRM
 • Wort-Benachrichtigungen zeigen dir über den Tag deine Wörter, eins nach dem anderen, bis du alle gesehen hast – dann geht es von vorne los
 • Sie kommen auch, wenn du die App nicht öffnest
 • Lern-Erinnerungen zur Uhrzeit deiner Wahl
 
-<b>KI-ASSISTENT (OPTIONAL)</b>
+✨ KI-ASSISTENT (OPTIONAL)
 • Schlägt Übersetzungen und Beispielsätze vor
 • Erstellt in Sekunden einen ganzen Stapel zu einem Thema
 
-<b>DEINE EIGENEN STAPEL</b>
+📚 DEINE EIGENEN STAPEL
 • 12 Sprachen: Englisch, Französisch, Arabisch, Spanisch, Deutsch, Italienisch, Portugiesisch, Niederländisch, Türkisch, Russisch, Chinesisch, Japanisch
 • Zu jedem Wort Übersetzung, Beispiel, Notizen und ein Bild
 • Höre jedes Wort in der richtigen Sprache
@@ -55,7 +55,7 @@ WordNest hilft dir, die Wörter zu lernen, die du brauchst – auf Englisch, Fra
 • Teile einen Stapel mit Freunden als WordNest-Datei oder PDF, oder speichere ihn auf deinem Handy
 • Optionales Konto, um deine Wörter zwischen deinen Handys zu synchronisieren
 
-<b>FÜR DICH GEMACHT</b>
+💙 FÜR DICH GEMACHT
 • Oberfläche auf Englisch, Französisch und Arabisch
 • Heller und dunkler Modus
 • Funktioniert offline (nur KI und Synchronisierung brauchen Internet)

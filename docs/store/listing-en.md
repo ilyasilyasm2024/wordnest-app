@@ -13,40 +13,40 @@ WordNest: Learn Vocabulary
 Learn English, French & German words with flashcards, pictures and quizzes.
 ```
 
-## Full description (max 4000) — 2206 characters
+## Full description (max 4000) — 2172 characters
 ```
 WordNest helps you learn the words you need in English, French, German or Arabic, and remember them for good.
 
-<b>READY-MADE DECKS WITH PICTURES</b>
+🖼️ READY-MADE DECKS WITH PICTURES
 • The official English A1 word list: 902 words in 20 topics (food, family, travel, work, the city…)
 • 744 words come with a picture, so you remember them faster
 • Learn English, French, German or Arabic, with translations in any of the other three
 • French and German nouns come with their article (la pomme, der Apfel), so you learn the gender too
 
-<b>FIVE WAYS TO PRACTISE</b>
+🎯 FIVE WAYS TO PRACTISE
 • Flashcards: flip the card and rate how well you knew it
 • Multiple choice: pick the right translation
 • Write: type the word; small typos are forgiven
 • Listening: hear the word and write what you heard
 • Match pairs: connect words with their translations
 
-<b>SPACED REPETITION THAT WORKS</b>
+🧠 SPACED REPETITION THAT WORKS
 • Each word comes back right before you would forget it (SM-2, or Leitner boxes if you prefer)
 • A mistake doesn't block you: missed words come back at the end of the session, until you know them
 • Difficult words get a badge and come back sooner
 • Choose how many new words each session brings
 • Daily goal, streak and statistics keep you going
 
-<b>WORDS ON YOUR LOCK SCREEN</b>
+🔔 WORDS ON YOUR LOCK SCREEN
 • Word notifications show your words during the day, one after another, until you have seen them all, then start again
 • They keep coming even when you don't open the app
 • Study reminders at the time you choose
 
-<b>AI ASSISTANT (OPTIONAL)</b>
+✨ AI ASSISTANT (OPTIONAL)
 • Suggest translations and example sentences
 • Create a whole deck from a topic in seconds
 
-<b>YOUR OWN DECKS</b>
+📚 YOUR OWN DECKS
 • 12 languages: English, French, Arabic, Spanish, German, Italian, Portuguese, Dutch, Turkish, Russian, Chinese, Japanese
 • Add translation, example, notes and a picture to every word
 • Hear each word in the right language
@@ -54,7 +54,7 @@ WordNest helps you learn the words you need in English, French, German or Arabic
 • Share a deck with a friend, as a WordNest file or a PDF, or save it on your phone
 • Optional account to sync your words between your phones
 
-<b>MADE FOR YOU</b>
+💙 MADE FOR YOU
 • Interface in English, French and Arabic
 • Light and dark mode
 • Works offline (only AI and sync need the internet)
