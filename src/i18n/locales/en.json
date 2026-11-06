@@ -668,9 +668,10 @@
     "testSent": "A word notification will appear in about 5 seconds. You can leave the app to see it.",
     "minutes_one": "{{count}} min",
     "minutes_other": "{{count}} min",
-    "refill_one": "Your phone keeps a limited number of notifications: the next {{count}} hour is planned. Open WordNest from time to time to keep them coming.",
-    "refill_other": "Your phone keeps a limited number of notifications: the next {{count}} hours are planned. Open WordNest from time to time to keep them coming.",
-    "summaryShort": "On · every {{every}}"
+    "summaryShort": "On · every {{every}}",
+    "stretched": "Your phone keeps a limited number of notifications, so with these hours they come every {{every}}.",
+    "exactHint": "Android may send these late and several at once. Allow exact timing so each word arrives on time.",
+    "exactAllow": "Allow exact timing"
   },
   "memorization": {
     "title": "Memorization method",

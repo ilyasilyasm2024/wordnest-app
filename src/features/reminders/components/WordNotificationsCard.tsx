@@ -1,6 +1,6 @@
-import { useCallback } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Alert, Platform, View } from 'react-native';
+import { Alert, AppState, Platform, View } from 'react-native';
 
 import { Button, Chip, CollapsibleCard, Stepper, Text } from '@/components';
 import { useDbQuery, type AppDatabase } from '@/db';
@@ -11,10 +11,14 @@ import { makeStyles } from '@/theme';
 import {
   configureNotifications,
   ensureNotificationPermission,
+  getExactAlarmStatus,
+  requestExactAlarms,
   sendTestNotification,
+  type ExactAlarmStatus,
 } from '../notifications';
 import { getWordPool } from '../repository';
 import {
+  effectiveEveryMinutes,
   MAX_WORD_NOTIFICATIONS,
   MAX_WORD_NOTIFICATIONS_ANDROID,
   WORD_EVERY_MINUTES,
@@ -23,9 +27,29 @@ import {
   type WordNotificationSettings,
 } from '../wordPlan';
 
+/** Below this interval, Android's late and grouped delivery is noticeable without exact timing. */
+const EXACT_TIMING_FROM_MINUTES = 30;
+
+/** Android "Alarms & reminders" status, checked again each time the user comes back to the app. */
+function useExactAlarmStatus(): [ExactAlarmStatus | null, (status: ExactAlarmStatus) => void] {
+  const [status, setStatus] = useState<ExactAlarmStatus | null>(null);
+  useEffect(() => {
+    const check = () =>
+      getExactAlarmStatus()
+        .then(setStatus)
+        .catch(() => setStatus(null));
+    check();
+    const subscription = AppState.addEventListener('change', (state) => {
+      if (state === 'active') check();
+    });
+    return () => subscription.remove();
+  }, []);
+  return [status, setStatus];
+}
+
 /**
- * Settings → Word notifications: words from chosen decks and/or favorites pop up every few hours
- * during the active hours, to keep them in mind.
+ * Settings → Word notifications: words from chosen decks and/or favorites pop up every few
+ * minutes or hours during the active hours, to keep them in mind.
  */
 export function WordNotificationsCard() {
   const { t } = useTranslation();
@@ -63,10 +87,16 @@ export function WordNotificationsCard() {
         ? value.deckIds.filter((deckId) => deckId !== id)
         : [...value.deckIds, id],
     });
-  const perDay = wordsPerDay(value);
+  const [exact, setExact] = useExactAlarmStatus();
+  const allowExact = async () => setExact(await requestExactAlarms());
   const cap = Platform.OS === 'android' ? MAX_WORD_NOTIFICATIONS_ANDROID : MAX_WORD_NOTIFICATIONS;
-  /** Hours covered before the app must be opened again to refill the plan. */
-  const coveredHours = perDay > cap ? Math.floor((cap * value.everyMinutes) / 60) : null;
+  /** The interval actually used: stretched when the chosen one needs more than the phone keeps. */
+  const every = effectiveEveryMinutes(value, cap);
+  const perDay = wordsPerDay({ ...value, everyMinutes: every });
+  const showExact =
+    value.everyMinutes <= EXACT_TIMING_FROM_MINUTES &&
+    exact?.granted === false &&
+    exact.canAskAgain;
   const intervalLabel = (minutes: number) =>
     minutes < 60
       ? t('wordNotif.minutes', { count: minutes })
@@ -172,10 +202,27 @@ export function WordNotificationsCard() {
                   to: `${String(value.endHour).padStart(2, '0')}:00`,
                 })}
               </Text>
-              {coveredHours !== null && (
-                <Text variant="caption" color="warning" testID="word-notif-refill">
-                  {t('wordNotif.refill', { count: coveredHours })}
+              {every !== value.everyMinutes && (
+                <Text variant="caption" color="warning" testID="word-notif-stretched">
+                  {t('wordNotif.stretched', { every: intervalLabel(every) })}
                 </Text>
+              )}
+              {showExact && (
+                <>
+                  <Text variant="caption" color="warning" testID="word-notif-exact-hint">
+                    {t('wordNotif.exactHint')}
+                  </Text>
+                  <Button
+                    label={t('wordNotif.exactAllow')}
+                    icon="alarm-outline"
+                    variant="secondary"
+                    size="sm"
+                    onPress={() => {
+                      allowExact().catch((error: unknown) => showError(error));
+                    }}
+                    testID="word-notif-exact"
+                  />
+                </>
               )}
               <Button
                 label={t('wordNotif.test')}

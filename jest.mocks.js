@@ -116,6 +116,12 @@ jest.mock('@/features/reminders/expoNotifications', () => ({
   setNotificationChannelAsync: jest.fn(() => Promise.resolve(null)),
   getPermissionsAsync: jest.fn(() => Promise.resolve({ granted: false, canAskAgain: true })),
   requestPermissionsAsync: jest.fn(() => Promise.resolve({ granted: true, canAskAgain: true })),
+  getExactAlarmPermissionsAsync: jest.fn(() =>
+    Promise.resolve({ granted: true, canAskAgain: true }),
+  ),
+  requestExactAlarmPermissionsAsync: jest.fn(() =>
+    Promise.resolve({ granted: true, canAskAgain: true }),
+  ),
   scheduleNotificationAsync: jest.fn(() => Promise.resolve('id')),
   cancelAllScheduledNotificationsAsync: jest.fn(() => Promise.resolve()),
 }));

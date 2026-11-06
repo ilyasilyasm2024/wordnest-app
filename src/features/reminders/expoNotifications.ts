@@ -9,7 +9,9 @@
 export { cancelAllScheduledNotificationsAsync } from 'expo-notifications/build/cancelAllScheduledNotificationsAsync';
 export { AndroidImportance } from 'expo-notifications/build/NotificationChannelManager.types';
 export {
+  getExactAlarmPermissionsAsync,
   getPermissionsAsync,
+  requestExactAlarmPermissionsAsync,
   requestPermissionsAsync,
 } from 'expo-notifications/build/NotificationPermissions';
 export { SchedulableTriggerInputTypes } from 'expo-notifications/build/Notifications.types';

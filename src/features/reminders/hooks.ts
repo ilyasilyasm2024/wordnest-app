@@ -59,9 +59,10 @@ export async function syncReminders(
     : [];
   const cap = Platform.OS === 'android' ? MAX_WORD_NOTIFICATIONS_ANDROID : MAX_WORD_NOTIFICATIONS;
   const wordItems = planWordNotifications(at, words, getWordPool(db, words), seededRandom, cap).map(
-    (item) => ({ at: item.at, ...wordNotificationContent(item.word) }),
+    (item) => ({ hour: item.hour, minute: item.minute, ...wordNotificationContent(item.word) }),
   );
-  const all = [...reminders, ...wordItems].sort((a, b) => a.at.getTime() - b.at.getTime());
+  // Study reminders are dated (their text changes each day); words repeat daily on their own.
+  const all = [...reminders, ...wordItems];
   const key = JSON.stringify(all);
   if (key === lastScheduled) return;
   lastScheduled = key;

@@ -1,6 +1,6 @@
 import * as Notifications from '@/features/reminders/expoNotifications';
 import { fireEvent, renderRouter, screen, waitFor } from 'expo-router/testing-library';
-import { Alert } from 'react-native';
+import { Alert, Platform } from 'react-native';
 
 import type { AppDatabase } from '@/db';
 import { createCard, getCard } from '@/features/cards/repository';
@@ -71,12 +71,51 @@ describe('Favorites and word notifications', () => {
     expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(
       '6 notifications a day between 10:00 and 21:00, from 2 words.',
     );
-    expect(screen.queryByTestId('word-notif-refill')).toBeNull();
+    expect(screen.queryByTestId('word-notif-stretched')).toBeNull();
 
-    // Every 2 minutes: more than the phone keeps, so the user is told to open the app now and then.
+    // Every 2 minutes: more times a day than an iPhone keeps, so they are spread out there (10:00–21:00 → every 18 min).
     await fireEvent.press(screen.getByTestId('word-notif-every-2'));
     expect(screen.getByTestId('word-notif-every-2')).toHaveTextContent('2 min');
-    expect(screen.getByTestId('word-notif-refill')).toHaveTextContent(/next 1 hour is planned/);
+    expect(screen.getByTestId('word-notif-stretched')).toHaveTextContent(/every 18 min/);
+    expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(/^37 notifications a day/);
+    // Exact timing is always granted on iOS: no Android hint.
+    expect(screen.queryByTestId('word-notif-exact')).toBeNull();
+  });
+
+  it('Android: short intervals offer exact timing until it is allowed', async () => {
+    jest.replaceProperty(Platform, 'OS', 'android');
+    jest
+      .mocked(Notifications.getExactAlarmPermissionsAsync)
+      .mockResolvedValue({ granted: false, canAskAgain: true } as never);
+    jest
+      .mocked(Notifications.requestExactAlarmPermissionsAsync)
+      .mockResolvedValue({ granted: true, canAskAgain: true } as never);
+    const deck = createDeck(
+      mockDb,
+      { name: 'House', sourceLang: 'en', targetLang: 'fr' },
+      new Date(),
+    );
+    createCard(mockDb, deck.id, { term: 'door', translation: 'porte' }, new Date());
+    await renderRouter(appRoutes, { initialUrl: '/settings' });
+    await openSection('word-notifications');
+    await fireEvent.press(await screen.findByTestId('word-notif-on'));
+    await fireEvent.press(await screen.findByTestId(`word-notif-deck-${deck.id}`));
+
+    // Every 3 h (default): no hint, a little delay does not matter.
+    expect(screen.queryByTestId('word-notif-exact')).toBeNull();
+    await fireEvent.press(screen.getByTestId('word-notif-every-2'));
+    // Android keeps the whole day of "every 2 min".
+    expect(screen.queryByTestId('word-notif-stretched')).toBeNull();
+    expect(screen.getByTestId('word-notif-summary')).toHaveTextContent(/^361 notifications a day/);
+    expect(screen.getByTestId('word-notif-exact-hint')).toBeOnTheScreen();
+    await fireEvent.press(screen.getByTestId('word-notif-exact'));
+    expect(Notifications.requestExactAlarmPermissionsAsync).toHaveBeenCalled();
+    await waitFor(() => expect(screen.queryByTestId('word-notif-exact')).toBeNull());
+    jest.mocked(Notifications.getExactAlarmPermissionsAsync).mockResolvedValue({
+      granted: true,
+      canAskAgain: true,
+    } as never);
+    jest.restoreAllMocks();
   });
 
   it('"Send a test now" shows a word notification in a few seconds', async () => {

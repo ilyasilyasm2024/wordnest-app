@@ -1,7 +1,9 @@
 /**
- * Word notifications (pure): every few hours inside the user's active hours, a notification
- * shows one word from the chosen decks / favorites, so the words stay in mind during the day.
- * Words go round in a shuffled order without repeats until all have been shown.
+ * Word notifications (pure): every few minutes or hours inside the user's active hours, a
+ * notification shows one word from the chosen decks / favorites, so the words stay in mind.
+ * Each time of the day is a notification that repeats every day, so they keep coming even when
+ * the app is not opened for days; opening it moves on to the next words. Words go round in a
+ * shuffled order without repeats until all have been shown.
  */
 import { shuffle, type Rng } from '@/lib/random';
 
@@ -10,13 +12,12 @@ export const WORD_EVERY_MINUTES = [2, 5, 7, 10, 15, 20, 30, 45, 60, 120, 180, 24
 export type WordEveryMinutes = (typeof WORD_EVERY_MINUTES)[number];
 
 /**
- * Phones keep a limited number of pending notifications (iOS: 64 for the whole app; Android
- * allows many more). With short intervals the plan covers fewer hours and is refilled each time
- * the app is opened.
+ * Phones keep a limited number of scheduled notifications (iOS: 64 for the whole app; Android:
+ * 500 alarms per app). One daily notification per time of the day must fit, with room for the
+ * study reminders: when the chosen interval needs more, it is stretched (see `effectiveEveryMinutes`).
  */
 export const MAX_WORD_NOTIFICATIONS = 40;
-export const MAX_WORD_NOTIFICATIONS_ANDROID = 200;
-export const WORD_PLAN_DAYS = 3;
+export const MAX_WORD_NOTIFICATIONS_ANDROID = 400;
 
 export type WordNotificationSettings = {
   enabled: boolean;
@@ -71,6 +72,9 @@ export function isValidWordNotificationSettings(value: unknown): value is WordNo
   );
 }
 
+/** When notifications may come: every `everyMinutes`, from `startHour`:00 to `endHour`:00. */
+export type DayWindow = { everyMinutes: number; startHour: number; endHour: number };
+
 export type NotificationWord = {
   id: string;
   term: string;
@@ -78,34 +82,8 @@ export type NotificationWord = {
   example: string | null;
 };
 
-/**
- * The notification times: every `everyMinutes` from `startHour`:00 to `endHour`:00 each day,
- * after `now`, at most `max`.
- */
-export function wordSlots(
-  now: Date,
-  settings: Pick<WordNotificationSettings, 'everyMinutes' | 'startHour' | 'endHour'>,
-  days = WORD_PLAN_DAYS,
-  max = MAX_WORD_NOTIFICATIONS,
-): Date[] {
-  const slots: Date[] = [];
-  for (let day = 0; day < days && slots.length < max; day += 1) {
-    for (
-      let minute = settings.startHour * 60;
-      minute <= settings.endHour * 60 && slots.length < max;
-      minute += settings.everyMinutes
-    ) {
-      const at = new Date(now.getFullYear(), now.getMonth(), now.getDate() + day, 0, minute);
-      if (at > now) slots.push(at);
-    }
-  }
-  return slots;
-}
-
 /** Notifications per day for these settings (whatever the cap). */
-export function wordsPerDay(
-  settings: Pick<WordNotificationSettings, 'everyMinutes' | 'startHour' | 'endHour'>,
-): number {
+export function wordsPerDay(settings: DayWindow): number {
   return Math.floor(((settings.endHour - settings.startHour) * 60) / settings.everyMinutes) + 1;
 }
 
@@ -113,19 +91,39 @@ export function wordsPerDay(
  * A slot's place in one endless count of slots (day after day), so the same time always gets the
  * same number, whenever the plan is made.
  */
-export function slotNumber(
-  at: Date,
-  settings: Pick<WordNotificationSettings, 'everyMinutes' | 'startHour' | 'endHour'>,
-): number {
+export function slotNumber(at: Date, settings: DayWindow): number {
   const day = Date.UTC(at.getFullYear(), at.getMonth(), at.getDate()) / 86_400_000;
   const minute = at.getHours() * 60 + at.getMinutes() - settings.startHour * 60;
   return day * wordsPerDay(settings) + Math.floor(minute / settings.everyMinutes);
 }
 
+export type DailyTime = { hour: number; minute: number };
+
+/** The chosen interval, or the smallest multiple of it whose times of the day fit in `max`. */
+export function effectiveEveryMinutes(settings: DayWindow, max: number): number {
+  let every = settings.everyMinutes;
+  while (wordsPerDay({ ...settings, everyMinutes: every }) > max) every += settings.everyMinutes;
+  return every;
+}
+
+/** The times of the day: every `everyMinutes` from `startHour`:00 to `endHour`:00. */
+export function dailyWordTimes(settings: DayWindow): DailyTime[] {
+  const times: DailyTime[] = [];
+  for (
+    let minute = settings.startHour * 60;
+    minute <= settings.endHour * 60;
+    minute += settings.everyMinutes
+  ) {
+    times.push({ hour: Math.floor(minute / 60), minute: minute % 60 });
+  }
+  return times;
+}
+
 /**
- * Pairs each slot with a word. Words go round in shuffled rounds (no repeat before every word was
- * shown); round `r` is shuffled with `rngFor(r)`. The word of a slot depends only on its number,
- * so re-planning (opening the app, studying) keeps going instead of starting the round again.
+ * One daily notification per time of the day, each with a word. A time gets the word of its next
+ * slot (today if still ahead, else tomorrow). Round `r` is shuffled with `rngFor(r)` and a slot's
+ * word depends only on its number, so re-planning (opening the app, studying) keeps going instead
+ * of starting the round again.
  */
 export function planWordNotifications(
   now: Date,
@@ -133,8 +131,9 @@ export function planWordNotifications(
   words: readonly NotificationWord[],
   rngFor: (round: number) => Rng,
   max = MAX_WORD_NOTIFICATIONS,
-): { at: Date; word: NotificationWord }[] {
+): (DailyTime & { word: NotificationWord })[] {
   if (!settings.enabled || words.length === 0) return [];
+  const fitted = { ...settings, everyMinutes: effectiveEveryMinutes(settings, max) };
   const rounds = new Map<number, NotificationWord[]>();
   const roundOrder = (round: number) => {
     let order = rounds.get(round);
@@ -144,10 +143,21 @@ export function planWordNotifications(
     }
     return order;
   };
-  return wordSlots(now, settings, WORD_PLAN_DAYS, max).map((at) => {
-    const number = slotNumber(at, settings);
+  return dailyWordTimes(fitted).map((time) => {
+    const today = new Date(
+      now.getFullYear(),
+      now.getMonth(),
+      now.getDate(),
+      time.hour,
+      time.minute,
+    );
+    const next =
+      today > now
+        ? today
+        : new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, time.hour, time.minute);
+    const number = slotNumber(next, fitted);
     const round = Math.floor(number / words.length);
-    return { at, word: roundOrder(round)[number - round * words.length] };
+    return { ...time, word: roundOrder(round)[number - round * words.length] };
   });
 }
 

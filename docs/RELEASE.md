@@ -69,15 +69,17 @@ Download the `.aab` from the build page.
 - [ ] App tested on a phone with the `preview` APK.
 - [ ] Privacy policy still accurate (update it when sync/AI from Phase 5 ship — they send data to a server).
 
-## Release 1.3.1 — starter pictures in the store build
+## Release 1.3.1 — starter pictures in the store build, word notifications that keep coming
 
 - Fix: starter decks had no pictures in the 1.3.0 store build. Decks added with 1.3.0 get their pictures on the first start of 1.3.1.
+- Word notifications repeat every day by themselves, so they keep coming without opening the app. Re-planning no longer sends the same words again.
+- New Android permission `SCHEDULE_EXACT_ALARM` ("Alarms & reminders"). The user allows it from Settings → Word notifications. If Play Console asks about it, answer that it is for user-chosen word reminders at exact times.
 - After it is live on Google Play: Supabase → `app_config` → android `latest_version` = `1.3.1`.
 
 Release notes (Play Console):
-- EN: "Fixed: starter decks now show their pictures."
-- FR: "Correction : les paquets de départ affichent maintenant leurs images."
-- AR: "إصلاح: المجموعات الجاهزة تعرض صورها الآن."
+- EN: "Fixed: starter decks now show their pictures. Word notifications keep coming every day, even when you don't open the app, and can arrive at the exact minute (Settings → Word notifications)."
+- FR: "Correction : les paquets de départ affichent maintenant leurs images. Les notifications de mots continuent chaque jour, même sans ouvrir l’app, et peuvent arriver à la minute près (Réglages → Notifications de mots)."
+- AR: "إصلاح: المجموعات الجاهزة تعرض صورها الآن. إشعارات الكلمات تستمر كل يوم حتى دون فتح التطبيق، ويمكن أن تصل في الدقيقة المحددة (الإعدادات ← إشعارات الكلمات)."
 
 ## Release 1.3.0 — Expo SDK 58, A1 starter decks with pictures, new words per session
 

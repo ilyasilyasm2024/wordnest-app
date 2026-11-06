@@ -1,4 +1,5 @@
 import Constants, { ExecutionEnvironment } from 'expo-constants';
+import { Platform } from 'react-native';
 
 import * as Notifications from './expoNotifications';
 
@@ -66,21 +67,52 @@ export async function hasNotificationPermission(): Promise<boolean> {
   return (await Notifications.getPermissionsAsync()).granted;
 }
 
+/** A notification on one date (`at`), or every day at `hour`:`minute`. */
+export type ScheduledReminder = { title: string; body: string } & (
+  { at: Date } | { hour: number; minute: number }
+);
+
 /** Replaces every scheduled reminder with these. */
 export async function replaceScheduledReminders(
-  reminders: readonly { at: Date; title: string; body: string }[],
+  reminders: readonly ScheduledReminder[],
 ): Promise<void> {
   await Notifications.cancelAllScheduledNotificationsAsync();
   for (const reminder of reminders) {
     await Notifications.scheduleNotificationAsync({
       content: { title: reminder.title, body: reminder.body },
-      trigger: {
-        type: Notifications.SchedulableTriggerInputTypes.DATE,
-        date: reminder.at,
-        ...channel(),
-      },
+      trigger:
+        'at' in reminder
+          ? {
+              type: Notifications.SchedulableTriggerInputTypes.DATE,
+              date: reminder.at,
+              ...channel(),
+            }
+          : {
+              type: Notifications.SchedulableTriggerInputTypes.DAILY,
+              hour: reminder.hour,
+              minute: reminder.minute,
+              ...channel(),
+            },
     });
   }
+}
+
+export type ExactAlarmStatus = { granted: boolean; canAskAgain: boolean };
+
+/**
+ * Android: whether notifications can arrive at the exact minute ("Alarms & reminders"). Without
+ * it Android delivers them late and several at once. Always granted elsewhere.
+ */
+export async function getExactAlarmStatus(): Promise<ExactAlarmStatus> {
+  if (Platform.OS !== 'android') return { granted: true, canAskAgain: false };
+  const { granted, canAskAgain } = await Notifications.getExactAlarmPermissionsAsync();
+  return { granted, canAskAgain };
+}
+
+/** Opens Android's "Alarms & reminders" screen for the app; resolves when the user is back. */
+export async function requestExactAlarms(): Promise<ExactAlarmStatus> {
+  const { granted, canAskAgain } = await Notifications.requestExactAlarmPermissionsAsync();
+  return { granted, canAskAgain };
 }
 
 export async function cancelScheduledReminders(): Promise<void> {

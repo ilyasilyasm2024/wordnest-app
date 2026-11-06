@@ -97,10 +97,18 @@ describe('syncReminders', () => {
     expect(contents).toEqual(
       expect.arrayContaining([expect.objectContaining({ title: 'Time for your words' })]),
     );
-    const times = mocked.scheduleNotificationAsync.mock.calls.map(([request]) =>
-      (request.trigger as { date: Date }).date.getTime(),
+    // Study reminders are dated; words repeat every day on their own (no need to open the app).
+    const triggers = mocked.scheduleNotificationAsync.mock.calls.map(
+      ([request]) => request.trigger as { type: string; hour?: number; minute?: number },
     );
-    expect(times).toEqual([...times].sort((a, b) => a - b));
+    const daily = triggers.filter((trigger) => trigger.type === 'daily');
+    expect(daily.map(({ hour, minute }) => [hour, minute])).toEqual([
+      [0, 0],
+      [6, 0],
+      [12, 0],
+      [18, 0],
+    ]);
+    expect(triggers.filter((trigger) => trigger.type === 'date').length).toBeGreaterThan(0);
   });
 
   it('word notifications work without the daily reminder', async () => {

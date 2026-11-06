@@ -11,6 +11,29 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Word notifications keep coming without opening the app; exact timing on Android — 🟨 (waiting for on-device test of the store build)
+- Goal (from the user): word notifications must keep coming even if the app is not opened for 24 h or more.
+- Bug: the plan was one-off notifications for 3 days, capped at 200 on Android and 40 on iOS. With "every 2 min" (361 a day), that covered about 6.5 hours, and then nothing came until the app was opened.
+- Fix: each time of the day is now one **DAILY** notification with a word.
+  - Android re-arms it itself after it fires, and after a reboot. iOS repeats it.
+  - They keep coming without the app being opened. Opening the app moves on to the next words, using the slot numbering from the entry below.
+  - The caps now count notifications per day: Android 400 (the system allows 500 alarms per app), iOS 40.
+  - When the chosen interval needs more notifications a day than the cap, `effectiveEveryMinutes` stretches it to a multiple. Example: 0–23 h every 2 min becomes every 4 min on Android. Settings says so (`wordNotif.stretched`).
+  - New: `dailyWordTimes`. `wordSlots`, `WORD_PLAN_DAYS` and the `wordNotif.refill` message were removed: there is nothing to refill any more.
+- Late and grouped delivery on Android: added `android.permission.SCHEDULE_EXACT_ALARM`.
+  - For intervals of 30 min or less, when exact alarms are not allowed (the default on Android 14+), Settings shows a hint and an **Allow exact timing** button.
+  - The button opens Android's "Alarms & reminders" screen (`requestExactAlarmPermissionsAsync`). The status is checked again when the user comes back.
+  - `USE_EXACT_ALARM` was not used: Play allows it only for alarm and calendar apps.
+- EN/FR/AR keys: `wordNotif.stretched`, `wordNotif.exactHint`, `wordNotif.exactAllow`.
+- Tests: rewritten for daily times. These are intended changes:
+  - one daily notification per time;
+  - rounds;
+  - re-planning keeps going;
+  - caps and stretching;
+  - sync schedules `daily` triggers for words and `date` triggers for study reminders;
+  - Settings shows the stretched interval on iOS, and the Android exact-timing button.
+- Checks: typecheck, lint, colors, prettier and 1114/1114 tests are green.
+
 ## 2026-11-06 — Word notifications: no restart after re-planning — 🟨 (waiting for on-device test)
 - Bug: after the app was opened again (or after a study session, or after clearing the notifications and coming back), the words already shown came first again.
   - Cause: every re-plan shuffled the words with the day's seed, starting from the first slot still ahead. So the round started again from its first word.
