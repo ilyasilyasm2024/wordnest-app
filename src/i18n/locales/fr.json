@@ -301,14 +301,19 @@
     "practice": "S’entraîner quand même",
     "practiceBadge": "Entraînement · planning inchangé",
     "roundDone": "Vous avez revu tous les mots. Chacun revient à son heure de révision.",
-    "retryForgotten_one": "Revoir le mot oublié",
-    "retryForgotten_other": "Revoir les {{count}} mots oubliés",
+    "retryForgotten_one": "Revoir le mot ({{count}})",
+    "retryForgotten_other": "Revoir les {{count}} mots",
     "levelBadge": "Révision douce · {{level}}",
     "more": "Plus d’options",
     "markMastered": "Marquer comme maîtrisé",
     "masterTitle": "Marquer « {{term}} » comme maîtrisé ?",
     "masterMessage": "Il passe dans la dernière boîte (7) et revient dans {{interval}}. Vous pouvez toujours le revoir avec l’entraînement.",
-    "masterConfirm": "Marquer comme maîtrisé"
+    "masterConfirm": "Marquer comme maîtrisé",
+    "retryPrompt_one": "Vous vous êtes trompé sur {{count}} mot. Le revoir maintenant ?",
+    "retryPrompt_other": "Vous vous êtes trompé sur {{count}} mots. Les revoir maintenant ?",
+    "retryPromptAgain_one": "Encore {{count}} mot à réussir. Le revoir, ou terminer ?",
+    "retryPromptAgain_other": "Encore {{count}} mots à réussir. Les revoir, ou terminer ?",
+    "finishSession": "Terminer la séance"
   },
   "modes": {
     "title": "Mode d'étude",

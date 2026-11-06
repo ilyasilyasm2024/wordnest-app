@@ -26,6 +26,8 @@ type Props = {
   /** Words whose last answer was "again" in this round, and how to review them once more. */
   forgottenCount?: number;
   onRetry?: () => void;
+  /** 1 for the session itself, then 2, 3… for each round of the missed words. */
+  round?: number;
 };
 
 export function SessionSummary({
@@ -35,6 +37,7 @@ export function SessionSummary({
   onDone,
   forgottenCount = 0,
   onRetry,
+  round = 1,
 }: Props) {
   const { t } = useTranslation();
   const styles = useStyles();
@@ -96,17 +99,31 @@ export function SessionSummary({
         </Card>
       )}
 
-      {forgottenCount > 0 && onRetry && (
-        <Button
-          label={t('study.retryForgotten', { count: forgottenCount })}
-          icon="refresh-outline"
-          variant="secondary"
-          onPress={onRetry}
-          fullWidth
-          testID="study-retry"
-        />
+      {forgottenCount > 0 && onRetry ? (
+        <Card style={styles.block} testID="study-retry-prompt">
+          <Text variant="subheading" align="center">
+            {t(round > 1 ? 'study.retryPromptAgain' : 'study.retryPrompt', {
+              count: forgottenCount,
+            })}
+          </Text>
+          <Button
+            label={t('study.retryForgotten', { count: forgottenCount })}
+            icon="refresh-outline"
+            onPress={onRetry}
+            fullWidth
+            testID="study-retry"
+          />
+          <Button
+            label={t('study.finishSession')}
+            variant="secondary"
+            onPress={onDone}
+            fullWidth
+            testID="study-done"
+          />
+        </Card>
+      ) : (
+        <Button label={t('study.done')} onPress={onDone} fullWidth testID="study-done" />
       )}
-      <Button label={t('study.done')} onPress={onDone} fullWidth testID="study-done" />
     </ScrollView>
   );
 }

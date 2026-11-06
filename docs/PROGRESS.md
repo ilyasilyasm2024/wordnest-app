@@ -11,6 +11,23 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — A mistake moves on; missed words come back in rounds at the end — 🟨 (waiting for on-device test)
+- User request: a wrong answer no longer brings the word back again and again until it is right. The next word comes. At the end, the user is offered the missed words again. If some are still wrong after that round, they are asked again ("N words still to get right: practise again, or finish?"), and so on.
+- `useStudySession`: every word is shown once per round in every method. Before, only Leitner did this; SM-2 and practice re-queued an "again" after 3 cards.
+  - `inSessionDelay` is always "not in this session". `PRACTICE_RETRY_MS` was removed.
+  - The scheduler still saves each answer as before. SM-2 "again" keeps the word due soon, so it also comes back in the next sessions.
+- `SessionSummary` has a new `round` prop.
+  - When words were missed, it shows a card `study-retry-prompt` with "You got N words wrong. Practise them again now?" (round 1) or "N words still to get right. Practise them again, or finish?" (later rounds).
+  - The card has two buttons: **Practise the N words again** (`study-retry`) and **Finish the session** (`study-done`).
+  - Without mistakes there is only **Done**.
+- EN/FR/AR strings: `study.retryPrompt`, `study.retryPromptAgain`, `study.finishSession`, and a new text for `study.retryForgotten`.
+- Tests (intended behaviour change; the old expectations were "the Again card comes back in the session"):
+  - study: moves on, offered at the end, asked again after a second miss, no prompt once all are right; summary and logs over two rounds;
+  - choice: the missed word is offered at the end;
+  - difficulty: mistakes counted per round, the badge from all answers;
+  - memorization: the new button text.
+- Checks: typecheck, lint, colors, prettier and 1136/1136 tests are green.
+
 ## 2026-11-06 — Android: words read aloud in the phone's language — 🟨 (waiting for on-device test)
 - User report: in a French → Arabic deck, French words were read with an English voice, in Listening and in Flashcards.
 - Cause (expo-speech on Android, `SpeechModule.speakOut`): the locale is built with `Locale.Builder().setLanguage(language)`, which only accepts a bare language code.

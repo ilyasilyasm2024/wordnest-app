@@ -105,9 +105,7 @@ describe('Memorization method', () => {
 
     // Round done: no repeats, the forgotten word is offered again.
     expect(await screen.findByTestId('summary-round-done')).toBeOnTheScreen();
-    expect(screen.getByTestId('study-retry')).toHaveTextContent(
-      /Review the 1 forgotten word again/,
-    );
+    expect(screen.getByTestId('study-retry')).toHaveTextContent(/Practise the 1 word again/);
     const boxes = () => cards.map((card) => progressOf(card.id).repetitions).sort();
     expect(boxes()).toEqual([2, 4]);
 

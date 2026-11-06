@@ -175,6 +175,7 @@ export default function StudyScreen() {
           onDone={goBack}
           forgottenCount={study.forgottenCount}
           onRetry={study.retryForgotten}
+          round={study.round}
         />
         {celebrate}
       </Screen>

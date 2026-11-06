@@ -101,7 +101,7 @@ describe('Multiple choice mode', () => {
     expect(log).toMatchObject({ mode: 'choice', rating: 'good' }); // instant, but choice is capped at Good
   });
 
-  it('a wrong answer shows the right one, rates "again" and the word comes back', async () => {
+  it('a wrong answer shows the right one, rates "again" and the word is offered again at the end', async () => {
     const deck = deckWith(WORDS);
     await renderRouter(appRoutes, { initialUrl: `/study?deckId=${deck.id}&mode=choice` });
     const { term, target } = await answer(false);
@@ -114,13 +114,13 @@ describe('Multiple choice mode', () => {
       rating: 'again',
     });
 
-    const seen: string[] = [];
-    for (let i = 0; i < 4; i++) {
-      seen.push((await screen.findByTestId('choice-term')).props.children as string);
+    // The other words come first; the missed one is offered again at the end.
+    while (!screen.queryByTestId('study-summary')) {
       await answer(true);
       await fireEvent.press(screen.getByTestId('choice-continue'));
     }
-    expect(seen).toContain(term);
+    await fireEvent.press(screen.getByTestId('study-retry'));
+    expect(await screen.findByTestId('choice-term')).toHaveTextContent(term);
   });
 
   it('completes a whole session to the summary', async () => {

@@ -48,13 +48,12 @@ import {
 
 const STUDY_TABLES = ['cards', 'card_progress', 'decks', 'review_logs', 'card_tags'] as const;
 
-/** Words in a practice session, and how soon a missed one comes back in it. */
+/** Words in a practice session. */
 export const PRACTICE_SIZE = 20;
 /** Upper bound for a friendly review of one difficulty badge. */
 const PRACTICE_MAX = 200;
 /** With SM-2, a word marked as mastered waits at least this long (the "mastered" threshold is 21 days). */
 const MASTERED_MIN_DAYS = 60;
-const PRACTICE_RETRY_MS = 60_000;
 
 /**
  * Number of cards a study session would contain at `at` (for the "Study" button).
@@ -189,9 +188,11 @@ export function useStudySession(
       : previewIntervals(scheduling, now())
     : undefined;
 
-  const leitner = memorization.method === 'leitner' && !practice;
-  /** With Leitner each word is shown once per round (no in-session repeats). */
-  const inSessionDelay = (delay: number) => (leitner ? Number.MAX_SAFE_INTEGER : delay);
+  /**
+   * Each word is shown once per round: a mistake moves on to the next word (no in-session repeat).
+   * The words missed in a round are offered again at its end (`retryForgotten`), round after round.
+   */
+  const inSessionDelay = (_delay: number) => Number.MAX_SAFE_INTEGER;
   const trackForgotten = (answered: { item: QueueItem; rating: Rating }[]) =>
     setForgotten((current) => {
       let next = [...current];
@@ -210,7 +211,7 @@ export function useStudySession(
     answeredAt: Date,
     durationMs: number,
   ) => {
-    if (practice) return rating === 'again' ? PRACTICE_RETRY_MS : Number.MAX_SAFE_INTEGER;
+    if (practice) return Number.MAX_SAFE_INTEGER;
     const result =
       memorization.method === 'leitner'
         ? scheduleLeitner(state, rating, answeredAt, leitnerDays)

@@ -301,14 +301,19 @@
     "practice": "Practice anyway",
     "practiceBadge": "Practice · schedule unchanged",
     "roundDone": "You've gone through all the words. Each one comes back at its review time.",
-    "retryForgotten_one": "Review the {{count}} forgotten word again",
-    "retryForgotten_other": "Review the {{count}} forgotten words again",
+    "retryForgotten_one": "Practise the {{count}} word again",
+    "retryForgotten_other": "Practise the {{count}} words again",
     "levelBadge": "Friendly review · {{level}}",
     "more": "More options",
     "markMastered": "Mark as mastered",
     "masterTitle": "Mark “{{term}}” as mastered?",
     "masterMessage": "It moves to the last box (7) and comes back in {{interval}}. You can still review it with Practice.",
-    "masterConfirm": "Mark as mastered"
+    "masterConfirm": "Mark as mastered",
+    "retryPrompt_one": "You got {{count}} word wrong. Practise it again now?",
+    "retryPrompt_other": "You got {{count}} words wrong. Practise them again now?",
+    "retryPromptAgain_one": "{{count}} word still to get right. Practise it again, or finish?",
+    "retryPromptAgain_other": "{{count}} words still to get right. Practise them again, or finish?",
+    "finishSession": "Finish the session"
   },
   "modes": {
     "title": "Study mode",

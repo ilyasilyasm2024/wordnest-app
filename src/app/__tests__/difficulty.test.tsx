@@ -57,18 +57,16 @@ describe('Difficult words', () => {
   it('lists missed words in the summary with mistakes, badge and next review', async () => {
     const { deck, cards } = deckWith(['apple', 'pear']);
     await renderRouter(appRoutes, { initialUrl: `/study?deckId=${deck.id}` });
-    await rate('again'); // apple ×1 (comes back)
+    await rate('again'); // apple ×1 (moves on)
     await rate('easy'); // pear
-    await rate('again'); // apple ×2 → Medium
-    await rate('easy'); // apple graduates (capped by Medium: ≤ 7 days)
+    await fireEvent.press(await screen.findByTestId('study-retry'));
+    await rate('again'); // apple ×2 in the second round → Medium
 
     const apple = cards[0];
     expect(await screen.findByTestId('summary-missed')).toBeOnTheScreen();
-    expect(screen.getByTestId(`missed-${apple.id}-count`)).toHaveTextContent('2 mistakes');
+    expect(screen.getByTestId(`missed-${apple.id}-count`)).toHaveTextContent('1 mistake');
     expect(screen.getByTestId(`missed-${apple.id}-badge`)).toHaveTextContent('Medium');
-    expect(screen.getByTestId(`missed-${apple.id}-next`)).toHaveTextContent(
-      /^Next review in \d+d$/,
-    );
+    expect(screen.getByTestId(`missed-${apple.id}-next`)).toHaveTextContent(/^Next review in /);
     expect(screen.queryByTestId(`missed-${cards[1].id}`)).toBeNull();
   });
 

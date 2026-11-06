@@ -79,7 +79,7 @@ describe('Study (flashcards)', () => {
     expect(screen.getByTestId('rate-easy-interval')).toHaveTextContent('4d');
   });
 
-  it('brings an "Again" card back later in the session', async () => {
+  it('a missed word moves on; the missed words are offered again at the end, round after round', async () => {
     const deck = deckWith([
       ['a', '1'],
       ['b', '2'],
@@ -87,11 +87,32 @@ describe('Study (flashcards)', () => {
     await renderRouter(appRoutes, { initialUrl: `/study?deckId=${deck.id}` });
     expect(await screen.findByTestId('card-front-term')).toHaveTextContent('a');
     await flipAndRate('again');
+    // No retyping or repeat now: the next word comes.
     expect(screen.getByTestId('card-front-term')).toHaveTextContent('b');
     expect(screen.getByTestId('remaining-new')).toHaveTextContent('1 new');
-    expect(screen.getByTestId('remaining-review')).toHaveTextContent('1 to review');
     await flipAndRate('easy');
-    expect(screen.getByTestId('card-front-term')).toHaveTextContent('a');
+
+    // End of the session: the missed word is offered again.
+    expect(await screen.findByTestId('study-retry-prompt')).toHaveTextContent(
+      /^You got 1 word wrong\. Practise it again now\?/,
+    );
+    expect(screen.getByTestId('study-retry')).toHaveTextContent(/Practise the 1 word again/);
+    expect(screen.getByTestId('study-done')).toHaveTextContent('Finish the session');
+    await fireEvent.press(screen.getByTestId('study-retry'));
+    expect(await screen.findByTestId('card-front-term')).toHaveTextContent('a');
+
+    // Wrong again: asked again at the end of this round.
+    await flipAndRate('again');
+    expect(await screen.findByTestId('study-retry-prompt')).toHaveTextContent(
+      /^1 word still to get right\. Practise it again, or finish\?/,
+    );
+    await fireEvent.press(screen.getByTestId('study-retry'));
+    await flipAndRate('easy');
+
+    // All right now: no more rounds.
+    expect(await screen.findByTestId('study-summary')).toBeOnTheScreen();
+    expect(screen.queryByTestId('study-retry-prompt')).toBeNull();
+    expect(screen.getByTestId('study-done')).toHaveTextContent('Done');
   });
 
   it('finishes with a summary and saves every answer', async () => {
@@ -102,13 +123,15 @@ describe('Study (flashcards)', () => {
     ]);
     await renderRouter(appRoutes, { initialUrl: `/study?deckId=${deck.id}` });
     await flipAndRate('easy');
-    await flipAndRate('again'); // b comes back
+    await flipAndRate('again'); // b: moves on
     await flipAndRate('easy'); // c
-    await flipAndRate('easy'); // b again
 
     expect(await screen.findByTestId('study-summary')).toBeOnTheScreen();
     expect(screen.getByTestId('summary-cards')).toHaveTextContent('3');
-    expect(screen.getByTestId('summary-accuracy')).toHaveTextContent('75%');
+    expect(screen.getByTestId('summary-accuracy')).toHaveTextContent('67%');
+    await fireEvent.press(screen.getByTestId('study-retry'));
+    await flipAndRate('easy'); // b again, in the second round
+
     expect(logs().map((log) => log.rating)).toEqual(['easy', 'again', 'easy', 'easy']);
     expect(logs().every((log) => log.mode === 'flashcard')).toBe(true);
     const states = mockDb
