@@ -11,6 +11,19 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-06 — Word notifications: no restart after re-planning — 🟨 (waiting for on-device test)
+- Bug: after the app was opened again (or after a study session, or after clearing the notifications and coming back), the words already shown came first again.
+  - Cause: every re-plan shuffled the words with the day's seed, starting from the first slot still ahead. So the round started again from its first word.
+- Fix:
+  - `slotNumber(at, settings)` numbers every slot in one count, day after day.
+  - A slot's word now depends only on that number: round `r` is shuffled with `rngFor(r)`. A re-plan therefore continues where it was.
+  - `getWordPool` now orders by card id, so the shuffle is the same each time.
+- Tests:
+  - "every word once before repeating" is now checked per round of slot numbers instead of "the first 3 slots of the plan". This is an intended change: a plan can now start in the middle of a round.
+  - New tests: re-planning at 9:11 gives the same words as the 9:00 plan for the same times; slot numbering across days.
+- Not fixed in code (Android): without the "Alarms & reminders" (exact alarm) permission, Android delivers these notifications late and in batches. For example, with "every 2 min" they arrive 3 at a time every ~6 min. See the expo-notifications `setAndAllowWhileIdle` fallback.
+- Checks: typecheck, lint, prettier and 1113/1113 tests are green.
+
 ## 2026-11-06 — Release 1.3.1: starter pictures in the store build — 🟨 (waiting for on-device test of the store build)
 - Bug: in the 1.3.0 Play Store build, starter decks had no pictures. Expo Go showed them.
   - Cause: in an Android release build, `Asset.fromModule` gives an image only a resource name (`assets_starter_apple`, no `file://`). It also marks the image as already downloaded, so `downloadAsync()` does nothing and copying from that name fails.

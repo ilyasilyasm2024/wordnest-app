@@ -8,6 +8,7 @@ import {
   wordsPerDay,
   MAX_WORD_NOTIFICATIONS,
   planWordNotifications,
+  slotNumber,
   wordNotificationContent,
   wordSlots,
   type NotificationWord,
@@ -56,31 +57,51 @@ describe('wordSlots', () => {
 });
 
 describe('planWordNotifications', () => {
-  it('shows every word once before repeating any', () => {
-    const plan = planWordNotifications(local(16, 8), settings, words, seededRandom(1));
-    const firstRound = plan
-      .slice(0, 3)
-      .map((item) => item.word.id)
-      .sort();
-    const secondRound = plan
-      .slice(3, 6)
-      .map((item) => item.word.id)
-      .sort();
-    expect(firstRound).toEqual(['a', 'b', 'c']);
-    expect(secondRound).toEqual(['a', 'b', 'c']);
+  const ids = (plan: { word: NotificationWord }[]) => plan.map((item) => item.word.id);
+
+  it('shows every word once before repeating any (each round of slot numbers)', () => {
+    const plan = planWordNotifications(local(16, 8), settings, words, seededRandom);
+    const byRound = new Map<number, string[]>();
+    for (const item of plan) {
+      const round = Math.floor(slotNumber(item.at, settings) / words.length);
+      byRound.set(round, [...(byRound.get(round) ?? []), item.word.id]);
+    }
+    for (const round of [...byRound.values()].slice(1, -1)) {
+      expect([...round].sort()).toEqual(['a', 'b', 'c']);
+    }
   });
 
-  it('is repeatable for the same seed (no reshuffle when re-planned the same day)', () => {
-    const one = planWordNotifications(local(16, 8), settings, words, seededRandom(42));
-    const two = planWordNotifications(local(16, 8), settings, words, seededRandom(42));
+  it('is repeatable (no reshuffle when re-planned)', () => {
+    const one = planWordNotifications(local(16, 8), settings, words, seededRandom);
+    const two = planWordNotifications(local(16, 8), settings, words, seededRandom);
     expect(one).toEqual(two);
+  });
+
+  it('keeps going when re-planned later: words already shown are not sent again first', () => {
+    const every2 = { ...settings, everyMinutes: 2 as const };
+    const many: NotificationWord[] = 'abcdefghij'.split('').map((id) => ({
+      id,
+      term: id,
+      translation: id,
+      example: null,
+    }));
+    const morning = planWordNotifications(local(16, 9), every2, many, seededRandom, 30);
+    // The app is opened again at 9:11, after five notifications (9:02 … 9:10).
+    const later = planWordNotifications(local(16, 9, 11), every2, many, seededRandom, 20);
+    expect(later.map((item) => item.at)).toEqual(morning.slice(5, 25).map((item) => item.at));
+    expect(ids(later)).toEqual(ids(morning.slice(5, 25)));
+  });
+
+  it('numbers slots in one count across days', () => {
+    expect(slotNumber(local(16, 9), settings)).toBe(slotNumber(local(15, 21), settings) + 1);
+    expect(slotNumber(local(16, 12), settings)).toBe(slotNumber(local(16, 9), settings) + 1);
   });
 
   it('nothing when off or without words', () => {
     expect(
-      planWordNotifications(local(16, 8), { ...settings, enabled: false }, words, Math.random),
+      planWordNotifications(local(16, 8), { ...settings, enabled: false }, words, seededRandom),
     ).toEqual([]);
-    expect(planWordNotifications(local(16, 8), settings, [], Math.random)).toEqual([]);
+    expect(planWordNotifications(local(16, 8), settings, [], seededRandom)).toEqual([]);
   });
 });
 
@@ -126,7 +147,7 @@ describe('short intervals (minutes)', () => {
       local(16, 8),
       { ...settings, everyMinutes: 2 },
       words,
-      seededRandom(1),
+      seededRandom,
       MAX_WORD_NOTIFICATIONS_ANDROID,
     );
     expect(plan).toHaveLength(MAX_WORD_NOTIFICATIONS_ANDROID);

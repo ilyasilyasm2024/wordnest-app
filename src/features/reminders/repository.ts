@@ -1,4 +1,4 @@
-import { and, eq, inArray, isNull, or } from 'drizzle-orm';
+import { and, asc, eq, inArray, isNull, or } from 'drizzle-orm';
 
 import { cards, decks } from '@/db/schema';
 import type { AppDatabase } from '@/db/types';
@@ -28,15 +28,19 @@ export function getWordPool(
   const fromDecks = source.deckIds.length ? inArray(cards.deckId, [...source.deckIds]) : undefined;
   const favorites = source.favorites ? eq(cards.isFavorite, true) : undefined;
   if (!fromDecks && !favorites) return [];
-  return db
-    .select({
-      id: cards.id,
-      term: cards.term,
-      translation: cards.translation,
-      example: cards.example,
-    })
-    .from(cards)
-    .innerJoin(decks, eq(decks.id, cards.deckId))
-    .where(and(isNull(cards.deletedAt), isNull(decks.deletedAt), or(fromDecks, favorites)))
-    .all();
+  return (
+    db
+      .select({
+        id: cards.id,
+        term: cards.term,
+        translation: cards.translation,
+        example: cards.example,
+      })
+      .from(cards)
+      .innerJoin(decks, eq(decks.id, cards.deckId))
+      .where(and(isNull(cards.deletedAt), isNull(decks.deletedAt), or(fromDecks, favorites)))
+      // A stable order, so a round shuffles the same way each time the plan is made.
+      .orderBy(asc(cards.id))
+      .all()
+  );
 }

@@ -57,16 +57,10 @@ export async function syncReminders(
         (item) => ({ at: item.at, ...reminderContent(item, t) }),
       )
     : [];
-  // Same words all day (seeded by the local day), so re-planning doesn't reshuffle them.
-  const day = Math.floor((at.getTime() - at.getTimezoneOffset() * 60_000) / 86_400_000);
   const cap = Platform.OS === 'android' ? MAX_WORD_NOTIFICATIONS_ANDROID : MAX_WORD_NOTIFICATIONS;
-  const wordItems = planWordNotifications(
-    at,
-    words,
-    getWordPool(db, words),
-    seededRandom(day),
-    cap,
-  ).map((item) => ({ at: item.at, ...wordNotificationContent(item.word) }));
+  const wordItems = planWordNotifications(at, words, getWordPool(db, words), seededRandom, cap).map(
+    (item) => ({ at: item.at, ...wordNotificationContent(item.word) }),
+  );
   const all = [...reminders, ...wordItems].sort((a, b) => a.at.getTime() - b.at.getTime());
   const key = JSON.stringify(all);
   if (key === lastScheduled) return;

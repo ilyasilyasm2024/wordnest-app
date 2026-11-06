@@ -109,19 +109,45 @@ export function wordsPerDay(
   return Math.floor(((settings.endHour - settings.startHour) * 60) / settings.everyMinutes) + 1;
 }
 
-/** Pairs each slot with a word (shuffled, no repeat before every word was shown). */
+/**
+ * A slot's place in one endless count of slots (day after day), so the same time always gets the
+ * same number, whenever the plan is made.
+ */
+export function slotNumber(
+  at: Date,
+  settings: Pick<WordNotificationSettings, 'everyMinutes' | 'startHour' | 'endHour'>,
+): number {
+  const day = Date.UTC(at.getFullYear(), at.getMonth(), at.getDate()) / 86_400_000;
+  const minute = at.getHours() * 60 + at.getMinutes() - settings.startHour * 60;
+  return day * wordsPerDay(settings) + Math.floor(minute / settings.everyMinutes);
+}
+
+/**
+ * Pairs each slot with a word. Words go round in shuffled rounds (no repeat before every word was
+ * shown); round `r` is shuffled with `rngFor(r)`. The word of a slot depends only on its number,
+ * so re-planning (opening the app, studying) keeps going instead of starting the round again.
+ */
 export function planWordNotifications(
   now: Date,
   settings: WordNotificationSettings,
   words: readonly NotificationWord[],
-  rng: Rng,
+  rngFor: (round: number) => Rng,
   max = MAX_WORD_NOTIFICATIONS,
 ): { at: Date; word: NotificationWord }[] {
   if (!settings.enabled || words.length === 0) return [];
-  let order: NotificationWord[] = [];
-  return wordSlots(now, settings, WORD_PLAN_DAYS, max).map((at, index) => {
-    if (index % words.length === 0) order = shuffle(words, rng);
-    return { at, word: order[index % words.length] };
+  const rounds = new Map<number, NotificationWord[]>();
+  const roundOrder = (round: number) => {
+    let order = rounds.get(round);
+    if (!order) {
+      order = shuffle(words, rngFor(round));
+      rounds.set(round, order);
+    }
+    return order;
+  };
+  return wordSlots(now, settings, WORD_PLAN_DAYS, max).map((at) => {
+    const number = slotNumber(at, settings);
+    const round = Math.floor(number / words.length);
+    return { at, word: roundOrder(round)[number - round * words.length] };
   });
 }
 
