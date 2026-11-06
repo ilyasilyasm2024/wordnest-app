@@ -125,7 +125,7 @@ export default function DecksScreen() {
               <Button
                 label={t('starter.browse')}
                 icon="library-outline"
-                variant="ghost"
+                variant="secondary"
                 onPress={() => router.push('/starter')}
                 fullWidth
                 testID="open-starter"
