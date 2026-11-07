@@ -11,6 +11,19 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-07 — 1.3.3 checked on the emulator — 🟨 (waiting for on-device test)
+- Build 1.3.3, versionCode 15: https://expo.dev/artifacts/eas/aMPtZrJLBpIyXWUo8SNEGNIYOwe3AgneM0_mvLSGZkU.aab
+- Installed as an update over 1.3.2 on the Android 37 emulator.
+- No crash, and no FATAL in logcat. Decks, streak and progress were kept.
+- Channels: `reminders-popup` is created HIGH (`mOriginalImp=4`), and the old `reminders` is deleted (`mDeleted=true`).
+- With the app in the background, the test notification drops down over the home screen. SystemUI logs `onHeadsUpPinnedModeChanged` for about 5.7 s, and a screen recording shows the banner.
+- A notification that arrives while the app is open is posted SILENT on purpose: the handler has `shouldPlaySound: false`. It does not pop up.
+- German:
+  - the Deutsch chip switches the app with no restart, and the choice is kept after the emulator restarts;
+  - decks, review, stats, starter decks, word notifications and the flashcard screens show no text cut off;
+  - names of decks added earlier stay in their old language, because deck names are stored.
+- Screenshots and the video: `~/Desktop/wordnest-1.3.3-screenshots/`.
+
 ## 2026-11-07 — German app interface (Deutsch) — 🟨 (waiting for on-device test in the next build)
 - User request: add German to the app's interface languages before the next build, so German speakers can use the app.
 - New locale `src/i18n/locales/de.json`. It has every key of `en.json` and uses informal "du", like most learning apps. German plural forms are `_one` and `_other`.
