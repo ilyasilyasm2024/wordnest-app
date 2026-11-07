@@ -11,6 +11,16 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-07 — 1.3.1 store build crashed at launch: R8 removed WorkManager's database constructor — 🟨 (1.3.2 build, checked on the emulator before handing over)
+- User report: the 1.3.1 build from Google Play closed at once, before any screen. Expo Go worked.
+- Reproduced on the Android 37 emulator. The 1.3.1 AAB was downloaded from EAS, turned into a universal APK with bundletool and signed with the debug key. Logcat:
+  `NoSuchMethodException: androidx.work.impl.WorkDatabase_Impl.<init> []` at `androidx.work.WorkManagerInitializer.create`.
+- Cause: `expo-background-task` (added in 1.3.1) uses WorkManager, which builds its Room database by reflection when the app process starts. R8, on by default for SDK 58 release builds, removed that constructor.
+  - Expo Go has no R8 and does not run background tasks, which is why it never showed there.
+- Fix: installed `expo-build-properties` (with `expo install`, from npmjs) with `android.extraProguardRules` that keep the constructors of `RoomDatabase` subclasses and of `WorkDatabase_Impl`.
+- Version 1.3.2.
+- Lesson: any release that adds a native module gets a store-like build checked on the emulator (or a phone) before it is handed over. The emulator steps are in docs/RELEASE.md.
+
 ## 2026-11-06 — Decks tab: a labelled "Add new deck" button — 🟨 (waiting for on-device test)
 - User feedback: the only way to add a deck was the "+" icon at the top right, which has no label and is hard to find the first time.
 - Added a **"+ Add new deck"** button to the decks list (`add-deck-top`). It is a `secondary` button, like "+ Add card" in a deck, and sits above "Browse starter decks". The "+" icon in the header stays.

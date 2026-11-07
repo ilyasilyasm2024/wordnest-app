@@ -69,6 +69,16 @@ Download the `.aab` from the build page.
 - [ ] App tested on a phone with the `preview` APK.
 - [ ] Privacy policy still accurate (update it when sync/AI from Phase 5 ship — they send data to a server).
 
+## Release 1.3.2 — fix: 1.3.1 closed at launch
+
+- 1.3.1 crashed at start on Android: R8 removed the constructor WorkManager (`expo-background-task`) needs. 1.3.2 keeps it with R8 rules (`expo-build-properties` → `extraProguardRules`). It contains everything from 1.3.1.
+- Before handing a build over, check it on the emulator:
+  1. Download the `.aab` from EAS.
+  2. `java -jar bundletool.jar build-apks --bundle=app.aab --output=out.apks --mode=universal --ks=~/.android/debug.keystore --ks-pass=pass:android --ks-key-alias=androiddebugkey --key-pass=pass:android`
+  3. `unzip out.apks`, then `emulator -avd Medium_Phone`.
+  4. `adb install -r universal.apk`, launch the app, and read `adb logcat` for `FATAL`.
+- Release notes (Play Console): the 1.3.1 notes below, plus EN "Fixed: the app closed at launch on some phones." / FR "Correction : l’app se fermait au lancement sur certains téléphones." / AR "إصلاح: كان التطبيق يُغلق عند فتحه على بعض الهواتف."
+
 ## Release 1.3.1 — pictures, articles, word notifications, study rounds, save files
 
 - Fix: starter decks had no pictures in the 1.3.0 store build. Decks added with 1.3.0 get their pictures on the first start of 1.3.1.
