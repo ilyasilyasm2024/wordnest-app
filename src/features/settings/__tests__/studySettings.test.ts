@@ -35,7 +35,7 @@ describe('Step 4.1 settings', () => {
   });
 
   it.each([
-    ['language', '"de"'],
+    ['language', '"es"'],
     ['language', '1'],
     ['dailyGoal', '"20"'],
     ['dailyGoal', '2.5'],

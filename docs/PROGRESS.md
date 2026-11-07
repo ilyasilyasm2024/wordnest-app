@@ -11,6 +11,27 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-07 — German app interface (Deutsch) — 🟨 (waiting for on-device test in the next build)
+- User request: add German to the app's interface languages before the next build, so German speakers can use the app.
+- New locale `src/i18n/locales/de.json`. It has every key of `en.json` and uses informal "du", like most learning apps. German plural forms are `_one` and `_other`.
+- `de` added to `SUPPORTED_LANGUAGES`, so:
+  - a phone set to German (de-DE, de-AT, de-CH…) opens WordNest in German;
+  - Settings → Appearance → Language has a new **Deutsch** chip (`language-option-de`);
+  - the chip is labelled "Deutsch" in every locale.
+- German is left-to-right, so switching to it never asks for a restart.
+- Starter decks: topic names in German. They come from the studio's `topics.csv`, and `scripts/build-starter-decks.js` now writes `topic.de`. Language names are in German too, e.g. "Englisch A1 · Essen & Trinken". `allStarterTitles` also knows the German names, so a deck added in German still shows as "already added".
+- AI deck screen: with the German interface, translations default to German.
+- Store listings (EN/FR/DE/AR): the "Interface in …" line now names German. The note in listing-de.md is removed. CLAUDE.md: parity is EN/FR/DE/AR.
+- Intended test changes:
+  - `language.test.ts` and the settings fallback test used "de" as an unsupported language. They use "es" now.
+  - `decks.test.ts`: `localized(…, 'de')` returns German, and `allStarterTitles` has four names.
+- New tests:
+  - the parity test covers `de`;
+  - `de-DE` and `de_AT` resolve to `de`;
+  - German is not RTL;
+  - Settings switches to German without a restart;
+  - every starter deck has a German topic name.
+
 ## 2026-11-07 — Notifications pop up on top of the screen (heads-up), like a chat message — 🟨 (needs a store build; not built yet)
 - User report (video on the phone, 1.3.2): word notifications arrive on time, but only as an icon in the status bar. They don't drop down over the screen like a WhatsApp message, so the user has to pull the shade down to see them.
 - Cause: the Android channel `reminders` was created with `AndroidImportance.DEFAULT`. Android shows a notification on top of the screen (heads-up) only on a HIGH importance channel.

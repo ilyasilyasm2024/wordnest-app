@@ -55,7 +55,7 @@ WordNest vous aide à apprendre les mots dont vous avez besoin en anglais, fran�
 • Compte facultatif pour synchroniser vos mots entre vos téléphones
 
 💙 FAIT POUR VOUS
-• Interface en français, anglais et arabe
+• Interface en français, anglais, allemand et arabe
 • Mode clair et sombre
 • Fonctionne hors ligne (seuls l’IA et la synchronisation ont besoin d’internet)
 • Sans publicité

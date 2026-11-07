@@ -46,7 +46,9 @@ export default function AiDeckScreen() {
   const [topic, setTopic] = useState(params.topic ?? '');
   const [count, setCount] = useState(10);
   const [pickedSource, setSourceLang] = useState('en');
-  const [pickedTarget, setTargetLang] = useState(i18n.language === 'fr' ? 'fr' : 'ar');
+  const [pickedTarget, setTargetLang] = useState(
+    i18n.language === 'fr' || i18n.language === 'de' ? i18n.language : 'ar',
+  );
   const sourceLang = targetDeck?.sourceLang ?? pickedSource;
   const targetLang = targetDeck?.targetLang ?? pickedTarget;
   const [busy, setBusy] = useState(false);

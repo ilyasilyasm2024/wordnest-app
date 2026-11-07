@@ -112,7 +112,7 @@ const decks = topics.map((topic) => {
     version: 1,
     level: 'A1',
     /** Topic name in each app language; the deck name adds the language learnt (see decks.ts). */
-    topic: { en: name, fr: topic.fr, ar: topic.ar },
+    topic: { en: name, fr: topic.fr, de: topic.de, ar: topic.ar },
     cards,
   };
 });

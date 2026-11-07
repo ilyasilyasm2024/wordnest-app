@@ -3,7 +3,7 @@ import { normalizeForCompare } from '@/lib/text';
 
 import englishA1 from './data/en-a1.json';
 
-type Localized = { en: string; fr: string; ar: string };
+type Localized = { en: string; fr: string; de: string; ar: string };
 
 /** Languages a starter deck can be learnt in or translated into (every card has all four). */
 export const STARTER_LANGUAGES = ['en', 'fr', 'de', 'ar'] as const;
@@ -40,15 +40,15 @@ export type StarterDeck = {
 export const STARTER_DECKS: readonly StarterDeck[] = englishA1 as StarterDeck[];
 
 export function localized(text: Localized, language: string): string {
-  return language === 'fr' || language === 'ar' ? text[language] : text.en;
+  return language === 'fr' || language === 'de' || language === 'ar' ? text[language] : text.en;
 }
 
 /** Language names in each app language (deck names are stored, so they don't go through i18n). */
 const LANGUAGE_NAMES: Record<StarterLanguage, Localized> = {
-  en: { en: 'English', fr: 'Anglais', ar: 'الإنجليزية' },
-  fr: { en: 'French', fr: 'Français', ar: 'الفرنسية' },
-  de: { en: 'German', fr: 'Allemand', ar: 'الألمانية' },
-  ar: { en: 'Arabic', fr: 'Arabe', ar: 'العربية' },
+  en: { en: 'English', fr: 'Anglais', de: 'Englisch', ar: 'الإنجليزية' },
+  fr: { en: 'French', fr: 'Français', de: 'Französisch', ar: 'الفرنسية' },
+  de: { en: 'German', fr: 'Allemand', de: 'Deutsch', ar: 'الألمانية' },
+  ar: { en: 'Arabic', fr: 'Arabe', de: 'Arabisch', ar: 'العربية' },
 };
 
 /**
@@ -63,7 +63,7 @@ export function starterTitle(deck: StarterDeck, source: StarterLanguage, uiLangu
 
 /** Every name the deck may have been added under (any learnt language, any app language). */
 export function allStarterTitles(deck: StarterDeck, source: StarterLanguage): string[] {
-  return (['en', 'fr', 'ar'] as const).map((ui) => starterTitle(deck, source, ui));
+  return (['en', 'fr', 'de', 'ar'] as const).map((ui) => starterTitle(deck, source, ui));
 }
 
 /** The other starter languages: what a deck learnt in `source` can be translated into. */

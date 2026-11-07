@@ -1,4 +1,4 @@
-export const SUPPORTED_LANGUAGES = ['en', 'fr', 'ar'] as const;
+export const SUPPORTED_LANGUAGES = ['en', 'fr', 'de', 'ar'] as const;
 export type AppLanguage = (typeof SUPPORTED_LANGUAGES)[number];
 
 export const DEFAULT_LANGUAGE: AppLanguage = 'en';

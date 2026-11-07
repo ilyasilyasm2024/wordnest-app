@@ -2,7 +2,6 @@
 
 Copy each block into **Play Console → Main store listing → Manage translations → German (de-DE)**.
 Only describe features that exist in the build you upload (update this file when new features ship).
-Note: the app interface has no German yet (English, French, Arabic); the text says so.
 
 ## App name (max 30) — 25 characters
 ```
@@ -56,7 +55,7 @@ WordNest hilft dir, die Wörter zu lernen, die du brauchst – auf Englisch, Fra
 • Optionales Konto, um deine Wörter zwischen deinen Handys zu synchronisieren
 
 💙 FÜR DICH GEMACHT
-• Oberfläche auf Englisch, Französisch und Arabisch
+• Oberfläche auf Deutsch, Englisch, Französisch und Arabisch
 • Heller und dunkler Modus
 • Funktioniert offline (nur KI und Synchronisierung brauchen Internet)
 • Keine Werbung

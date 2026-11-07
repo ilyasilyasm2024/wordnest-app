@@ -5,12 +5,14 @@ import { I18nManager } from 'react-native';
 
 import { DEFAULT_LANGUAGE, isRtlLanguage, resolveLanguage, type AppLanguage } from './language';
 import ar from './locales/ar.json';
+import de from './locales/de.json';
 import en from './locales/en.json';
 import fr from './locales/fr.json';
 
 export const resources = {
   en: { translation: en },
   fr: { translation: fr },
+  de: { translation: de },
   ar: { translation: ar },
 } as const;
 

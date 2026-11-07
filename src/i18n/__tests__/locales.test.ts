@@ -1,4 +1,5 @@
 import ar from '../locales/ar.json';
+import de from '../locales/de.json';
 import en from '../locales/en.json';
 import fr from '../locales/fr.json';
 
@@ -32,6 +33,7 @@ const values = (tree: Tree): string[] =>
 describe.each([
   ['en', en],
   ['fr', fr],
+  ['de', de],
   ['ar', ar],
 ] as [string, Tree][])('locale %s', (name, locale) => {
   if (name !== 'en') {

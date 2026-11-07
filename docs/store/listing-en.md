@@ -55,7 +55,7 @@ WordNest helps you learn the words you need in English, French, German or Arabic
 • Optional account to sync your words between your phones
 
 💙 MADE FOR YOU
-• Interface in English, French and Arabic
+• Interface in English, French, German and Arabic
 • Light and dark mode
 • Works offline (only AI and sync need the internet)
 • No ads

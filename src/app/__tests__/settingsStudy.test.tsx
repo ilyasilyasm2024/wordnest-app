@@ -81,6 +81,18 @@ describe('Settings — language', () => {
     expect(alert).toHaveBeenCalledWith('إعادة التشغيل مطلوبة', expect.any(String));
   });
 
+  it('switches the app to German, without a restart', async () => {
+    const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});
+    await renderRouter(appRoutes, { initialUrl: '/settings' });
+    await openSection('appearance');
+    await fireEvent.press(await screen.findByTestId('language-option-de'));
+    expect(await screen.findAllByText('Einstellungen')).not.toHaveLength(0); // title + tab
+    expect(getSetting(mockDb, 'language')).toBe('de');
+    expect(i18n.language).toBe('de');
+    expect(alert).not.toHaveBeenCalled();
+    await i18n.changeLanguage('en');
+  });
+
   it('does not ask for a restart between left-to-right languages', async () => {
     setSetting(mockDb, 'language', 'en', new Date());
     const alert = jest.spyOn(Alert, 'alert').mockImplementation(() => {});

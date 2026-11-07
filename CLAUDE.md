@@ -15,7 +15,7 @@
 - Every step adds the tests listed in its phase file. Never delete/weaken existing tests to make things pass; intended behaviour changes are logged in PROGRESS.md.
 - Pure logic (scheduler, session, answer checking, CSV, streak, stats) has no React/Expo/DB imports; `now` and RNG are injected.
 - DB schema changes = new migration + migration test. Never edit an applied migration.
-- All UI strings via `t()` (EN/FR/AR keys must stay in parity); `testID` on interactive elements.
+- All UI strings via `t()` (EN/FR/DE/AR keys must stay in parity); `testID` on interactive elements.
 - Styling only via the theme ([docs/05-DESIGN-SYSTEM.md](docs/05-DESIGN-SYSTEM.md)): no color literals outside `src/theme/palette.ts`, no inline styles, no raw font sizes — use semantic tokens, `<Text variant>`, `makeStyles`. New visual need → add a token first.
 - No secrets in the app bundle.
 - Branding: change the logo in `scripts/generate-brand.js` and run `npm run brand` (never edit the PNGs by hand). The DB file stays `kalimat.db` (renaming it would lose user data).

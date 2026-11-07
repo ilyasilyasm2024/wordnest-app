@@ -9,7 +9,9 @@ import {
 
 describe('resolveLanguage', () => {
   it('returns the first supported language', () => {
-    expect(resolveLanguage(['de', 'fr', 'en'])).toBe('fr');
+    expect(resolveLanguage(['es', 'fr', 'en'])).toBe('fr');
+    expect(resolveLanguage(['de-DE', 'en'])).toBe('de');
+    expect(resolveLanguage(['de_AT'])).toBe('de');
   });
 
   it('ignores region and case', () => {
@@ -18,7 +20,7 @@ describe('resolveLanguage', () => {
   });
 
   it('falls back to the default language', () => {
-    expect(resolveLanguage(['de', null, undefined])).toBe(DEFAULT_LANGUAGE);
+    expect(resolveLanguage(['es', null, undefined])).toBe(DEFAULT_LANGUAGE);
     expect(resolveLanguage([])).toBe(DEFAULT_LANGUAGE);
   });
 });
@@ -28,6 +30,7 @@ describe('isRtlLanguage', () => {
     expect(isRtlLanguage('ar')).toBe(true);
     expect(isRtlLanguage('en')).toBe(false);
     expect(isRtlLanguage('fr')).toBe(false);
+    expect(isRtlLanguage('de')).toBe(false);
   });
 });
 

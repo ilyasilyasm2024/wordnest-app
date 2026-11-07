@@ -6,6 +6,7 @@
     "topic": {
       "en": "Greetings",
       "fr": "Salutations",
+      "de": "Begrüßung",
       "ar": "التحية"
     },
     "cards": [
@@ -186,6 +187,7 @@
     "topic": {
       "en": "People & family",
       "fr": "Les gens et la famille",
+      "de": "Menschen & Familie",
       "ar": "الناس والعائلة"
     },
     "cards": [
@@ -525,6 +527,7 @@
     "topic": {
       "en": "Numbers",
       "fr": "Les nombres",
+      "de": "Zahlen",
       "ar": "الأرقام"
     },
     "cards": [
@@ -871,6 +874,7 @@
     "topic": {
       "en": "Time & calendar",
       "fr": "Le temps et le calendrier",
+      "de": "Zeit & Kalender",
       "ar": "الوقت والتقويم"
     },
     "cards": [
@@ -1465,6 +1469,7 @@
     "topic": {
       "en": "Food & drink",
       "fr": "Nourriture et boissons",
+      "de": "Essen & Trinken",
       "ar": "الطعام والشراب"
     },
     "cards": [
@@ -1909,6 +1914,7 @@
     "topic": {
       "en": "Travel & transport",
       "fr": "Voyages et transports",
+      "de": "Reisen & Verkehr",
       "ar": "السفر والمواصلات"
     },
     "cards": [
@@ -2208,6 +2214,7 @@
     "topic": {
       "en": "City & places",
       "fr": "La ville et les lieux",
+      "de": "Stadt & Orte",
       "ar": "المدينة والأماكن"
     },
     "cards": [
@@ -2525,6 +2532,7 @@
     "topic": {
       "en": "Home",
       "fr": "La maison",
+      "de": "Wohnen",
       "ar": "البيت"
     },
     "cards": [
@@ -2784,6 +2792,7 @@
     "topic": {
       "en": "Body & health",
       "fr": "Le corps et la santé",
+      "de": "Körper & Gesundheit",
       "ar": "الجسم والصحة"
     },
     "cards": [
@@ -2972,6 +2981,7 @@
     "topic": {
       "en": "Clothes & colours",
       "fr": "Vêtements et couleurs",
+      "de": "Kleidung & Farben",
       "ar": "الملابس والألوان"
     },
     "cards": [
@@ -3211,6 +3221,7 @@
     "topic": {
       "en": "Shopping & money",
       "fr": "Achats et argent",
+      "de": "Einkaufen & Geld",
       "ar": "التسوق والمال"
     },
     "cards": [
@@ -3423,6 +3434,7 @@
     "topic": {
       "en": "School & learning",
       "fr": "L'école et l'apprentissage",
+      "de": "Schule & Lernen",
       "ar": "المدرسة والتعلم"
     },
     "cards": [
@@ -4075,6 +4087,7 @@
     "topic": {
       "en": "Work & jobs",
       "fr": "Le travail et les métiers",
+      "de": "Arbeit & Berufe",
       "ar": "العمل والمهن"
     },
     "cards": [
@@ -4263,6 +4276,7 @@
     "topic": {
       "en": "Free time, sport & culture",
       "fr": "Loisirs, sport et culture",
+      "de": "Freizeit, Sport & Kultur",
       "ar": "الترفيه والرياضة والثقافة"
     },
     "cards": [
@@ -4657,6 +4671,7 @@
     "topic": {
       "en": "Nature, weather & animals",
       "fr": "Nature, météo et animaux",
+      "de": "Natur, Wetter & Tiere",
       "ar": "الطبيعة والطقس والحيوانات"
     },
     "cards": [
@@ -4965,6 +4980,7 @@
     "topic": {
       "en": "Technology & media",
       "fr": "Technologie et médias",
+      "de": "Technik & Medien",
       "ar": "التقنية والإعلام"
     },
     "cards": [
@@ -5169,6 +5185,7 @@
     "topic": {
       "en": "Feelings",
       "fr": "Les sentiments",
+      "de": "Gefühle",
       "ar": "المشاعر"
     },
     "cards": [
@@ -5395,6 +5412,7 @@
     "topic": {
       "en": "Describing",
       "fr": "Décrire",
+      "de": "Beschreiben",
       "ar": "الوصف"
     },
     "cards": [
@@ -5843,6 +5861,7 @@
     "topic": {
       "en": "Everyday verbs",
       "fr": "Les verbes du quotidien",
+      "de": "Verben im Alltag",
       "ar": "أفعال يومية"
     },
     "cards": [
@@ -6464,6 +6483,7 @@
     "topic": {
       "en": "Small words",
       "fr": "Les petits mots",
+      "de": "Kleine Wörter",
       "ar": "كلمات صغيرة"
     },
     "cards": [

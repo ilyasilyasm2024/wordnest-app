@@ -136,9 +136,11 @@ describe('starter helpers', () => {
     expect(starterTitle(food, 'en', 'fr')).toBe('Anglais A1 · Nourriture et boissons');
     expect(starterTitle(food, 'de', 'en')).toBe('German · Food & drink');
     expect(starterTitle(food, 'ar', 'ar')).toBe('العربية · الطعام والشراب');
+    expect(starterTitle(food, 'en', 'de')).toBe('Englisch A1 · Essen & Trinken');
     expect(allStarterTitles(food, 'fr')).toEqual([
       'French · Food & drink',
       'Français · Nourriture et boissons',
+      'Französisch · Essen & Trinken',
       'الفرنسية · الطعام والشراب',
     ]);
   });
@@ -150,9 +152,14 @@ describe('starter helpers', () => {
   });
 
   it('localizes with an English fallback', () => {
-    const title = { en: 'Hi', fr: 'Salut', ar: 'مرحبا' };
+    const title = { en: 'Hi', fr: 'Salut', de: 'Hallo', ar: 'مرحبا' };
     expect(localized(title, 'fr')).toBe('Salut');
-    expect(localized(title, 'de')).toBe('Hi');
+    expect(localized(title, 'de')).toBe('Hallo');
+    expect(localized(title, 'es')).toBe('Hi');
+  });
+
+  it('every starter deck has its topic name in German', () => {
+    for (const deck of STARTER_DECKS) expect(deck.topic.de.trim()).not.toBe('');
   });
 
   it('finds a free deck name', () => {
