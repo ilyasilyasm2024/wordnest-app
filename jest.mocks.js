@@ -129,6 +129,7 @@ jest.mock('@/features/reminders/expoNotifications', () => ({
   AndroidImportance: { DEFAULT: 3, HIGH: 4 },
   setNotificationHandler: jest.fn(),
   setNotificationChannelAsync: jest.fn(() => Promise.resolve(null)),
+  deleteNotificationChannelAsync: jest.fn(() => Promise.resolve()),
   getPermissionsAsync: jest.fn(() => Promise.resolve({ granted: false, canAskAgain: true })),
   requestPermissionsAsync: jest.fn(() => Promise.resolve({ granted: true, canAskAgain: true })),
   getExactAlarmPermissionsAsync: jest.fn(() =>

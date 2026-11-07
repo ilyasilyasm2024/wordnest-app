@@ -7,6 +7,7 @@
  * need those modules.
  */
 export { cancelAllScheduledNotificationsAsync } from 'expo-notifications/build/cancelAllScheduledNotificationsAsync';
+export { deleteNotificationChannelAsync } from 'expo-notifications/build/deleteNotificationChannelAsync';
 export { AndroidImportance } from 'expo-notifications/build/NotificationChannelManager.types';
 export {
   getExactAlarmPermissionsAsync,

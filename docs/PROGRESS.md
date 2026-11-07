@@ -11,6 +11,14 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-07 — Notifications pop up on top of the screen (heads-up), like a chat message — 🟨 (needs a store build; not built yet)
+- User report (video on the phone, 1.3.2): word notifications arrive on time, but only as an icon in the status bar. They don't drop down over the screen like a WhatsApp message, so the user has to pull the shade down to see them.
+- Cause: the Android channel `reminders` was created with `AndroidImportance.DEFAULT`. Android shows a notification on top of the screen (heads-up) only on a HIGH importance channel.
+- Fix: a new channel `reminders-popup` with `AndroidImportance.HIGH`, with the same name ("Study reminders"). Android doesn't let an app raise the importance of a channel it already made, so the old `reminders` channel is deleted once the new one exists.
+- Effect: study reminders and word notifications now drop down over the screen with the default sound. Users who find it too much can lower it in the phone's settings for the app.
+- Expo Go uses its own channel, so the change only shows in a store build.
+- Test: `sync.test.ts` checks that the channel is HIGH and that the old one is deleted.
+
 ## 2026-11-07 — 1.3.1 store build crashed at launch: R8 removed WorkManager's database constructor — 🟨 (1.3.2 build, checked on the emulator before handing over)
 - User report: the 1.3.1 build from Google Play closed at once, before any screen. Expo Go worked.
 - Reproduced on the Android 37 emulator. The 1.3.1 AAB was downloaded from EAS, turned into a universal APK with bundletool and signed with the debug key. Logcat:

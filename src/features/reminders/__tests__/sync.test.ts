@@ -39,12 +39,21 @@ describe('syncReminders', () => {
         title: 'Time for your words',
         body: 'A few minutes today keeps your words fresh.',
       },
-      trigger: { type: 'date', channelId: 'reminders' },
+      trigger: { type: 'date', channelId: 'reminders-popup' },
     });
     expect(mocked.setNotificationChannelAsync).toHaveBeenCalledWith(
-      'reminders',
+      'reminders-popup',
       expect.objectContaining({ name: 'Study reminders' }),
     );
+  });
+
+  it('pops up on top of the screen (HIGH channel) and drops the old silent channel', async () => {
+    await syncReminders(enabledDb(), t);
+    expect(mocked.setNotificationChannelAsync).toHaveBeenCalledWith(
+      'reminders-popup',
+      expect.objectContaining({ importance: Notifications.AndroidImportance.HIGH }),
+    );
+    expect(mocked.deleteNotificationChannelAsync).toHaveBeenCalledWith('reminders');
   });
 
   it('skips today once the goal is met', async () => {

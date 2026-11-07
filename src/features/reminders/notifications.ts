@@ -3,7 +3,13 @@ import { Platform } from 'react-native';
 
 import * as Notifications from './expoNotifications';
 
-const CHANNEL_ID = 'reminders';
+/**
+ * HIGH importance: Android shows the notification on top of the screen (heads-up, like a chat
+ * message) with sound. An app can't raise a channel's importance once it exists, so the old
+ * DEFAULT one ('reminders', up to 1.3.2: only in the notification shade) is replaced.
+ */
+export const CHANNEL_ID = 'reminders-popup';
+const OLD_CHANNEL_IDS = ['reminders'];
 
 let configured = false;
 
@@ -30,9 +36,11 @@ export async function configureNotifications(channelName: string): Promise<void>
   try {
     await Notifications.setNotificationChannelAsync(CHANNEL_ID, {
       name: channelName,
-      importance: Notifications.AndroidImportance.DEFAULT,
+      importance: Notifications.AndroidImportance.HIGH,
     });
     channelReady = true;
+    for (const old of OLD_CHANNEL_IDS)
+      await Notifications.deleteNotificationChannelAsync(old).catch(() => undefined);
   } catch (error) {
     channelReady = false;
     channelUnavailable = true;
