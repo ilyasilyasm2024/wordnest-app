@@ -11,6 +11,19 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-08 — Word notifications: "Maximum limit of concurrent alarms 500 reached" — 🟨 (needs a build)
+- Found while taking store screenshots on the emulator (1.3.3). Turning word notifications on, then choosing two decks and "every 30 min" quickly, showed "Impossible d'activer les notifications — Error: Failed to schedule the notification. Maximum limit of concurrent alarms 500 reached".
+- Cause 1: syncs could overlap.
+  - Scheduling up to 400 notifications one by one takes seconds.
+  - A settings change during that time (or the background refill) started a second sync.
+  - Each sync cancelled everything and then scheduled its full plan, so their alarms added up past Android's 500 per app.
+- Cause 2: `lastScheduled` was saved before scheduling. After a failure, the next sync saw an "identical plan" and did nothing, so the notifications stayed broken until the plan changed.
+- Fix (`src/features/reminders/hooks.ts`):
+  - `syncReminders` runs one sync at a time;
+  - calls made while one runs share a single follow-up sync, which reads the latest settings;
+  - the plan is remembered only after it was scheduled.
+- Tests (`sync.test.ts`): a setting changed mid-sync never gives more alarms at once than one plan, and a failed scheduling is tried again. Both fail on the old code.
+
 ## 2026-11-08 — AI deck: words came out in the translation language — 🟨 (needs a build + Supabase function deploy)
 - Found while taking store screenshots on the emulator (1.3.3, own Gemini key, model `gemini-3.1-flash-lite`).
 - With "I learn English → French", topic "kitchen" and 10 words, the AI gave "le four → le four": both fields in French.

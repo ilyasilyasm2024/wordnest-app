@@ -44,14 +44,34 @@ function pauseWordCursor(db: AppDatabase) {
   }
 }
 
+type Translate = (key: string, options?: Record<string, unknown>) => string;
+
+let running: Promise<void> = Promise.resolve();
+let queued: Promise<void> | null = null;
+
 /**
  * Builds the daily reminders and the word notifications, and replaces the scheduled
  * notifications with them (skips an identical plan).
+ *
+ * One sync at a time: scheduling hundreds of notifications takes a while, and two syncs
+ * overlapping (a settings change while the previous one still runs, or the background refill)
+ * would each schedule a full plan: Android refuses past 500 alarms per app. Calls made while a
+ * sync runs share one follow-up sync.
  */
-export async function syncReminders(
-  db: AppDatabase,
-  t: (key: string, options?: Record<string, unknown>) => string,
-): Promise<void> {
+export function syncReminders(db: AppDatabase, t: Translate): Promise<void> {
+  if (queued) return queued;
+  const next = running
+    .catch(() => undefined)
+    .then(() => {
+      queued = null;
+      return syncNow(db, t);
+    });
+  queued = next;
+  running = next;
+  return next;
+}
+
+async function syncNow(db: AppDatabase, t: Translate): Promise<void> {
   const daily = getSetting(db, 'reminderEnabled');
   const words = getSetting(db, 'wordNotifications');
   if (!daily && !words.enabled) {
@@ -91,13 +111,17 @@ export async function syncReminders(
   const all = [...reminders, ...wordItems].sort((a, b) => a.at.getTime() - b.at.getTime());
   const key = JSON.stringify(all);
   if (key === lastScheduled) return;
-  lastScheduled = key;
+  // Unknown until it succeeds: a failed attempt must be tried again by the next sync.
+  lastScheduled = null;
   await replaceScheduledReminders(all);
+  lastScheduled = key;
 }
 
 /** For tests: forget what was scheduled. */
 export function resetReminderSync() {
   lastScheduled = null;
+  running = Promise.resolve();
+  queued = null;
 }
 
 /**

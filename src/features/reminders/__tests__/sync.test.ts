@@ -81,6 +81,52 @@ describe('syncReminders', () => {
     expect(mocked.cancelAllScheduledNotificationsAsync).toHaveBeenCalledTimes(1);
   });
 
+  it('never runs two syncs at once, so the alarms never add up past the plan (Android: 500 max)', async () => {
+    const db = enabledDb();
+    let pending = 0;
+    let most = 0;
+    let changed = false;
+    const plans: number[] = [];
+    mocked.cancelAllScheduledNotificationsAsync.mockImplementation(async () => {
+      pending = 0;
+      plans.push(0);
+    });
+    mocked.scheduleNotificationAsync.mockImplementation(async () => {
+      plans[plans.length - 1] += 1;
+      if (!changed) {
+        changed = true; // the user changes a setting while the first plan is being scheduled
+        setSetting(db, 'reminderTime', { hour: 8, minute: 0 }, new Date());
+        second = syncReminders(db, t);
+        third = syncReminders(db, t);
+      }
+      pending += 1;
+      most = Math.max(most, pending);
+      await new Promise((resolve) => setTimeout(resolve, 1));
+      return 'id';
+    });
+    let second: Promise<void> | undefined;
+    let third: Promise<void> | undefined;
+    try {
+      await syncReminders(db, t);
+      expect(third).toBe(second); // calls made while one runs share one follow-up
+      await second;
+      expect(mocked.cancelAllScheduledNotificationsAsync).toHaveBeenCalledTimes(2);
+      // Never more alarms at once than the biggest single plan.
+      expect(most).toBe(Math.max(...plans));
+    } finally {
+      mocked.scheduleNotificationAsync.mockImplementation(() => Promise.resolve('id'));
+      mocked.cancelAllScheduledNotificationsAsync.mockImplementation(() => Promise.resolve());
+    }
+  });
+
+  it('tries again after scheduling failed, even when the plan did not change', async () => {
+    const db = enabledDb();
+    mocked.scheduleNotificationAsync.mockRejectedValueOnce(new Error('Maximum limit of alarms'));
+    await expect(syncReminders(db, t)).rejects.toThrow('Maximum limit');
+    await syncReminders(db, t);
+    expect(mocked.cancelAllScheduledNotificationsAsync).toHaveBeenCalledTimes(2);
+  });
+
   it('schedules word notifications from the chosen deck, together with the daily reminder', async () => {
     const db = enabledDb();
     const deck = makeDeck(db);
