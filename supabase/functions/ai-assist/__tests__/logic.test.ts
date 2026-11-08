@@ -82,6 +82,20 @@ describe('buildPrompt', () => {
     expect(big.user).toContain('List 30');
     expect(big.user).toContain('Arabic');
   });
+
+  it('says which language each deck field is in, whatever the language of the topic', () => {
+    const prompt = buildPrompt({
+      action: 'generateDeckFromTopic',
+      topic: 'la cuisine',
+      count: 10,
+      sourceLang: 'en',
+      targetLang: 'fr',
+    });
+    expect(prompt.user).toContain('may be written in any language');
+    expect(prompt.user).toContain(
+      '"term" and "example" are in English; "translation" is in French',
+    );
+  });
 });
 
 describe('nouns come with their article (gender)', () => {

@@ -211,9 +211,10 @@ export function buildPrompt(request: AiRequest): Prompt {
         system: SYSTEM,
         maxTokens: 120 + request.count * 90,
         user:
-          `Topic: ${JSON.stringify(request.topic)}\n` +
+          `Topic: ${JSON.stringify(request.topic)} (the topic may be written in any language).\n` +
           `List ${request.count} useful, different words or short phrases in ${from} about this ` +
           `topic, each with its translation into ${to} and a short example sentence in ${from}.\n` +
+          `"term" and "example" are in ${from}; "translation" is in ${to}. Never swap them.\n` +
           (request.exclude?.length
             ? `The learner already knows these words, so do NOT include any of them (or simple ` +
               `variants of them); choose other words: ${JSON.stringify(request.exclude)}\n`

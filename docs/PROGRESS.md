@@ -11,6 +11,16 @@ Template:
 - Known issues / follow-ups: …
 ```
 
+## 2026-11-08 — AI deck: words came out in the translation language — 🟨 (needs a build + Supabase function deploy)
+- Found while taking store screenshots on the emulator (1.3.3, own Gemini key, model `gemini-3.1-flash-lite`).
+- With "I learn English → French", topic "kitchen" and 10 words, the AI gave "le four → le four": both fields in French.
+- Reproduced outside the app with the same prompt and the 207 words to avoid. It happens with 10 words; with 5 it was right.
+- Cause: the prompt said which language to list words in, but not which JSON field is in which language. Together with the French article rule, the small model wrote French everywhere.
+- Fix (`supabase/functions/ai-assist/logic.ts`): the deck prompt now says the topic may be in any language, and that `"term"` and `"example"` are in the learnt language and `"translation"` in the other one, never swapped.
+- Checked against Gemini with the same request: 2 out of 2 runs gave "the oven → le four".
+- Signed-in users (server AI) only get the fix after `supabase functions deploy ai-assist`. Own-key users get it with the next build.
+- Test: `logic.test.ts` checks that the prompt names the language of each field.
+
 ## 2026-11-07 — 1.3.3 checked on the emulator — 🟨 (waiting for on-device test)
 - Build 1.3.3, versionCode 15: https://expo.dev/artifacts/eas/aMPtZrJLBpIyXWUo8SNEGNIYOwe3AgneM0_mvLSGZkU.aab
 - Installed as an update over 1.3.2 on the Android 37 emulator.
