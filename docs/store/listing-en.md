@@ -3,23 +3,23 @@
 Copy each block into **Play Console → Grow users → Store presence → Main store listing**.
 Only describe features that exist in the build you upload (update this file when new features ship).
 
-## App name (max 30) — 26 characters
+## App name (max 30) — 28 characters
 ```
-WordNest: Learn Vocabulary
-```
-
-## Short description (max 80) — 75 characters
-```
-Learn English, French & German words with flashcards, pictures and quizzes.
+WordNest: Flashcards & Vocab
 ```
 
-## Full description (max 4000) — 2172 characters
+## Short description (max 80) — 80 characters
 ```
-WordNest helps you learn the words you need in English, French, German or Arabic, and remember them for good.
+Vocabulary flashcards with pictures, quizzes & spaced repetition. Works offline.
+```
 
-🖼️ READY-MADE DECKS WITH PICTURES
+## Full description (max 4000) — 2360 characters
+```
+WordNest is a vocabulary flashcards app that helps you learn the words you need in English, French, German or Arabic, and remember them for good. Learn English words with flashcards, or build your vocabulary in 12 languages.
+
+🖼️ FLASHCARDS WITH PICTURES, READY TO STUDY
 • The official English A1 word list: 902 words in 20 topics (food, family, travel, work, the city…)
-• 744 words come with a picture, so you remember them faster
+• 744 flashcards come with a picture, so you remember words faster
 • Learn English, French, German or Arabic, with translations in any of the other three
 • French and German nouns come with their article (la pomme, der Apfel), so you learn the gender too
 
@@ -30,8 +30,8 @@ WordNest helps you learn the words you need in English, French, German or Arabic
 • Listening: hear the word and write what you heard
 • Match pairs: connect words with their translations
 
-🧠 SPACED REPETITION THAT WORKS
-• Each word comes back right before you would forget it (SM-2, or Leitner boxes if you prefer)
+🧠 SPACED REPETITION: VOCABULARY THAT STICKS
+• Each flashcard comes back right before you would forget it (SM-2, or Leitner boxes if you prefer)
 • A mistake doesn't block you: missed words come back at the end of the session, until you know them
 • Difficult words get a badge and come back sooner
 • Choose how many new words each session brings
@@ -44,15 +44,15 @@ WordNest helps you learn the words you need in English, French, German or Arabic
 
 ✨ AI ASSISTANT (OPTIONAL)
 • Suggest translations and example sentences
-• Create a whole deck from a topic in seconds
+• Create a whole flashcard deck from a topic in seconds
 
-📚 YOUR OWN DECKS
+📚 MAKE YOUR OWN FLASH CARDS
 • 12 languages: English, French, Arabic, Spanish, German, Italian, Portuguese, Dutch, Turkish, Russian, Chinese, Japanese
 • Add translation, example, notes and a picture to every word
 • Hear each word in the right language
 • Import and export CSV
 • Share a deck with a friend, as a WordNest file or a PDF, or save it on your phone
-• Optional account to sync your words between your phones
+• Optional account to sync your flashcards between your phones
 
 💙 MADE FOR YOU
 • Interface in English, French, German and Arabic
@@ -60,7 +60,7 @@ WordNest helps you learn the words you need in English, French, German or Arabic
 • Works offline (only AI and sync need the internet)
 • No ads
 
-Pick a starter deck, study your first 7 words, and come back tomorrow: WordNest will have your review ready.
+Pick a starter deck, study your first 7 flashcards, and come back tomorrow: WordNest will have your review ready.
 ```
 
 ## Category and contact

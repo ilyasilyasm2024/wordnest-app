@@ -13,8 +13,8 @@ const PRIVACY = 'https://ilyasilyasm2024.github.io/wordnest-privacy/';
 const DELETE = 'https://ilyasilyasm2024.github.io/wordnest-privacy/delete-account.html';
 const CONTACT = 'ilyas.qb.dev@gmail.com';
 /** YouTube ids of the explainer video in each language. */
-const VIDEOS = { en: 'M71k04ohaAQ', fr: 'CK3e4udOOCQ', de: 'SvLorV7KkRQ' };
-const VIDEO_NAMES = { en: 'English', fr: 'Français', de: 'Deutsch' };
+const VIDEOS = { en: 'M71k04ohaAQ', fr: 'CK3e4udOOCQ', de: 'SvLorV7KkRQ', ar: 'rG4x2dsafrI' };
+const VIDEO_NAMES = { en: 'English', fr: 'Français', de: 'Deutsch', ar: 'عربي' };
 const OUT = path.join(__dirname, '..', 'docs', 'site');
 
 const ICONS = {
@@ -451,8 +451,8 @@ const LOCALES = {
       ['deck', 'وسوم وبحث وذكاء اصطناعي'],
     ],
     videoTitle: 'تعرّف على Nesty',
-    videoText: 'جولة في WordNest خلال 45 ثانية (بالإنجليزية).',
-    video: 'en',
+    videoText: 'جولة في WordNest خلال 45 ثانية.',
+    video: 'ar',
     alsoIn: 'متوفر أيضًا بـ',
     playVideo: 'شغّل الفيديو',
     pdfTitle: 'شارك مجموعاتك بصيغة PDF أنيقة',

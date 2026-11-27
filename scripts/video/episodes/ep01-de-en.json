@@ -1,0 +1,181 @@
+{
+  "title": "Wordy fliegt nach London",
+  "badge": "Englisch A1 · Folge 1",
+  "cast": [
+    "nesty",
+    "wordy"
+  ],
+  "voices": {
+    "nesty": {
+      "model": "de_DE-thorsten-high.onnx",
+      "length": 1.0,
+      "cartoon": 1.3
+    },
+    "wordy": {
+      "model": "de_DE-kerstin-low.onnx",
+      "length": 0.9,
+      "cartoon": 1.5
+    },
+    "flashy": {
+      "model": "de_DE-thorsten-high.onnx",
+      "length": 0.8,
+      "cartoon": 1.75
+    },
+    "en": {
+      "model": "en_US-ljspeech-high.onnx",
+      "length": 1.1
+    }
+  },
+  "names": {
+    "nesty": "Nesty",
+    "wordy": "Wordy",
+    "flashy": "Flashy"
+  },
+  "shots": [
+    {
+      "speaker": "wordy",
+      "text": "Nesty! Nesty! Ich fliege nach London!",
+      "hook": "Wordy fliegt nach London!",
+      "moods": {
+        "wordy": "happy",
+        "nesty": "neutral"
+      },
+      "wave": "wordy"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wow, super, Wordy! Und… wie viel Englisch kannst du?",
+      "moods": {
+        "nesty": "happy",
+        "wordy": "happy"
+      }
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hmm… ich kann „Hamburger“.",
+      "moods": {
+        "wordy": "think",
+        "nesty": "neutral"
+      },
+      "card": {
+        "en": "Hamburger",
+        "de": "…und sonst nichts?",
+        "img": "burger"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "… … Wordy.",
+      "moods": {
+        "nesty": "shocked",
+        "wordy": "happy"
+      },
+      "sfx": "dun"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Okay. Drei Wörter für heute. Wenn du jemanden triffst, sagst du:",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Hello",
+        "de": "Hallo",
+        "img": "wave"
+      },
+      "say_en": "Hello!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Hello!",
+      "moods": {
+        "wordy": "happy",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Hello",
+        "de": "Hallo",
+        "img": "wave"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Wenn dir jemand hilft:",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Thank you",
+        "de": "Danke",
+        "img": "thanks"
+      },
+      "say_en": "Thank you!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Thank you! Easy, Nesty, das kann ich schon!",
+      "moods": {
+        "wordy": "laugh",
+        "nesty": "happy"
+      },
+      "card": {
+        "en": "Thank you",
+        "de": "Danke",
+        "img": "thanks"
+      }
+    },
+    {
+      "speaker": "nesty",
+      "text": "Und wenn du gehst:",
+      "moods": {
+        "nesty": "neutral",
+        "wordy": "neutral"
+      },
+      "point": "nesty",
+      "card": {
+        "en": "Goodbye",
+        "de": "Tschüss",
+        "img": "bye"
+      },
+      "say_en": "Goodbye!"
+    },
+    {
+      "speaker": "wordy",
+      "text": "Alles klar! Hello!",
+      "moods": {
+        "wordy": "happy",
+        "nesty": "shocked"
+      },
+      "wave": "wordy",
+      "sfx": "dun"
+    },
+    {
+      "speaker": "flashy",
+      "text": "Ich weiß es! Ich weiß es! Hamburger!",
+      "moods": {
+        "flashy": "happy",
+        "nesty": "sad",
+        "wordy": "laugh"
+      },
+      "enter": "flashy",
+      "sfx": "whoosh"
+    },
+    {
+      "speaker": "nesty",
+      "text": "Lern Englisch wie Wordy… oder besser. WordNest, Link in der Bio!",
+      "end": true,
+      "moods": {
+        "nesty": "happy"
+      },
+      "endText": {
+        "line": "Englisch lernen mit Bildern",
+        "badge": "gp-badge-de.png",
+        "cta": "Kostenlos · Link in der Bio"
+      }
+    }
+  ]
+}
